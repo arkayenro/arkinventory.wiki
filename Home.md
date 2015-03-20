@@ -12,7 +12,7 @@ a simple way to back it up is to just do a copy and paste then rename the new fi
 
 ArkInventory (AI or ARKINV) is an inventory mod that was based off EngInventory when the BtS 2.0.0 patch came out and I needed a working replacement.
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Bag.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Bag.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-bag.jpg)
 
 AI's display windows are built from "virtual bars", you assign categories (either the default ones or ones you create via rules) to bars so that items in that category are displayed on the specific bars you want. There is no limit to the number of bars you can have inside a window but obviously you only have so much screen real estate before it becomes "too many".
 
@@ -74,14 +74,14 @@ Currently empty, or at least nothing major. `ReadMe.txt` may have some entries.
 
 either through the blizzard addon menu system or you can assign a keybinding to open ArkInventory's options menu directly.
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Options-Main.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Options-Main.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/blizzard-config.jpg)
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Options-Addon.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Options-Addon.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-display.jpg)
 
 
 ## Bag
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Bag-Changer.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Bag-Changer.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-bag-changer.jpg)
 
   * Title frame: consists of the main icon, clicking on which will bring up the main menu, then the current characters name is displayed (in green for online and red for offline), lastly followed by several smaller icons which allow you to toggle the other display windows (as well as the current one), the close icon is obvious - this frame can be hidden if not required
 
@@ -96,7 +96,7 @@ either through the blizzard addon menu system or you can assign a keybinding to 
 
 ## Bank (in offline mode)
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Bank-Offline.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Bank-Offline.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-bank-offline.jpg)
 
   * The character name will be shown in red (instead of green) and the item icons are faded when you are viewing a bag, bank or keyring in offline mode.
 
@@ -105,7 +105,7 @@ either through the blizzard addon menu system or you can assign a keybinding to 
 
 ## Guild Bank
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-GuildBank.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-GuildBank.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-vault.jpg)
 
   * The above shows a user with guild leader access.
 
@@ -114,28 +114,28 @@ either through the blizzard addon menu system or you can assign a keybinding to 
 
 ## Mail
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Mail.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Mail.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-mail.jpg)
 
 currently view only
 
 
 ## Wearing
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Wearing.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Wearing.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-wearing.jpg)
 
 currently view only
 
 ## Pets
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Pet.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Pet.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-pet.jpg)
 
 ## Mounts
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Mount.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Mount.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-mount.jpg)
 
 ## Tokens
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Token.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Token.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-token.jpg)
 
 
 ## Searching
@@ -143,7 +143,7 @@ currently view only
 
 ### Locally
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Bag-Search.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Bag-Search.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-bag-search.jpg)
 
 ensure that the search frame is not hidden (config menu, settings page)
 
@@ -157,14 +157,14 @@ requires that the tooltip option to show item counts is enabled (otherwise all y
 
 chat link and dressup clicks are functional
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Search.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Search.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-search.jpg)
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Search-Search.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Search-Search.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-search-search.jpg)
 
 
 # Custom Categories
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Categories-Custom.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Categories-Custom.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-categories.jpg)
 
 Custom categories are easy, fast, and efficient.  You create a custom categories via the configuration menu, and then just assign items to that custom category.
 
@@ -184,7 +184,7 @@ Once you have your rule created you simply assign it to the bar of your choice s
 Rules are global, that is every profile can see every rule you create, they can be enabled or disabled per profile and are set to disabled by default when you create a new profile.
 
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Rules-View.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Rules-View.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-rules-view.jpg)
 
 
 ## Basics
@@ -204,7 +204,7 @@ Rules are global, that is every profile can see every rule you create, they can 
 **Formula**: a formula that defines which items match a rule, defaults to false.
 
 
-[http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Rules-Edit.jpg](http://groups.google.com/group/wow-arkinventory/web/ArkInventory-Rules-Edit.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-rules-edit.jpg)
 
 # Data Broker Objects
 
