@@ -178,7 +178,7 @@ If you need that level of differentiation then you will need to create a Rule to
 What are rules? Rules let you to categorise your items exactly the way you want to by allowing you to use various bits of item data to write a formula that will match that item (and others like it).
 
 
-Once you have your rule created you simply assign it to the bar of your choice so that the items that match the rule will are displayed on that bar.  Allowable rule functions can be found [here](http://code.google.com/p/arkinventory/wiki/RuleFunctions) and some example rules can be found [here](http://code.google.com/p/arkinventory/wiki/ExampleRules)
+Once you have your rule created you simply assign it to the bar of your choice so that the items that match the rule will are displayed on that bar.  Allowable rule functions can be found [here](https://github.com/arkayenro/arkinventory/wiki/RuleFunctions) and some example rules can be found [here](https://github.com/arkayenro/arkinventory/wiki/ExampleRules)
 
 
 Rules are global, that is every profile can see every rule you create, they can be enabled or disabled per profile and are set to disabled by default when you create a new profile.
@@ -208,4 +208,4 @@ Rules are global, that is every profile can see every rule you create, they can 
 
 # Data Broker Objects
 
-if you have one of the display mods that can use LibDataBroker objects then you can add any of the objects provided by ArkInventory to it.  Bags, Ammo, Currency, Pets, Mounts.  see the [LDB page](http://code.google.com/p/arkinventory/wiki/LDB) for more info.
+if you have one of the display mods that can use LibDataBroker objects then you can add any of the objects provided by ArkInventory to it.  Bags, Ammo, Currency, Pets, Mounts.  see the [LDB page](https://github.com/arkayenro/arkinventory/wiki/LDB) for more info.
