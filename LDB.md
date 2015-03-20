@@ -1,5 +1,4 @@
-
-= LDB (LibDataBroker) Objects =
+# LDB (LibDataBroker) Objects
 
 ArkInventory comes with several LDB objects that you can chose to enable via your LDB display mod that you use.
 
@@ -7,28 +6,28 @@ ArkInventory doesnt have any config options to enable or disable these LDB objec
 
 
 
-== Bags ==
+## Bags
 
 object: 
 
-== Money ==
+## Money
 
 object: 
 
 tooltip: 
 
-== Currency Tracking ==
+## Currency Tracking
 
 no tracking: 
 
 right click menu: 
 
-== Item Tracking ==
+## Item Tracking
 
 add/remove items by typing `/ai track <link>`
 
 
-== Pets & Mounts ==
+## Pets & Mounts
 
 shift click on the pet icon to dismiss the current pet
 
