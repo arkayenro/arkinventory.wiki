@@ -1,16 +1,13 @@
-#summary Example Rules
+# General
 
-= General =
+Ensure you have read [Rule Functions](https://github.com/arkayenro/arkinventory/wiki/RuleFunction) before starting.
 
-Ensure you have read [RuleFunction Rule Functions] before starting.
+## Example Rules
 
-= Example Rules =
+### items with resistances on them
 
-== items with resistances on them ==
 
-{{{
-tooltip( "%+%d+ %a+ resist" )
-}}}
+`tooltip( "%+%d+ %a+ resist" )`
 
   * `%+` = match a plus (`+`) character
 
@@ -25,11 +22,9 @@ tooltip( "%+%d+ %a+ resist" )
   * `resist` = match actual text - resist 
 
 
-== items that are part of a set ==
+### items that are part of a set
 
-{{{
-tooltip( "%sset:" )
-}}}
+`tooltip( "%sset:" )`
 
   * `%s` = matches a space (we use this because leading spaces are removed from arguments and we want to make sure we don't get a word that ends in set)
 
@@ -37,67 +32,62 @@ tooltip( "%sset:" )
 
 note that this will match any item that is in a set, which is a bit pointless by itself, so you'll need to be more specific.
 
-{{{
- tooltip( "%sset:" ) and tooltip( "garona's battlegear" )
-}}}
+`tooltip( "%sset:" ) and tooltip( "garona's battlegear" )`
 
 if your set name is unique then you can just search on that by itself.
 
-== gems ==
+### gems
 
 all gems
-{{{
-type( "gem" )
-}}}
+
+`type( "gem" )`
+
 
 all cut gems
-{{{
-type( "gem" ) and tooltip( "socket" )
-}}}
+
+`type( "gem" ) and tooltip( "socket" )`
+
 
 all uncut gems
-{{{
-type( "gem" ) and not tooltip( "socket" )
-}}}
+
+`type( "gem" ) and not tooltip( "socket" )`
+
 
 all red or blue gems (both cut and uncut)
-{{{
-type( "gem" ) and subtype( "blue", "red" )
-}}}
+
+`type( "gem" ) and subtype( "blue", "red" )`
 
 
-== equipment / armor / outfits ==
+
+### equipment / armor / outfits
 
 anything that can be worn by a character (ignoring restrictions)
-{{{
-equip( )
-}}}
+
+`equip( )`
+
 
 soulbound equipment
-{{{
-equip( ) and soulbound( )
-}}}
+
+`equip( ) and soulbound( )`
+
 
 boe's
-{{{
-equip( ) and not soulbound( )
-}}}
+
+`equip( ) and not soulbound( )`
+
 
 cloth armor
-{{{
-type( "armor" ) and subtype( "cloth" )
-}}}
+
+`type( "armor" ) and subtype( "cloth" )`
+
 
 equipment in an outfit
-{{{
-outfit( "fishing" )
-}}}
 
-{{{
-outfit( "healing" )
-}}}
+`outfit( "fishing" )`
+
+`outfit( "healing" )`
+
 
 equipment that isn't in an outfit
-{{{
-equip( ) and not outfit( )
-}}}
+
+`equip( ) and not outfit( )`
