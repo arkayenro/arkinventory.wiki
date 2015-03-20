@@ -1,11 +1,3 @@
-# Important
-
-if you are using 3.03.11-12 and are having issues about a token class not existing error please type this into your chat window and press enter
-
-`/run ArkInventory.EraseSavedData( nil, ArkInventory.Const.Location.Token )`
-
-then logout and login (or `/reload`) that should erase all your token data and allow the mod to work.
-
 # Beta Versions
 
 ensure you make a backup copy of your saved variables file before installing a beta version - you cannot revert back to an older version without that backup.
@@ -13,6 +5,7 @@ ensure you make a backup copy of your saved variables file before installing a b
 your saved variable file is normally located in `\World of Warcraft\WTF\Account\yourwowaccountname\SavedVariables\ArkInventory.lua`
 
 a simple way to back it up is to just do a copy and paste then rename the new file (using the version number of AI is a good idea), eg `ArkInventory-3-01-09.lua`
+
 
 
 # About
