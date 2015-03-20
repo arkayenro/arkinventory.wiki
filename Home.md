@@ -35,7 +35,7 @@ As the default categories are not perfect, nor will they be correct for the way 
 
 AI will toggle via B (the default backpack open) or any other key you have assigned to open the backpack (so long as the Blizzard Bag/Bank frames are being hidden).  There are also keybinding choices to various other parts and functions from AI.
 
-To access your Keybindings;
+To access your KeyBindings;
   * Press ESCAPE to bring up the blizzard menu.
   * click on Key Bindings.
   * scroll down to ArkInventory.
