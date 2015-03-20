@@ -1,4 +1,3 @@
-#labels Featured
 = Frequently Asked Questions =
 
 
