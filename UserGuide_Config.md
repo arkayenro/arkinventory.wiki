@@ -1,13 +1,13 @@
-#summary User Guide > Configuration
+# User Guide > Configuration
 
-= Main =
+## Main
 
 Enabled
 
 Debug Mode
 
 
-== Display ==
+### Display
 
 Which font you want to use
 
@@ -18,28 +18,28 @@ Bug Fix workarounds
 Update timers
 
 
-== Auto open/close ==
+### Auto open/close
 
-How/when you want !ArkInventory to automatically open and close its windows
+How/when you want ArkInventory to automatically open and close its windows
 
-== [UserGuide_HowTo_Sorting Sort Methods] ==
+### [Sort Methods](https://github.com/arkayenro/arkinventory/wiki/UserGuide_HowTo_Sorting)
 
-== [UserGuide_Config_Settings Settings] ==
+### [Settings](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Config_Settings)
 
-== [UserGuide_Config_Controls Controls] ==
+### [Controls](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Config_Controls)
 
-== Categories ==
+### Categories
 
 Create, Delete and Rename your Custom categories from here
 
-== Search ==
+### Search
 
 Display options for the Search window
 
-== Rules ==
+### Rules
 
 Display options for the Rules window
 
-== Profiles ==
+### Profiles
 
 Standard Ace3 profile options

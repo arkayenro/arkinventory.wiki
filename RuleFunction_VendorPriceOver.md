@@ -1,3 +1,3 @@
-#summary Rule Functions > Vendor Price Over
+# Rule Functions > Vendor Price Over
 
-= to be done =
+to be done

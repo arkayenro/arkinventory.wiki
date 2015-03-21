@@ -1,6 +1,6 @@
-#summary User Guide > How To > Assign Category to an Item
+# User Guide > How To > Assign Category to an Item
 
-= How to assign a Category to an Item =
+## How to assign a Category to an Item
 
 open the location where the item exists
 

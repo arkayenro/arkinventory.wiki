@@ -1,6 +1,6 @@
-#summary User Guide > Vault
+# User Guide > Vault
 
-= Views =
+## Views
 
 Guild Bank (default)
 

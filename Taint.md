@@ -1,24 +1,22 @@
-= Taint and Protected Functions =
+# Taint and Protected Functions
 
-!ArkInventory is an Ace3 based mod and uses several of its shared libraries, as such !ArkInventory is tagged as the owner of those libraries because it loaded them first (mods are loaded in alphabetical order and its usually first)
+ArkInventory is an Ace3 based mod and uses several of its shared libraries, as such ArkInventory is tagged as the owner of those libraries because it loaded them first (mods are loaded in alphabetical order and its usually first)
 
-Because of this when another mod taints one of the globals that taint can spread through the shared libraries into every mod and eventually it will generate an error and blame !ArkInventory
+Because of this when another mod taints one of the globals that taint can spread through the shared libraries into every mod and eventually it will generate an error and blame ArkInventory
 
 What you can do to diagnose which mod was the actual cause is listed below
 
-= Details =
+## Details
 
   * start wow
   * enter the following on the chat line (copy and paste it)
   * `/console taintLog 1`
   * exit wow
-
  
 
   * start wow
   * play until you get the error
   * quit wow
- 
  
   * check the logs\taint.log file and find the error
   * work backwards to find where the taint started

@@ -1,6 +1,6 @@
-#summary User Guide > How To > Sorting
+# User Guide > How To > Sorting
 
-= How to setup sorting =
+# How to setup sorting
 
 Sorting in !ArkInventory is done via sort methods.  You can have as many or as few sort methods as you need to sort your items the way you want.
 
@@ -13,7 +13,7 @@ To create a Sort Method;
 
  * Click on Sort Methods
 
-http://ark.wwwsr3.supercp.com/help/images/config-sortmethod.jpg
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-sortmethod.jpg)
 
 Here you see the system default sort method of Bag/Slot, it's options are all disabled so don't worry, you cant change anything for this method.  Default sort methods all start with `(*)`
 
@@ -21,17 +21,17 @@ Here you see the system default sort method of Bag/Slot, it's options are all di
 
  * Click on your new sort method
 
-http://ark.wwwsr3.supercp.com/help/images/config-sortmethod-new1.jpg
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-sortmethod-new1.jpg)
 
 As you can see, all the options are in red, this means they aren't being used.  We need to enable them first and then we can put them in the order we want.
 
  * Tick the box for the options you want enabled, in my case that's rarity, category, equip location and name
 
-http://ark.wwwsr3.supercp.com/help/images/config-sortmethod-new2.jpg
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-sortmethod-new2.jpg)
 
  * Once they're enabled we can move them up and down via the buttons
 
-http://ark.wwwsr3.supercp.com/help/images/config-sortmethod-new3.jpg
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-sortmethod-new3.jpg)
 
 Now we have our sort method created we need to tell the bag to use it as its default sorting, otherwise it's just going to stay the way it is.
 
@@ -43,7 +43,7 @@ Now we have our sort method created we need to tell the bag to use it as its def
 
  * Click on Sorting
 
-http://ark.wwwsr3.supercp.com/help/images/config-settings-window-sorting.jpg
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-settings-window-sorting.jpg)
 
  * Click on the Style dropdown and select the sort method we just created
 

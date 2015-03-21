@@ -1,4 +1,4 @@
-== String Matching ==
+# String Matching
 
 because the rule formulas are being interpreted via Lua there are some things you need to be aware of when trying to match strings, ie from `name()` and `tooltip()`
 

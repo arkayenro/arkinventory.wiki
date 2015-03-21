@@ -1,6 +1,6 @@
-#summary User Guide > Explanations > Category Assignment
+# User Guide > Explanations > Category Assignment
 
-=How Items are assigned to a Category or Rule=
+## How Items are assigned to a Category or Rule
 
 Every item has two assignments, it's default and a user allocated assignment.
 

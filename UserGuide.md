@@ -1,21 +1,21 @@
-#summary User Guide
+# User Guide
 
 *_Under Construction_*
 
-= User Guide =
+## User Guide
 
-[UserGuide_Options Configuration Options]
+[Configuration Options](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Options)
 
-[RuleFunction Rules]
+[Rules](https://github.com/arkayenro/arkinventory/wiki/RuleFunction)
 
-== How To's ==
+### How To's
 
-[UserGuide_HowTo_Sorting How to setup sorting]
+[How to setup sorting](https://github.com/arkayenro/arkinventory/wiki/UserGuide_HowTo_Sorting)
 
-[UserGuide_HowTo_HideCategory How to hide or display all items in a category or rule]
+[How to hide or display all items in a category or rule](https://github.com/arkayenro/arkinventory/wiki/UserGuide_HowTo_HideCategory)
 
-[UserGuide_HowTo_EraseData How to erase old or unwanted data]
+[How to erase old or unwanted data](https://github.com/arkayenro/arkinventory/wiki/UserGuide_HowTo_EraseData)
 
-== Explanations ==
+### Explanations
 
-[UserGuide_Explanation_CategoryAssignment How items get assigned their category]
+[How items get assigned their category](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Explanation_CategoryAssignment)

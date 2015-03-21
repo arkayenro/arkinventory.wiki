@@ -1,3 +1,3 @@
-#summary Rule Functions > Usable
+# Rule Functions > Usable
 
-= to be done =
+to be done
