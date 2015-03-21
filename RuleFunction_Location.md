@@ -1,24 +1,26 @@
-#summary Rule Functions > Location
+# Rule Functions > Location
 
-= location( arg1, ..., argN ) =
+```
+location( arg1, ..., argN )
+```
 
 Checks if any of the supplied arguments match the location an item is in.
 
 Allows for customising a rule so it only works for a specific location.
 
-== Alias ==
+## Alias
 
   * `loc`
 
-== Arguments ==
+## Arguments
 
   * arg1...N (string) = location
 
-== Remarks ==
+## Remarks
 
   * use localised text for non english clients
 
-== Notes ==
+## Notes=
 
   * Bag = `"bag"`, or localised string
 
@@ -38,17 +40,17 @@ Allows for customising a rule so it only works for a specific location.
 
   * Token = `"token"`, or `"currency"` or localised string
 
-== Examples ==
+## Examples
 
-{{{
+```
 loc( "bag" )
-}}}
+```
 
-{{{
+```
 loc( "gear" )
-}}}
+```
 
 french client:
-{{{
+```
 loc( "sac" )
-}}}
+```
