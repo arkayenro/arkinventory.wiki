@@ -20,7 +20,7 @@ Allows for customising a rule so it only works for a specific location.
 
   * use localised text for non english clients
 
-## Notes=
+## Notes
 
   * Bag = `"bag"`, or localised string
 
