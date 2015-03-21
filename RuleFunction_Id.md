@@ -1,14 +1,16 @@
-#summary Rule Functions > Id
+# Rule Functions > Id
 
-= id( arg1, ..., argN ) =
+```
+ud( arg1, ..., argN )
+```
 
 Checks if any of the supplied arguments match (or partially match) an item's !ArkInventory ID
 
-== Arguments ==
+## Arguments
 
   * arg1...N (numeric or string)
 
-== Remarks ==
+## Remarks
 
   * the complete item id can be found on the debug info menu
 
@@ -18,16 +20,16 @@ Checks if any of the supplied arguments match (or partially match) an item's !Ar
 
   * does not work on spells (pets and mounts)
 
-== Examples ==
+## Examples
 
-{{{
+```
 id( 1, 2, 3, 4, 5 )
-}}}
+```
 
-{{{
+```
 id( 1, "23:0:0" )
-}}}
+```
 
-{{{
+```
 id( "12:1:0:0:0:3", 54 )
-}}}
+```
