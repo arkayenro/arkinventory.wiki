@@ -1,15 +1,17 @@
-#summary Rule Functions > Count
+# Rule Functions > Count
 
-= count( arg ) =
+```
+count( arg )
+```
 
 Checks if the number of items in a stack is greater than or equal to arg
 
-== Arguments ==
+## Arguments
 
   * arg (numeric)
 
-== Examples ==
+## Examples
 
-{{{
+```
 count( 6 )
-}}}
+```
