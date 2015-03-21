@@ -29,4 +29,4 @@ the above "character classes" will only match on a single character, when you ne
 
 you can make these patterns as simple or as complex as you need to match the specific piece of text you're after.
 
-if you need more information you should google "lua string pattern" as there is a wealth of information already out there that goes into minute detail that would easily fill this page up by itself.
+if you need more information you should [google "lua string pattern"](https://www.google.com.au/search?q=%22lua+string+pattern%22) as there is a wealth of information already out there that goes into minute detail that would easily fill this page up by itself.

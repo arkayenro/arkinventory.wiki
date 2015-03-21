@@ -1,27 +1,29 @@
-#summary Rule Functions > MountType
+# Rule Functions > MountType
 
-= mounttype( arg1, ..., argN ) =
+```
+mounttype( arg1, ..., argN )
+```
 
 Checks if any of the supplied arguments matches a mounts type
 
-== Alias ==
+## Alias
 
   * `mtype`
 
-== Arguments ==
+## Arguments
 
   * arg1...N = mount type (single character, case insensitive)
 
-== Remarks ==
+## Remarks
 
-  * "L" = land
-  * "A" = flying
-  * "S" = water surface
-  * "U" = underwater
-  * "X" = ignored/unknown
+  * `"L"` = land
+  * `"A"` = flying
+  * `"S"` = water surface
+  * `"U"` = underwater
+  * `"X"` = ignored/unknown
 
 == Examples ==
 
-{{{
+```
 mounttype( "a", "L" )
-}}}
+```

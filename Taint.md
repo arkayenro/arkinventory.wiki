@@ -12,17 +12,20 @@ What you can do to diagnose which mod was the actual cause is listed below
   * enter the following on the chat line (copy and paste it)
   * `/console taintLog 1`
   * exit wow
- 
+
 
   * start wow
   * play until you get the error
   * quit wow
- 
+
+
   * check the logs\taint.log file and find the error
   * work backwards to find where the taint started
 
+
   * if you can find it then report it to the author of that mod
   * if you cant find it then submit the file in a ticket (dont expect a quick response because they arent fun reading)
+
 
   * start wow
   * enter the following on the chat line (copy and paste it)
@@ -35,7 +38,7 @@ note: there is a more detailed level of taint logging (2), you may be asked to p
 
 please dont set it to 2 unless asked, i dont want to look through level 2 logs unless i absolutely have to.
 
-You can read the log yourself or you can create a ticket and attach the log to it.
+You can read the log yourself or you can create an issue and attach the log to it.
 
 What you are looking for is the error at the end of the file, the variable that was tainted that caused the error, then go to the start of the file and see which mod actually tainted it first.  Sometimes it can be a chain of taint and it can take a bit of work to track it down but it can be done.
 

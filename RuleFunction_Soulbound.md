@@ -1,23 +1,25 @@
-#summary Rule Functions > Soulbound
+# Rule Functions > Soulbound
 
-= soulbound( ) =
+```
+soulbound( )
+```
 
 Checks if an item is soulbound
 
-== Alias ==
+## Alias
 
   * `sb`
 
-== Arguments ==
+## Arguments
 
   * None
 
-== Examples ==
+## Examples
 
-{{{
+```
 equip( ) and sb( ) and not outfit( )
-}}}
+```
 
-{{{
+```
 equip( ) and not sb( )
-}}}
+```

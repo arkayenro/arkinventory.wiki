@@ -1,10 +1,10 @@
 # Rule Functions > Id
 
 ```
-ud( arg1, ..., argN )
+id( arg1, ..., argN )
 ```
 
-Checks if any of the supplied arguments match (or partially match) an item's !ArkInventory ID
+Checks if any of the supplied arguments match (or partially match) an item's ArkInventory ID
 
 ## Arguments
 

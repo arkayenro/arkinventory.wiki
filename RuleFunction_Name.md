@@ -1,23 +1,25 @@
-#summary Rule Functions > Name
+# Rule Functions > Name
 
-= name( arg1, ..., argN ) =
+```
+name( arg1, ..., argN )
+```
 
 Checks if any of the supplied arguments are contained within the item's name
 
-== Arguments ==
+## Arguments
 
   * arg1...N (string) = pattern to search for
 
-== Remarks ==
+## Remarks
 
   * [StringMatching string patterns] can be used
 
-== Examples ==
+## Examples
 
-{{{
+```
 name( "elixir", "potion" )
-}}}
+```
 
-{{{
+```
 name( "scroll of" )
-}}}
+```

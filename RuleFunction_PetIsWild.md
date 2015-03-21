@@ -1,15 +1,17 @@
-#summary Rule Functions > PetIsWild
+# Rule Functions > PetIsWild
 
-= petiswild( ) =
+```
+petiswild( )
+```
 
 Checks if a companion pet is available in the wild or not (trappable)
 
-== Arguments ==
+## Arguments
 
   * None
 
-== Examples ==
+## Examples
 
-{{{
+```
 petiswild( )
-}}}
+```

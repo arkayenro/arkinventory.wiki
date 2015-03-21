@@ -1,15 +1,17 @@
-#summary Rule Functions > Stacks
+# Rule Functions > Stacks
 
-= stacks( ) =
+```
+stacks( )
+```
 
 Checks if the item can stack
 
-== Arguments ==
+## Arguments
 
   * none
 
-== Examples ==
+## Examples
 
-{{{
+```
 stacks( )
-}}}
+```

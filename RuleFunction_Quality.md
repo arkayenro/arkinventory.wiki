@@ -1,24 +1,26 @@
-#summary Rule Functions > Quality
+# Rule Functions > Quality
 
-= quality( arg1, ..., argN ) =
+```
+quality( arg1, ..., argN )
+```
 
 Checks if any of the supplied arguments match an items quality
 
-== Alias ==
+## Alias
 
  * `q`
 
-== Arguments ==
+## Arguments
 
  * arg1..N (numeric or string) = item quality
 
-== Remarks ==
+## Remarks
 
   * you can use either the numeric or text value as an argument
 
   * text values must be in the clients language
 
-== Notes ==
+## Notes
 
   * 0 or "Poor" = grey
 
@@ -36,19 +38,19 @@ Checks if any of the supplied arguments match an items quality
 
   * 7 or "Heirloom" = gold
 
-== Examples ==
+## Examples
 
 epic items
-{{{
+```
 q( 4 )
-}}}
+```
 
 poor items
-{{{
+```
 q( "poor" )
-}}}
+```
 
 legendary and artifact items
-{{{
+```
 q( 5, "artifact" )
-}}}
+```

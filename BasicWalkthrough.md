@@ -53,4 +53,4 @@ One thing you do need to know about if you want to go any further and that is ho
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-controls.jpg)
 
-You can see in this image that the bag controls are set to use the bag settings - all the location controls default to using their own settings, but they don't have to.  If you want your bank to use the same settings as your bag then you can just change the settings option for it to bag and it'll end up looking the same
+You can see in this image that the bag controls are set to use the bag settings - all the location controls default to using their own settings, but they don't have to.  If you want your bank to use the same settings as your bag then you can just change the settings option for it to bag and it'll end up looking the same.

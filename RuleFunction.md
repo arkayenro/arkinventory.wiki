@@ -1,8 +1,6 @@
-#summary Rule Functions
+# Rule Functions
 
-= Rule Functions =
-
-== General ==
+## General
 
 rule formulas essentially equate to either true or false depending on the functions and arguments you give.  false means an item didn't match, true means it did and will be assigned to that rule.
 
@@ -12,19 +10,19 @@ don't forget that there are system categories for the basic stuff, ie trash, ski
 
 when creating a rule formula, try to keep it as simple and short as possible, eg;
 
-{{{
+```
 type( "armor" ) and subtype( "cloth" ) or subtype( "leather" ) or subtype( "mail" )
-}}}
+```
 
 this does 3 separate calls to the subtype function.  you should always try and compress any same function or comparisons down to a single function call where possible. eg;
 
-{{{
+```
 type( "armor" ) and subtype( "cloth","leather","mail" )
-}}}
+```
 
-this would be quicker (although that particular function is pretty fast anyway), but some functions, like outfit( ), are fairly intensive so calling them as little as possible is good.
+this would be quicker (although that particular function is pretty fast anyway), but some functions, like `outfit( )`, are fairly intensive so calling them as little as possible is good.
 
-== Basics ==
+## Basics
 
   * function names are case sensitive, they need to be lowercase
 
@@ -32,63 +30,65 @@ this would be quicker (although that particular function is pretty fast anyway),
 
   * the arguments passed to a function are normally case insensitive (converted to lower case for matching purposes), unless that function specifically requires an exact case match (eg periodictable)
 
+  * carriage return and line feed are replaced with spaces
+
   * leading and trailing spaces are trimmed from all arguments
 
   * code changes can cause a rule to become "damaged", it that happens it will be flagged as damaged and will not be used until it is corrected and resaved
 
   * where a rule takes multiple arguments it functions as an explicit or. eg `name( "scroll", "elixir", "potion" )` is equivalent to `name( "scroll" ) or name( "elixir" ) or name( "potion" )`
 
-== Functions ==
+## Functions
 
-  * [RuleFunction_Soulbound Soulbound]
+  * [Soulbound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound)
 
-  * [RuleFunction_Name Name]
+  * [Name](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Name)
 
-  * [RuleFunction_Id Id]
+  * [Id](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Id)
 
-  * [RuleFunction_Type Type]
+  * [Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Type)
 
-  * [RuleFunction_SubType Sub Type]
+  * [Sub Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_SubType)
 
-  * [RuleFunction_EquipLocation Equip Location]
+  * [Equip Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_EquipLocation)
 
-  * [RuleFunction_PeriodicTable Periodic Table]
+  * [Periodic Table](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PeriodicTable)
 
-  * [RuleFunction_Tooltip Tooltip]
+  * [Tooltip](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Tooltip)
 
-  * [RuleFunction_Quality Quality]
+  * [Quality](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Quality)
 
-  * [RuleFunction_ItemLevelStat Item Level (stat)]
+  * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat)
 
-  * [RuleFunction_ItemLevelUse Item Level (use)]
+  * [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse)
 
-  * [RuleFunction_Outfit Outfit]
+  * [Outfit](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Outfit)
 
-  * [RuleFunction_Trash Trash]
+  * [Trash](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Trash)
 
-  * [RuleFunction_Count Count]
+  * [Count](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Count)
 
-  * [RuleFunction_Stacks Stacks]
+  * [Stacks](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Stacks)
 
-  * [RuleFunction_Bag Bag]
+  * [Bag](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Bag)
 
-  * [RuleFunction_Location Location]
+  * [Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Location)
 
-  * [RuleFunction_CharacterLevelRange Character Level Range]
+  * [Character Level Range](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_CharacterLevelRange)
 
-  * [RuleFunction_VendorPriceUnder Vendor Price Under]
+  * [Vendor Price Under](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceUnder)
 
-  * [RuleFunction_VendorPriceOver Vendor Price Over]
+  * [Vendor Price Over](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceOver)
 
-  * [RuleFunction_Usable Usable]
+  * [Usable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Usable)
 
 
-  * [RuleFunction_PetType Pet Type]
+  * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType)
 
-  * [RuleFunction_PetCanBattle Pet Can Battle]
+  * [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle)
 
-  * [RuleFunction_PetIsWild Pet Is Wild]
+  * [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
 
-== Example Rules ==
+## Example Rules
 
-Some example rules can be found [Rule_Examples here]
+Some example rules can be found [here](https://github.com/arkayenro/arkinventory/wiki/Rule_Examples)

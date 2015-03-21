@@ -2,7 +2,9 @@
 
 if you want to toggle a window via a macro you can use the following code;
 
-    /run ArkInventory.Frame_Main_Toggle( ArkInventory.Const.Location.xyz )
+```
+/run ArkInventory.Frame_Main_Toggle( ArkInventory.Const.Location.xyz )
+```
 
 where `xyz` is one of; `Bag, Bank, Vault, Void, Mail, Wearing, Pet, Mount, Token` (case sensitive)
 

@@ -1,25 +1,27 @@
-#summary Rule Functions > PetType
+# Rule Functions > PetType
 
-= pettype( arg1, ..., argN ) =
+```
+pettype( arg1, ..., argN )
+```
 
 Checks if any of the supplied arguments matches a pets type
 
-== Alias ==
+## Alias
 
   * `ptype`
 
-== Arguments ==
+## Arguments
 
   * arg1...N = pet type (string or number)
 
-== Remarks ==
+## Remarks
 
   * arg must be in the clients language
 
   * a pets type can be found on the debug info menu for that pet
 
-== Examples ==
+## Examples
 
-{{{
+```
 pettype( "humanoid", 9 )
-}}}
+```

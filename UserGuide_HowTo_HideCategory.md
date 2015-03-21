@@ -16,4 +16,6 @@ If you want to hide a category from normal view (they always display in edit mod
 
   * From that menu click on `Hide` to toggle the categories hidden status (it will tick or untick this option and change the colour of the category in the parent menu)
 
-  * Exit Edit mode and your category will now be either hidden or displayed depending on the choice you made.
+  * Exit edit mode and your category will now be either hidden or displayed depending on the choice you made.
+
+You can toggle the display of hidden items by right clicking on the refresh icon

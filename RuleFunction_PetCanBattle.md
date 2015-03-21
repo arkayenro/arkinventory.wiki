@@ -1,15 +1,17 @@
-#summary Rule Functions > PetCanBattle
+# Rule Functions > PetCanBattle
 
-= petcanbattle( ) =
+```
+petcanbattle( )
+```
 
 Checks if a companion pet is a battle pet or not
 
-== Arguments ==
+## Arguments
 
   * None
 
-== Examples ==
+## Examples
 
-{{{
+```
 petcanbattle( ) and sb( )
-}}}
+```
