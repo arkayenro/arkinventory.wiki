@@ -18,12 +18,14 @@ The Cleanup process is as follows;
 
 The Restack process is as follows;
   * Bag
-    * Compact (compresses all items into as few stacks as possible)
-    * Consolidate (fill up empty profession slots with items from normal bags)
+    * Compact
+      * compress all items into as few stacks as possible
+    * Consolidate
+      * fill up empty profession slots with items from normal bags
 
   * Bank
     * Compact
-      * compresses all items into as few stacks as possible
+      * compress all items into as few stacks as possible
       * if Deposit all Reagents is enabled top up any non full stacks with items from your bags
 
     * Consolidate
@@ -31,10 +33,6 @@ The Restack process is as follows;
       * fill up empty profession slots with items from normal bank slots
       * if Deposit all Reagents is enabled fill up empty profession slots with items from your bags
 
-      * fill up empty reagent bank slots with crafting items from normal slots
-
-
-If the Deposit All Reagents is enabled and you are Restacking the bank then the follwoing will also happen;
-  * Compact will 
-  * Consolidate
-
+      * if Regent Bank is unlocked - fill up empty reagent bank slots with items from normal bank slots
+      * if Regent Bank is unlocked and Deposit all Reagents is enabled fill up empty reagent bank slots with items from your bags
+      * if Deposit all Reagents is enabled fill up empty bank slots with items from your bags
