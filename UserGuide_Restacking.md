@@ -22,7 +22,7 @@ The Restack process is as follows;
   * Compact
     * compress all items into as few stacks as possible
   * Consolidate
-    * fill up empty profession slots with items from normal bags
+    * fill up empty profession slots with items from standard slots
 
 * Bank
   * Compact
