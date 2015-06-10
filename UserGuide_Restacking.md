@@ -30,8 +30,8 @@ The Restack process is as follows;
     * if Deposit all Reagents is enabled top up any non full stacks with items from your bags
   * Consolidate
     * if Regent Bank is unlocked - fill up empty profession slots with items from the reagent bank
-    * fill up empty profession slots with items from normal bank slots
+    * fill up empty profession slots with items from standard bank slots
     * if Deposit all Reagents is enabled fill up empty profession slots with items from your bags
-    * if Regent Bank is unlocked - fill up empty reagent bank slots with items from normal bank slots
+    * if Regent Bank is unlocked - fill up empty reagent bank slots with items from standard bank slots
     * if Regent Bank is unlocked and Deposit all Reagents is enabled fill up empty reagent bank slots with items from your bags
     * if Deposit all Reagents is enabled fill up empty bank slots with items from your bags
