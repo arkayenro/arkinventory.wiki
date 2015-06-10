@@ -2,7 +2,7 @@
 
 ensure you make a backup copy of your saved variables file before installing a beta version - you cannot revert back to an older version without that backup.
 
-your saved variable file is normally located in `\World of Warcraft\WTF\Account\yourwowaccountname\SavedVariables\ArkInventory.lua`
+your saved variable file is normally located in `...\World of Warcraft\WTF\Account\yourwowaccount\SavedVariables\ArkInventory.lua`
 
 a simple way to back it up is to just do a copy and paste then rename the new file (using the version number of AI is a good idea), eg `ArkInventory-3-01-09.lua`
 
