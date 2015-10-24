@@ -6,4 +6,4 @@ note: Always make sure the game is shut down when making the backups
 
 Your game client will create a backup of `ArkInventory.lua` as `ArkInventory.bak` every now and then (im not sure what the trigger is) so if yours gets corrupted or goes missing and you have no backups of your own then you should try renaming that file back to `ArkInventory.lua` to see if that works (rename the current file to `ArkInventory.old` first).
 
-If it all fails then theres no much you can do but start again - so please make backups
+If it all fails then theres not much you can do but start again from scratch - so please make backups
