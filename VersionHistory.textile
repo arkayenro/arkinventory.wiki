@@ -1,3 +1,19 @@
+*3.05.12 (23-NOV-2015)*
+ * fixed - issue with aborting a restack when leaving bank/vault
+ * fixed - issue with item counts on merchant cost itemstring
+ * added - workaround/fix for issue with item counts on tradeskill results and reagents due to invalid hyperlink returned by blizzard
+ 
+*3.05.11 (21-JUL-2015)*
+ * updated - draenor flying capability
+
+*3.05.10 (13-JUL-2015)*
+ * fixed - issue with tint unusable overlay
+ * fixed - issue with battlepet tooltips at the auction house
+ 
+*3.05.09 (09-JUL-2015)*
+ * fixed - issue with /ai track
+ * removed - references to LibItemUpgradeInfo-1.0
+
 *3.05.08 (08-JUL-2015)*
  * fixed - issue with inserting bars
 
