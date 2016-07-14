@@ -16,7 +16,7 @@ Checks if any of the supplied arguments matches an items type
 
 ## Remarks
 
-  * arg must be in the clients language
+  * text must be in the clients language
 
   * an items type can be found on the debug info menu for that item
 
