@@ -93,7 +93,7 @@ this would be quicker (although that particular function is pretty fast anyway),
 
   * [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
 
-  * Mount Type
+  * [Mount Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_MountType)
 
 ## Example Rules
 
