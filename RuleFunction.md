@@ -40,6 +40,8 @@ this would be quicker (although that particular function is pretty fast anyway),
 
 ## Functions
 
+  * [Accountbound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Accountbound)
+
   * [Soulbound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound)
 
   * [Name](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Name)
