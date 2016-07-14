@@ -12,7 +12,7 @@ Checks if any of the supplied arguments matches an items in-game subtype
 
 ## Remarks
 
-  * values must be in the clients language
+  * text values must be in the clients language
 
   * an items subtype can be found on the debug info menu for that item
 
