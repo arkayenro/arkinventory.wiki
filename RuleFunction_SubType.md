@@ -23,5 +23,5 @@ type( "armor" ) and subtype( "leather" )
 ```
 
 ```
-type( "gem" ) and subtype( "yellow", "red" )
+type( "gem" ) and subtype( "haste", "mastery" )
 ```
