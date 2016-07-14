@@ -8,7 +8,7 @@ Checks if any of the supplied arguments matches an items in-game subtype
 
 ## Arguments
 
-  * arg1...N (string or number) = subtype
+  * arg1...N = subtype (string or number)
 
 ## Remarks
 
