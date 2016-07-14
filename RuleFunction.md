@@ -82,12 +82,16 @@ this would be quicker (although that particular function is pretty fast anyway),
 
   * [Usable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Usable)
 
+  * Item Family
+
 
   * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType)
 
   * [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle)
 
   * [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
+
+  * Mount Type
 
 ## Example Rules
 
