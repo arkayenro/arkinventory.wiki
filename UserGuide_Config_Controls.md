@@ -34,6 +34,15 @@ Defines which point of the ArkInventory window to anchor (keep in the same spot 
 
 If enabled will lock the ArkInventory window in place so it cannot be moved around
 
-### Settings
+### Design
 
-Assigns a setting for this location.  Settings are like mini profiles, each location has it's own default but you can change it here if, for example, you want to use the same settings as another location so they get displayed in the same way.
+Assigns settings for this location.  Settings are like mini profiles.
+
+#### Stlye:
+Styles are made up of "paint" type options.  
+
+#### Layout:
+Layouts determine which Categories go on which bar, they also hold all the custom settings for a bar, eg background or border colour, its name, sort method, etc
+
+#### Category Set:
+Category Sets determine which categories (Custom and Rule) are enabled or disabled and what items are assigned to the Custom Category.  The System Categories are always enabled.
