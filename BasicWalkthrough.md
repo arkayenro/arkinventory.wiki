@@ -38,7 +38,7 @@ Click on the ArkInventory location icon (top left), the click on Config
 
 Back to sorting.
 
-Follow these instructions [UserGuide_HowTo_Sorting How To > Sorting]
+Follow these instructions: [How To > Sorting](https://github.com/arkayenro/arkinventory/wiki/UserGuide_HowTo_Sorting)
 
 And now when we open the bag and see the difference the sorting makes
 
