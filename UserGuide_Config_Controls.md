@@ -39,10 +39,12 @@ If enabled will lock the ArkInventory window in place so it cannot be moved arou
 Assigns settings for this location.  Settings are like mini profiles.
 
 #### Stlye:
-Styles are made up of "paint" type options.  
+Styles determine how the window looks.
 
 #### Layout:
-Layouts determine which Categories go on which bar, they also hold all the custom settings for a bar, eg background or border colour, its name, sort method, etc
+Layouts determine which Categories go on which bar, they also hold all the custom settings for a bar, eg background or border colour, its name, sort method, etc.
+
+Layouts and Styles share a common data table, when you delete a Style youre also deleting the Layout
 
 #### Category Set:
 Category Sets determine which categories (Custom and Rule) are enabled or disabled and what items are assigned to the Custom Category.  The System Categories are always enabled.
