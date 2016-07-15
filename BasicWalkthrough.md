@@ -1,6 +1,6 @@
 # Basic Walk-through
 
-This is your basic walk-though, it's enough to get you going but not enough to so you know everything there is to know about !ArkInventory (theres just way too much stuff for that and you'll probably never need to use it anyway)
+This is your basic walk-though, it's enough to get you going but not enough to so you know everything there is to know about ArkInventory (theres just way too much stuff for that and you'll probably never need to use it anyway)
 
 ----
 *_Work In Progress / Under Construction_*
