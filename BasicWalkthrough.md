@@ -23,16 +23,18 @@ Actually the first thing you need to know is how to open the config screen, beca
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/blizzard-config.jpg)
 
- * click on the *Config* button to open the !ArkInventory config screen
+ * click on the *Config* button to open the ArkInventory config screen
 
-https://dl.dropbox.com/u/105603365/arkinventory/help/images/config-display.jpg
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-display.jpg)
 
 
 Now thats all a bit long and tedious but there is a shorter way.
 
-Click on the !ArkInventory location icon (top left), the click on Config
+Click on the ArkInventory location icon (top left), the click on Config
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/menu-config.jpg)
+
+(note: mention the keybinding at some point)
 
 Back to sorting.
 
