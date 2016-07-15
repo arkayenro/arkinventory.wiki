@@ -58,7 +58,7 @@ When entering an issue please make sure that you include the following;
 
 # Version History
 
-If you really want to see what got changed in each revision there is a `[VersionHistory.txt](https://github.com/arkayenro/arkinventory/wiki/VersionHistory)` file included that has all those details.  It's also in the Wiki (just click on the link above)
+If you really want to see what got changed in each revision there is a [`VersionHistory.txt`](https://github.com/arkayenro/arkinventory/wiki/VersionHistory) file included that has all those details.  It's also in the Wiki (just click on the link above)
 
 
 
