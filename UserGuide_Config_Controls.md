@@ -36,15 +36,16 @@ If enabled will lock the ArkInventory window in place so it cannot be moved arou
 
 ### Design
 
-Assigns settings for this location.  Settings are like mini profiles.
+Assigns settings for this location.  Settings are made of three different parts, Style, Layout and Category Set.
 
-#### Stlye:
-Styles determine how the window looks.
+**Styles** determine how the window looks.
 
-#### Layout:
-Layouts determine which Categories go on which bar, they also hold all the custom settings for a bar, eg background or border colour, its name, sort method, etc.
+**Layouts** determine which Categories go on which bar, they also hold all the custom settings for the bars, eg background or border colour, its name, sort method, etc.  Basically anything you do to a bar when in config mode is stored in the Layout.
 
-Layouts and Styles share a common data table, when you delete a Style youre also deleting the Layout
+Layouts and Styles share a common data record, so when you delete a Style you're also deleting the Layout part as well (and vice versa).  If you do delete one by accident you can just restore it (so long as you haven't purged it).
 
-#### Category Set:
-Category Sets determine which categories (Custom and Rule) are enabled or disabled and what items are assigned to the Custom Category.  The System Categories are always enabled.
+**Category Sets** determine which categories are enabled or disabled for the window, the System Categories are always enabled.
+
+It also stores which items are assigned to each Custom Category.
+
+By breaking the window settings up into these three parts you can re-use the individual parts across multiple locations
