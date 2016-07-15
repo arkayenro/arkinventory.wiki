@@ -19,7 +19,7 @@ Actually the first thing you need to know is how to open the config screen, beca
  * Press *Escape* to bring up the blizzard menu
  * Click on *Interface* to bring up the blizzard configuration menu
  * Click on the *Addons* tab to show all addons that can be configured via this method
- * Find !ArkInventory in the list and click on that, its blizzard config screen should now be on the right hand side of the window
+ * Find ArkInventory in the list and click on that - its blizzard config screen should now be on the right hand side of the window
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/blizzard-config.jpg)
 
