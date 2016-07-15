@@ -36,7 +36,7 @@ If enabled will lock the ArkInventory window in place so it cannot be moved arou
 
 ### Design
 
-Assigns settings for this location.  Settings are made of three different parts, Style, Layout and Category Set.
+Assigns a Design to for this location.  A Design is made up by three different parts, Style, Layout and Category Set.
 
 **Styles** determine how the window looks.
 
