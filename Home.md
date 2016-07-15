@@ -68,7 +68,7 @@ Currently empty, or at least nothing major. `ReadMe.txt` may have some entries.
 
 
 
-# Screenshots
-# Custom Categories
-# Rules
-# Data Broker Objects
+# [Screenshots](https://github.com/arkayenro/arkinventory/wiki/Screenshots)
+# [Custom Categories](https://github.com/arkayenro/arkinventory/wiki/CustomCategories)
+# [Rules](https://github.com/arkayenro/arkinventory/wiki/Rules)
+# [Data Broker Objects](https://github.com/arkayenro/arkinventory/wiki/DataBrokerObjects)
