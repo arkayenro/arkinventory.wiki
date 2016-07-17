@@ -2,6 +2,8 @@
 
 Each window is created from its Blueprint settings, it's set in the Control area, and is made up of three parts, a Style, a Layout, and a Category Set.
 
-The Style contains all the data on how the window should look (the pretty stuff), the Layout contains all the data on what category goes where, along with all the custom bar data, and the Category Set contains all the data on which categories are enabled and what category an item has been assigned.
+* The Style contains all the data on how the window should look (the pretty stuff)
+* The Layout contains all the data on what category goes where, along with all the custom bar data
+* The Category Set contains all the data on which categories are enabled/enabled, along with which category an item has been assigned.
 
-The Style and Layout share a data structure, called a Design, to make it slightly easier as it allows you to keep those two parts in a single record.
+The Style and Layout share a data structure, called a Design, to make it slightly easier, as it allows you to keep those two parts in a single record.
