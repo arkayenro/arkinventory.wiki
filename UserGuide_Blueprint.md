@@ -1,4 +1,4 @@
-# Blueprint
+# User Guide > Blueprint
 
 Each window is created from its Blueprint settings, these are pulled from three places, a Style, a Layout, and a Category Set.
 
