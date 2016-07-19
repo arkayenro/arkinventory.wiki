@@ -86,6 +86,8 @@ this would be quicker (although that particular function is pretty fast anyway),
 
   * Item Family
 
+  * [TSM Group](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSMGroup)
+
 
   * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType)
 
