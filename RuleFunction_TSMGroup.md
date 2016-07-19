@@ -14,9 +14,9 @@ Checks if the item in a TSM Group whose name matches any of the supplied argumen
 
 requires TradeSkillMaster 3 or higher
 
-in TSM, items from sub groups are displayed as members of the parent group.  the rule function is coded so that you can search for an item both ways, either exact matching the group name, or by adding the wildcard character (asterisk) to the end of the argument to check all sub groups as well (you would use the wildcard to match what you see displayed in TSM).
+in TSM, items from sub groups are displayed as members of the parent group.  the rule function is coded so that you can search for an item both ways, either exact matching the group name, or by adding the wildcard character (asterisk `*`) to the end of the argument to check all sub groups as well (you would use the wildcard to match what you see displayed in TSM).
 
-when doing a wildcard query be careful where you place the wildcard character.  eg "test*" will match a group name of test, but also test1 and test2, plus all their sub groups.  if you only want to check a specific parent group and all its sub groups you need to add the group separator tag -> to the end of the group name, and then the wildcard character.  eg "test->*"
+when doing a wildcard query be careful where you place the wildcard character.  eg `test*` will match a group name of `test`, but also `test1` and `test2`, plus all their sub groups.  if you only want to check a specific parent group and all its sub groups you need to add the group separator tag `->` to the end of the group name, and then the wildcard character.  eg `test->*`
 
 after adding/renaming/moving/deleting a group, or adding/removing an item to/from a group you will need to refresh the ArkInventory window to pick up those changes.
 
