@@ -73,6 +73,7 @@ Currently empty, or at least nothing major. `ReadMe.txt` may have some entries.
 
 
 # [Screenshots](https://github.com/arkayenro/arkinventory/wiki/Screenshots)
+# [Blueprints](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints)
 # [Custom Categories](https://github.com/arkayenro/arkinventory/wiki/CustomCategories)
 # [Rules](https://github.com/arkayenro/arkinventory/wiki/Rules)
 # [Data Broker Objects](https://github.com/arkayenro/arkinventory/wiki/DataBrokerObjects)
