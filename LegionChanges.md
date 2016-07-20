@@ -1,4 +1,6 @@
-# Changes in Legion;
+# Changes in Legion
+
+Yes, I know, change is painful, welcome to Legion.  Hopefully you'll appreciate it (eventually).
 
 * The upgrade code should have transferred the majority of your settings over to the new format, if it hasnt for whatever reason, or this is a new character, you will need to do the following;
 
