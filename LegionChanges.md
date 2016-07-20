@@ -25,6 +25,9 @@ Yes, I know, change is painful, welcome to Legion.  Hopefully you'll appreciate 
 
 * Because of the above changes profiles are no longer used to store data so it wont matter which profile you select.  You should actually change to all of your profiles so that the upgrade code can convert any data in them.
 
+
+* categories are now disabled by default, theyre just like rules used to be.  when you assign a category or rule to a bar and it wont do anything until you also enable it (as you assign it to the bar, or even beforehand, mouse over to the left and click on enable)
+
 * your font has been reset so you'll need to set it again.  its under General.
 
 * frame strata is now under Settings > Designs > Window > Style
