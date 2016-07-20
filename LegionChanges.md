@@ -2,6 +2,8 @@
 
 Yes, I know, change is painful, welcome to Legion.  Hopefully you'll appreciate it (eventually).
 
+* Read about [Blueprints](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) first, it will help to understand how the new system works
+
 * The upgrade code should have transferred the majority of your settings over to the new format, if it hasnt for whatever reason, or this is a new character, you will need to do the following;
 
     * Open the Configuration page (interface > addons menu or one of the various other ways)
