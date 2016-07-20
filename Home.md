@@ -1,3 +1,7 @@
+# Changes in Legion
+
+Please [read them first](https://github.com/arkayenro/arkinventory/wiki/LegionChanges) they should provide some help
+
 # Beta Versions
 
 ensure you make a backup copy of your saved variables file before installing a beta version - you cannot revert back to an older version without that backup.
