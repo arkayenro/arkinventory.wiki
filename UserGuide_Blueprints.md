@@ -1,4 +1,4 @@
-# User Guide > Blueprint
+# User Guide > Blueprints
 
 Each window is created from its Blueprint settings, it's set in the Control area, and is made up of three parts, a Style, a Layout, and a Category Set.
 
