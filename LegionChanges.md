@@ -23,6 +23,8 @@
 
 * Because of the above changes profiles are no longer used to store data so it wont matter which profile you select.  You should actually change to all of your profiles so that the upgrade code can convert any data in them.
 
-* Your font has been reset so you'll need to set it again.  its under General.
+* your font has been reset so you'll need to set it again.  its under General.
 
 * frame strata is now under Settings > Designs > Window > Style
+
+* lots of other stuff i need to document
