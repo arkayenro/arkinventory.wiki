@@ -4,7 +4,7 @@
 
     * Open the Configuration page (interface > addons menu or one of the various other ways)
 
-        * go to Settings > Categories > Catregory Sets - there should be at least one entry named for the profile you used to have
+        * go to Settings > Categories > Category Sets - there should be at least one entry named for the profile you used to have
             * if there isnt an entry then your data is gone (sorry) and youll need to add one
             * type in a name of your choosing in the `Add` field and press `enter`
             * thats it, theres nothing to change on it from here
