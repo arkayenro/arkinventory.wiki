@@ -1,8 +1,8 @@
 # User Guide > Category Sets
 
-Category Sets contain data on which categories are enabled/disabled, along with which category an item has been assigned.
+`Category Sets` contain data on which categories are enabled/disabled, along with which category an item has been assigned.
 
-You don't edit this directly from the configuration page, you just create it there.  You make changes via Edit Mode to items and bars and that data is stored in the Category Set.
+You don't edit this directly from the configuration page, you just create it there.  You make changes via `Edit Mode` to items and bars and that data is stored in the `Category Set`.
 
 If you get a **`* Locked *`** warning you need to go into the Configuration and under **`Controls > Blueprints`** select a non-system `Category Set` (one that is numbered less than 9000, or does not have a * in front of its name)
 
