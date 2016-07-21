@@ -11,7 +11,7 @@ To create a Sort Method;
 
  * Open the config window
 
- * Click on Sort Methods
+ * Click on Settings > Sort Methods
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-sortmethod.jpg)
 
@@ -20,6 +20,10 @@ Here you see the system default sort method of Bag/Slot, it's options are all di
  * In the Add sort method entry field, enter a name for your sort method, we'll use *Standard*, and either press *Enter* or click on *Okay*, and you'll end up with a new sort method.
 
  * Click on your new sort method
+
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-sortmethod-new0.jpg)
+
+Change the Style from **`Bag / Slot`** to **`User Defined`**
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-sortmethod-new1.jpg)
 
@@ -35,21 +39,23 @@ As you can see, all the options are in red, this means they aren't being used.  
 
 Now we have our sort method created we need to tell the bag to use it as its default sorting, otherwise it's just going to stay the way it is.
 
- * Click on Settings
+ * Click on Settings > Designs
 
- * You should already be on the Bag tab
+ * You should be on the **`Default [1000]`** Design
 
- * Expand the Window option, if it's not already expanded
+ * Expand the Style option, if it's not already expanded
 
  * Click on Sorting
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-settings-window-sorting.jpg)
 
- * Click on the Style dropdown and select the sort method we just created
+ * Click on the **`Sort Method`** dropdown and select the sort method you just created
 
  * There is also the option for when you want items resorted.
-    * Tick `On Window Open` to sort your items when the window is opened, new items added while the window is open will not get sorted, you can either click on the Refresh icon to sort them or close close and re-open the window.
-    * Tick `Instant` to sort your items instantly, as soon as you use an item (eg ammo, potion) or pick up an item the window will sort (note that this can be intensive and should only be used if you really need it)
+    * Select `On Window Open` to sort your items when the window is opened, new items added while the window is open will not get sorted, you can either click on the Refresh icon to sort them or close and re-open the window.
+    * Select `Instant` to sort your items instantly, as soon as you use an item or pick up an item the window will sort (note that this can be intensive and should only be used if you really need it)
+    * Select `Manually` to sort your items manually.  You need to click on the refresh button for the items to be re-sorted
+
 
 ----
 
