@@ -1,8 +1,8 @@
 # User Guide > Layouts
 
-`Layouts` contain data on (add explanation)
+`Layouts` are the second half of a `Design`, they contain data on what category goes where, which ones are enabled, along with all the individual custom bar data (like sorting, name, colour)
 
-You don't edit this directly from the configuration page, you just create it there.  You make changes via Edit Mode to items and bars and that data is stored in the `Layout`.
+You don't edit them directly from the configuration page, you just create it there.  You make changes via Edit Mode to items and bars and that data is stored in the `Layout`.
 
 If you get a **`* Locked *`** warning you need to go into the Configuration and under **`Controls > Blueprints`** select a non-system `Layout` (one that is numbered less than 9000, or does not have a * in front of its name)
 
