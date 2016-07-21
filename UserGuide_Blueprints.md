@@ -7,3 +7,5 @@ Each window is created from its Blueprint settings, it's set in under Configurat
 * The [Category Set](https://github.com/arkayenro/arkinventory/wiki/UserGuide_CategorySets) contains all the data on which categories are enabled/disabled, along with which category an item has been assigned.
 
 The Style and Layout share a data structure, called a Design, to make it slightly easier, as it allows you to keep those two parts in a single record.
+
+By default you will get the **`[1000] Default`** Layout, Style and Category Set assigned to all locations.  This "default" is editable so you can make changes to it.  If you wish to revert to the actual defaults you can copy the System Design **`[9999] * Default`** to reset it.
