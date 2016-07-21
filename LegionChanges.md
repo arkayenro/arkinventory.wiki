@@ -21,7 +21,7 @@ Yes, I know, change is painful, welcome to Legion.  Hopefully you'll appreciate 
         * go to Controls > Bag
             * under Blueprint set the Style and Layout to the Design you added, and set the Category Set to the Category Set you added
 
-    * you can now setup your bags.  if you want to setup other locations you need to ensure that the Blueprint options for that location are not set to any of the defaults or you'll see a "*Locked*" warning message
+    * you can now setup your bags.  if you want to setup other locations you need to ensure that the Blueprint options for that location are not set to any of the system defaults or you'll see a "*Locked*" warning message, there is an unlocked default - [1000] Default that you can use
 
 
 
