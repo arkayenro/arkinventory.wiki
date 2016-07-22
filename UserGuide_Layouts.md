@@ -1,6 +1,6 @@
 # User Guide > Layouts
 
-`Layouts` are the second half of a `Design`, they contain data on what category goes where, which ones are enabled, along with all the individual custom bar data (like sorting, name, colour)
+`Layouts` are the second half of a `Design`, they contain data on what category goes where, along with all the individual custom bar data (like sorting, name, colour)
 
 You don't edit them directly from the configuration page, you just create it there.  You make changes via Edit Mode to items and bars and that data is stored in the `Layout`.
 
