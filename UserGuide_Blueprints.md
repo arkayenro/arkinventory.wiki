@@ -1,11 +1,13 @@
 # User Guide > Blueprints
 
-Each window is created from its Blueprint settings, it's set in under Configuration > Controls, and is made up of three parts, a Style, a Layout, and a [Category Set](https://github.com/arkayenro/arkinventory/wiki/UserGuide_CategorySets).
+Each window is created from its Blueprint settings, it's set in under Configuration > Controls, and is made up of three parts, a **`Style`**, a **`Layout`**, and a **`Category Set`**.
 
-* The [Style](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Styles) contains all the data on how the window should look (the pretty stuff)
-* The [Layout](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Layouts) contains all the data on what category goes where, along with all the custom bar data
-* The [Category Set](https://github.com/arkayenro/arkinventory/wiki/UserGuide_CategorySets) contains all the data on which categories are enabled/disabled, along with which category an item has been assigned.
+* The [**`Style`**](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Styles) contains all the data on how the window should look (the pretty stuff)
+* The [**`Layout`**](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Layouts) contains all the data on what category goes where, along with all the custom bar data
+* The [**`Category Set`**](https://github.com/arkayenro/arkinventory/wiki/UserGuide_CategorySets) contains all the data on which categories are enabled/disabled, along with which category an item has been assigned.
 
 The Style and Layout share a data structure, called a Design, to make it slightly easier, as it allows you to keep those two parts in a single record.
 
 By default you will get the **`[1000] Default`** Layout, Style and Category Set assigned to all locations.  This "default" is editable so you can make changes to it.  If you wish to revert to the actual defaults you can copy the System Design **`[9999] * Default`** to reset it.
+
+If you are trying to makes changes and the menus just display **` * Locked * `** then you've got the system default **`[9999] * Default`** assigned to one of the above options and you'll need to change it to the editable default or select another one that is editable.
