@@ -10,4 +10,4 @@ The Style and Layout share a data structure, called a Design, to make it slightl
 
 By default you will get the **`[1000] Default`** Layout, Style and Category Set assigned to all locations.  This "default" is editable so you can make changes to it.  If you wish to revert to the actual defaults you can copy the System Design **`[9999] * Default`** to reset it.
 
-If you are trying to makes changes and the menus just display **` * Locked * `** then you've got the system default **`[9999] * Default`** assigned to one of the above options and you'll need to change it to the editable default or select another one that is editable.
+If you are trying to makes changes and the menus just display **` * Locked * `** then you've got **`[9999] * Default`** (the system default) assigned to one of the above options and you'll need to change it to the editable default or select another one that is editable.
