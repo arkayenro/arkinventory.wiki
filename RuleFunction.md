@@ -67,6 +67,7 @@ this would be quicker (although that particular function is pretty fast anyway),
 
 Other players can write their own rule functions that you can download and use.  They work the same way as the system provided rule functions the only difference being that if you disable their mod then any rules using their function will become "damaged" and cannot be used until you either remove their rule function from the formula, or re-enable their mod.
 
+[Good For Me](https://mods.curse.com/addons/wow/arkinventoryrules_goodforme) is an enhanced version of the [Usable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Usable) function.
 
 ## Example Rules
 
