@@ -30,28 +30,24 @@ this would be quicker (although that particular function is pretty fast anyway),
 
   * the arguments passed to a function are normally case insensitive (converted to lower case for matching purposes), unless that function specifically requires an exact case match (eg periodictable)
 
-  * carriage return and line feed are replaced with spaces
-
   * leading and trailing spaces are trimmed from all arguments
 
-  * code changes can cause a rule to become "damaged", it that happens it will be flagged as damaged and will not be used until it is corrected and resaved
+  * code changes can cause a rule to become "damaged", it that happens then any rule using it will be flagged as damaged and will not be used until it is corrected and re-saved
 
-  * where a rule takes multiple arguments it functions as an explicit or. eg `name( "scroll", "elixir", "potion" )` is equivalent to `name( "scroll" ) or name( "elixir" ) or name( "potion" )`
+  * where a function takes multiple arguments it acts as an explicit or. eg `name( "scroll", "elixir", "potion" )` is equivalent to `name( "scroll" ) or name( "elixir" ) or name( "potion" )`
+
 
 ## Functions
 
-  * [Account Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Accountbound)
-  * [Soul Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound)
+  * [Account Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Accountbound), [Soul Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound)
   * [Name](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Name)
   * [Id](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Id)
-  * [Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Type)
-  * [Sub Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_SubType)
+  * [Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Type), [Sub Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_SubType)
   * [Equip Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_EquipLocation)
   * [Periodic Table](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PeriodicTable)
   * [Tooltip](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Tooltip)
   * [Quality](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Quality)
-  * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat)
-  * [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse)
+  * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat), [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse)
   * [Outfit](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Outfit)
   * [Trash](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Trash)
   * [Count](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Count)
@@ -59,19 +55,17 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Bag](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Bag)
   * [Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Location)
   * [Character Level Range](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_CharacterLevelRange)
-  * [Vendor Price Under](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceUnder)
-  * [Vendor Price Over](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceOver)
+  * [Vendor Price Under](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceUnder), [Vendor Price Over](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceOver)
   * [Usable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Usable)
   * Item Family
   * [TSM Group](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSMGroup)
-  * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType)
-  * [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle)
-  * [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
+  * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType), [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle), [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
   * [Mount Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_MountType)
+
 
 ## Third Party Rule Functions
 
-Other players can write their own rule functions that you can download and use.  They work the same way as the system provided rule functions the only difference being that if you disable their mod then any rules using their function will become damaged and cannot be used until you either remove their rule function from the formula, or re-enable their mod.
+Other players can write their own rule functions that you can download and use.  They work the same way as the system provided rule functions the only difference being that if you disable their mod then any rules using their function will become "damaged" and cannot be used until you either remove their rule function from the formula, or re-enable their mod.
 
 
 ## Example Rules
