@@ -41,61 +41,38 @@ this would be quicker (although that particular function is pretty fast anyway),
 ## Functions
 
   * [Account Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Accountbound)
-
   * [Soul Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound)
-
   * [Name](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Name)
-
   * [Id](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Id)
-
   * [Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Type)
-
   * [Sub Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_SubType)
-
   * [Equip Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_EquipLocation)
-
   * [Periodic Table](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PeriodicTable)
-
   * [Tooltip](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Tooltip)
-
   * [Quality](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Quality)
-
   * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat)
-
   * [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse)
-
   * [Outfit](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Outfit)
-
   * [Trash](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Trash)
-
   * [Count](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Count)
-
   * [Stacks](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Stacks)
-
   * [Bag](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Bag)
-
   * [Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Location)
-
   * [Character Level Range](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_CharacterLevelRange)
-
   * [Vendor Price Under](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceUnder)
-
   * [Vendor Price Over](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceOver)
-
   * [Usable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Usable)
-
   * Item Family
-
   * [TSM Group](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSMGroup)
-
-
   * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType)
-
   * [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle)
-
   * [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
-
   * [Mount Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_MountType)
+
+## Third Party Rule Functions
+
+Other players can write their own rule functions that you can download and use.  They work the same way as the system provided rule functions the only difference being that if you disable their mod then any rules using their function will become damaged and cannot be used until you either remove their rule function from the formula, or re-enable their mod.
+
 
 ## Example Rules
 
