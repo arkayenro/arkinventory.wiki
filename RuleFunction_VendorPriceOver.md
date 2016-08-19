@@ -4,7 +4,7 @@
 vpo( arg )
 ```
 
-Checks if the vendor price of the item/stack is greater than the arg value
+Checks if the vendor price of the item/stack is greater than or equal to the arg value
 
 ## Arguments
 
