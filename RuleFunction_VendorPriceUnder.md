@@ -4,7 +4,7 @@
 vpu( arg )
 ```
 
-Checks if the vendor price of the item/stack is less than the arg value
+Checks if the vendor price of the item/stack is less than or equal to the arg value
 
 ## Arguments
 
@@ -13,5 +13,5 @@ Checks if the vendor price of the item/stack is less than the arg value
 ## Examples
 
 ```
-vpu( 100 )
+vpu( 100000 )
 ```
