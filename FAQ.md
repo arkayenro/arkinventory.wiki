@@ -10,15 +10,6 @@ right click on the cleanup icon and select deposit all reagents
 if you want that to happen every time you do a cleanup (restack) enable the deposit all reagents option under the cleanup area in that same menu.
 
 ----
-## I'm getting an error about tokens and my bags dont open any more
-
-if you are using 3.03.11-12 and are having issues about a token class not existing try upgrading to 3.03.13 first.  if the error still persists type the line below into your chat window and press enter
-
-`/run ArkInventory.EraseSavedData( nil, ArkInventory.Const.Location.Token )`
-
-then logout and login (or `/reload`) that should erase all your token data and allow the mod to work.
-
-----
 ## My rules arent working
 
 see [Rule Functions](https://github.com/arkayenro/arkinventory/wiki/RuleFunction) and [Example Rules](https://github.com/arkayenro/arkinventory/wiki/Rule_Examples)
