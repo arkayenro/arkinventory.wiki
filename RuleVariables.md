@@ -12,6 +12,19 @@ i = the mostly internal object properties
 * i.q (number)
 * i.name (string)
 * i.h (string)
+* i.loc_id (number)
+* i.bag_id (number)
+* i.slot_id (number)
+* i.ab (boolean)
+* i.sb (boolean)
+* i.count (number)
+* i.r (boolean) readable
+* i.age (number)
+
+* i.fav (boolean) flagged as favourite (pets/mounts)
+* i.bp (boolean) battlepet
+* i.wp (boolean) wild pet
+
 
 osd = object string decoded.  each part of the object string broken down into its individual components
 * osd.class (string)
