@@ -1,4 +1,4 @@
-# Rule Function > ItemString
+# Rule Functions > ItemString
 
 ```
 itemstring( arg1, ..., argN )
