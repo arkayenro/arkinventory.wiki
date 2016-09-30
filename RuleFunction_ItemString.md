@@ -21,13 +21,13 @@ Checks if any of the supplied arguments match (or partially match) the Blizzard 
 ## Examples
 
 ```
-id( 1, 2, 3, 4, 5 )
+itemstring( 1, 2, 3, 4, 5 )
 ```
 
 ```
-id( 1, "empty:0:27" )
+itemstring( 1, "empty:0:27" )
 ```
 
 ```
-id( "item:12:1:0:0:0:3", "spell:54" )
+itemstring( "item:12:1:0:0:0:3", "spell:54" )
 ```
