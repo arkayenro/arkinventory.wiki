@@ -12,6 +12,8 @@ Checks if any of the supplied arguments match (or partially match) the Blizzard 
 
 ## Remarks
 
+  * added in version 30714
+
   * the itemstring can be found on the debug info menu
 
   * partial matches can made, use a string to specify suffix, enchants and gems
