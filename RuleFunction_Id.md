@@ -1,3 +1,3 @@
 # Rule Functions > Id
 
-this rule function has been replace with the itemstring( ) function
+the Id rule function has been replaced with the [ItemString](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemString) rule function
