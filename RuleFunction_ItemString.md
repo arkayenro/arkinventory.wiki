@@ -16,9 +16,9 @@ Checks if any of the supplied arguments match (or partially match) the Blizzard 
 
   * the itemstring can be found on the debug info menu
 
-  * partial matches can made, use a string to specify suffix, enchants and gems
+  * partial matches are done so do not add a trailing : as the code will do that for you
 
-  * if argument is numeric it will be converted to an item itemstring
+  * if arg is numeric it will be converted to an item itemstring
 
 ## Examples
 
