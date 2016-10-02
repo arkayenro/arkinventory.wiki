@@ -12,7 +12,7 @@ Checks if any of the supplied arguments match (or partially match) the Blizzard 
 
 ## Remarks
 
-  * added in version 30714
+  * ensure you really want to use this function instead of a custom category (which is way less cpu)
 
   * the itemstring can be found on the debug info menu
 
