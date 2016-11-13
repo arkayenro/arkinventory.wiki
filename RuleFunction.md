@@ -59,7 +59,7 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Vendor Price Under](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceUnder), [Vendor Price Over](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceOver)
   * [Usable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Usable)
   * Item Family
-  * [TSM Group](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSMGroup)
+  * [TSM](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSM), [TSM Group](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSMGroup)
   * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType), [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle), [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
   * [Mount Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_MountType)
 
