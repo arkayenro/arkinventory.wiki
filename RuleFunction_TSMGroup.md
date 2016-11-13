@@ -20,6 +20,8 @@ when doing a wildcard query be careful where you place the wildcard character.  
 
 after adding/renaming/moving/deleting a group, or adding/removing an item to/from a group you will need to refresh the ArkInventory window to pick up those changes.
 
+A version of this rule that takes regex patters can be found [here](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSM)
+
 ## Examples
 
 ```
