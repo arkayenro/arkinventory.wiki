@@ -16,6 +16,8 @@ added in 30720
 
 requires TradeSkillMaster 3 or higher
 
+Group names are forced to lower case, your search pattern should take that into account
+
 Regex string patterns can be used so any "magic" regex character `( ) . % + - * ? [ ^ $` within the group name must be escaped with the `%` character.  Also the TSM group separator `->` must be escaped and replaced with `%->` or it will not match properly.
 
 after adding/renaming/moving/deleting a group, or adding/removing an item to/from a group you will need to refresh the ArkInventory window to pick up those changes.
