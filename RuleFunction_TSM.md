@@ -16,9 +16,7 @@ added in 30720
 
 requires TradeSkillMaster 3 or higher
 
-Regex string patterns can be used so any "magic" regex character `( ) . % + - * ? [ ^ $` within the arguments must be escaped with the `%` character.  At minimum the TSM group separator `->` must be replaced with `%->` or it will not match properly.
-
-in TSM, items from sub groups are displayed as members of the parent group.  the rule function is coded so that you can search for an item two ways, either exact matching the group name, or by adding a regex pattern to the end of the argument to check all sub groups as well (you would use the wildcard to match what you see displayed in TSM).
+Regex string patterns can be used so any "magic" regex character `( ) . % + - * ? [ ^ $` within the group name must be escaped with the `%` character.  Also the TSM group separator `->` must be escaped and replaced with `%->` or it will not match properly.
 
 after adding/renaming/moving/deleting a group, or adding/removing an item to/from a group you will need to refresh the ArkInventory window to pick up those changes.
 
