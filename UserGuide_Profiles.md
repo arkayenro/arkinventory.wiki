@@ -8,4 +8,4 @@ It is possible to create two (or more) profiles that use the same blueprint obje
 
 If you want profiles to be completely different you must use a different Style, Layout and Category Set.
 
-The point of having those blueprint objects separate from the profile is so they can be sahred (re-used) across multiple profiles without having to re-enter all the data again at the profile level.  It saves you a lot of time and saves me a lot of data storage/memory usage.
+The point of having those blueprint objects separate from the profile is so they can be shared (re-used) across multiple profiles without having to re-enter all the data again at the profile level.  You may like the same layout but want different sorting or categories for another character.  It saves you a lot of time and saves me a lot of data storage/memory usage.
