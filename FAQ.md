@@ -1,6 +1,10 @@
 # Frequently Asked Questions
 ----
 
+## Profiles don't work properly
+
+See [Profiles](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Profiles)
+
 ## Where is the deposit all reagents button?
 
 right click on the cleanup icon and select deposit all reagents
