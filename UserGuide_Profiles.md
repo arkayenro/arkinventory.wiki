@@ -1,5 +1,5 @@
 
-Profiles in ArkInventory are now just a container for the three Blueprint objects, they dont do anything else.
+Profiles in ArkInventory are now just a container for the three [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprint) objects, they dont do anything else.
 
 In most mods you could just change to a different profile and you would end up with a completely different setup but with ArkInventory that may not be the case as the actual config data is stored in those three objects, not the profile itself.
 
