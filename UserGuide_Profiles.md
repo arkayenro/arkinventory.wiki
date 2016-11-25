@@ -6,6 +6,6 @@ In most mods you could just change to a different profile and you would end up w
 
 It is possible to create two (or more) profiles that use the same blueprint objects and when you switch between them nothing will happen and, any changes you make in one will happen to the other, because they use the same Blueprint objects (which is where the config is actually stored).
 
-If you want profiles to be completely different you must use a different Style, Layout and Category Set.  The point of having those blueprint objects separate from the profile is so they can be sahred (re-used) across multiple profiles without having to re-enter all the data again at the profile level.
+If you want profiles to be completely different you must use a different Style, Layout and Category Set.
 
-It saves you a lot of time and saves me a lot of data storage/memory usage.
+The point of having those blueprint objects separate from the profile is so they can be sahred (re-used) across multiple profiles without having to re-enter all the data again at the profile level.  It saves you a lot of time and saves me a lot of data storage/memory usage.
