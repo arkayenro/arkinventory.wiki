@@ -1,3 +1,4 @@
+# User Guide > Profiles
 
 Profiles in ArkInventory are now just a container for the three [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects, they dont do anything else.
 
