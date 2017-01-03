@@ -16,11 +16,11 @@ requires ArkInventory 30720 or higher
 
 requires TradeSkillMaster 3 or higher
 
-The TSM Group names returned are forced to lower case, your arguments are not (as some regex codes are uppercase) your search pattern needs to take that into account
-
 Regex string patterns can be used so any "magic" regex character `( ) . % + - * ? [ ^ $` within the group name must be escaped with the `%` character.  Also the TSM group separator `->` must be escaped and replaced with `%->` or it will not match properly.
 
-after adding/renaming/moving/deleting a group, or adding/removing an item to/from a group you will need to refresh the ArkInventory window to pick up those changes.
+The TSM Group names returned are forced to lower case, your arguments are not (as some regex codes are uppercase) your search pattern needs to take that into account.
+
+After adding/renaming/moving/deleting a group, or adding/removing an item to/from a group you will need to refresh the ArkInventory window to pick up those changes.
 
 ## Examples
 
