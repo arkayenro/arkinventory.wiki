@@ -1,7 +1,7 @@
 # Rule Functions > TSM
 
 ```
-tsm( arg1, ..., argN )
+tsm( "arg1", ..., "argN" )
 ```
 
 Checks if the item in a TSM Group whose name matches any of the supplied arguments
