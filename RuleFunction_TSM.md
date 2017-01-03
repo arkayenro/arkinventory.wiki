@@ -12,7 +12,7 @@ Checks if the item in a TSM Group whose name matches any of the supplied argumen
 
 ## Remarks
 
-added in 30720
+requires ArkInventory 30720 or higher
 
 requires TradeSkillMaster 3 or higher
 
