@@ -66,8 +66,6 @@ info = the in game information about the object
 example
 
 ```
-info.class == "item" and info.equiploc ~= "" and bonusid[665]
+info.class == "item" and info.equiploc ~= "" and info.bonusid[665]
 ```
 any item, that is equipable, and has a bonus id of 665
-
-which you can write using the standard rule functions
