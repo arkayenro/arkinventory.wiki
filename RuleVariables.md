@@ -8,7 +8,12 @@ the rule variables are a collection of item properties added to the rule environ
 
 the following variables are available in the rule environment;
 
-i = internal object properties
+* i (table) = object properties
+* class (string) = object class
+* info (table) = in game information about the object
+* osd (table) = the object string broken down into its individual components
+
+## i
 * i.q (number, quality)
 * i.name (string)
 * i.h (string, hyperlink)
@@ -26,7 +31,7 @@ i = internal object properties
 * i.wp (boolean, is wild pet)
 
 
-osd = object string decoded.  each part of the object string broken down into its individual components
+## osd
 * osd[1 thru X] (each component of the hyperlink starting with class)
 * osd.h (string, clean itemstring)
 * osd.class (string)
@@ -55,7 +60,7 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * osd.status (number, 1 = active, 2 = depleted)
 * osd.bonusids[value1=true,valueX=true] (table of boolean, is nil if no affix ids, affix id is the key, use #osd.bonusids to work out how many there are)
 
-info = the in game information about the object
+## info
 * info.class (string)
 * info.id (number)
 * info.name (string)
@@ -69,7 +74,6 @@ info = the in game information about the object
 * info.equiploc (string)
 * info.texture (string)
 * info.vendorprice (number, -1 = unsellable)
-
 
 example
 
