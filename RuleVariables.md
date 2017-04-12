@@ -8,43 +8,46 @@ the rule variables are a collection of item properties added to the rule environ
 
 the following variables are available in the rule environment;
 
-i = the mostly internal object properties
-* i.q (number)
+i = internal object properties
+* i.q (number, quality)
 * i.name (string)
-* i.h (string)
+* i.h (string, hyperlink)
 * i.loc_id (number)
 * i.bag_id (number)
 * i.slot_id (number)
-* i.ab (boolean)
-* i.sb (boolean)
+* i.ab (boolean, accountbound)
+* i.sb (boolean, soulbound)
 * i.count (number)
-* i.r (boolean) readable
-* i.age (number)
+* i.r (boolean, can be read)
+* i.age (number, seconds since 1900 or something)
 
-* i.fav (boolean) flagged as favourite (pets/mounts)
-* i.bp (boolean) battlepet
-* i.wp (boolean) wild pet
+* i.fav (boolean, flagged as favourite pets/mount)
+* i.bp (boolean, is battlepet)
+* i.wp (boolean, is wild pet)
 
 
 osd = object string decoded.  each part of the object string broken down into its individual components
+* osd[1 thru X] (each component of the hyperlink starting with class)
+* osd.h (string, clean itemstring)
 * osd.class (string)
 * osd.id (number)
-* osd.itemstring (string)
-* osd.name (string)
-* osd.gemid[1..4] (table of number)
+* osd.slottype (number)
+
+(items)
+* osd.h2 (string)
 * osd.enchantid (number)
-* osd.sourceid (number)
-* osd.uniqueid (number)
+* osd.gemid[1 thru 4] (table of number)
 * osd.suffixid (number)
 * osd.suffixfactor (number)
-* osd.specid
+* osd.uniqueid (number)
+* osd.linklevel (number, note osd[10] is reset to 0)
+* osd.specid (number, note osd[11] is reset to 0)
 * osd.upgradeid
-* osd.linklevel
-* osd.bonusids[value1=true,valueX=true] (table of boolean, bonus id is key) use #osd.bonusids to work out how many there are
+* osd.sourceid (number, note osd[13] is reset to 0)
+* osd.bonusids[value1=true,valueX=true] (table of boolean, is nil if no bonus ids, bonus id is the key, use #osd.bonusids to work out how many there are)
+* osd.upgradelevel (number)
 
-these also exist, but are unknown at this time, they could be other sets of bonus ids
-* osd.unknown02[value1=true,valueX=true] use #osd.unknown02 work out how many there are
-* osd.unknown03[value1=true,valueX=true] use #osd.unknown03 to work out how many there are
+the remainder (typically the relic weapon gem ids) can only be accessed via their numeric entries.  use osd.custom to know where those start
 
 
 info = the in game information about the object
