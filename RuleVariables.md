@@ -34,7 +34,7 @@ osd = object string decoded.  each part of the object string broken down into it
 * osd.slottype (number)
 
 (items)
-* osd.h2 (string)
+* osd.h2 (string, internal version of h)
 * osd.enchantid (number)
 * osd.gemid[1 thru 4] (table of number)
 * osd.suffixid (number)
@@ -49,6 +49,11 @@ osd = object string decoded.  each part of the object string broken down into it
 
 the remainder (typically the relic weapon gem ids) can only be accessed via their numeric entries.  use osd.custom to know where those start
 
+(keystones)
+* osd.instance (number, instance id of the dungeon)
+* osd.level (number, mythic+ level)
+* osd.status (number, 1 = active, 2 = depleted)
+* osd.bonusids[value1=true,valueX=true] (table of boolean, is nil if no affix ids, affix id is the key, use #osd.bonusids to work out how many there are)
 
 info = the in game information about the object
 * info.class (string)
