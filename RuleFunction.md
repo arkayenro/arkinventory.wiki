@@ -63,6 +63,10 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType), [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle), [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
   * [Mount Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_MountType)
 
+## Environment Variables
+
+  * [Variables](https://github.com/arkayenro/arkinventory/wiki/RuleVariables)
+
 
 ## Third Party Rule Functions
 
