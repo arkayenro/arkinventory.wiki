@@ -35,7 +35,7 @@ at the moment there is only one variable available in the rule environment;
 * `i.osd.id` (number)
 * `i.osd.slottype` (number)
 
-(items)
+(item)
 * `i.osd.h2` (string, internal version of h)
 * `i.osd.enchantid` (number)
 * `i.osd.gemid[1..4]` (table of number)
@@ -51,7 +51,7 @@ at the moment there is only one variable available in the rule environment;
 
 the remainder (typically the relic weapon gem ids) can only be accessed via their numeric entries.  use `i.osd.custom` (number) to know where those start
 
-(keystones)
+(keystone)
 * `i.osd.instance` (number, instance id of the dungeon)
 * `i.osd.level` (number, mythic+ level)
 * `i.osd.status` (number, 1 = active, 2 = depleted)
