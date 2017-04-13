@@ -46,7 +46,7 @@ at the moment there is only one variable available in the rule environment;
 * `i.osd.specid` (number, note osd[11] is reset to 0)
 * `i.osd.upgradeid`
 * `i.osd.sourceid` (number, note osd[13] is reset to 0)
-* `i.osd.bonusids[value1=true,valueN=true]` (table of boolean, is nil if no bonus ids, bonus id is the key, use `#i.osd.bonusids` to work out how many there are)
+* `i.osd.bonusids[value1=true,...,valueN=true]` (table of boolean, is nil if no bonus ids, bonus id is the key, use `#i.osd.bonusids` to work out how many there are)
 * `i.osd.upgradelevel` (number)
 
 the remainder (typically the relic weapon gem ids) can only be accessed via their numeric entries.  use `i.osd.custom` (number) to know where those start
@@ -55,7 +55,7 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * `i.osd.instance` (number, instance id of the dungeon)
 * `i.osd.level` (number, mythic+ level)
 * `i.osd.status` (number, 1 = active, 2 = depleted)
-* `i.osd.bonusids[value1=true,valueN=true]` (table of boolean, is nil if no affix ids, affix id is the key, use `#i.osd.bonusids` to work out how many there are)
+* `i.osd.bonusids[value1=true,...,valueN=true]` (table of boolean, is nil if no affix ids, affix id is the key, use `#i.osd.bonusids` to work out how many there are)
 
 (battlepet)
 * `i.osd.species` (number)
