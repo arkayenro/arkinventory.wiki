@@ -1,7 +1,5 @@
 # Rule Variables (30708 or higher required)
 
-## General
-
 the rule environment is restricted, it has no access to anything except what i code in.  ie you cannot access any Lua functions, just basic operators and the rule functions.
 
 the rule variables are a collection of item properties added to the rule environment that you can access directly when writing your own rule formula.  they allow you greater flexibility when writing your formulas.
