@@ -56,6 +56,16 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * i.osd.status (number, 1 = active, 2 = depleted)
 * i.osd.bonusids[value1=true,valueX=true] (table of boolean, is nil if no affix ids, affix id is the key, use #i.osd.bonusids to work out how many there are)
 
+(battlepet)
+* i.osd.species (number)
+* i.osd.level (number)
+* i.osd.rarity (number, pet rarity)
+* i.osd.maxhealth (number)
+* i.osd.power (number)
+* i.osd.speed (number)
+* i.osd.guid (string)
+
+
 ## i.info
 * i.info.class (string)
 * i.info.id (number)
