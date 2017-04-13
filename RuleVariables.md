@@ -42,10 +42,10 @@ at the moment there is only one variable available in the rule environment;
 * `i.osd.suffixid` (number)
 * `i.osd.suffixfactor` (number)
 * `i.osd.uniqueid` (number)
-* `i.osd.linklevel` (number, note osd[10] is reset to 0)
-* `i.osd.specid` (number, note osd[11] is reset to 0)
+* `i.osd.linklevel` (number, note `osd[10]` is reset to 0)
+* `i.osd.specid` (number, note `osd[11]` is reset to 0)
 * `i.osd.upgradeid`
-* `i.osd.sourceid` (number, note osd[13] is reset to 0)
+* `i.osd.sourceid` (number, note `osd[13]` is reset to 0)
 * `i.osd.bonusids[id1=true,...,idN=true]` (table of boolean, is nil if no bonus ids, bonus id is the key, use `#i.osd.bonusids` to work out how many there are)
 * `i.osd.upgradelevel` (number)
 
