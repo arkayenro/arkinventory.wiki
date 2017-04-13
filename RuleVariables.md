@@ -85,6 +85,6 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 example
 
 ```
-i.info.class == "item" and i.info.equiploc ~= "" and i.info.bonusid[512]
+i.info.class == "item" and i.info.equiploc ~= "" and i.osd.bonusid[512]
 ```
 any item, that is equipable, and has a bonus id of 512 (timewarped)
