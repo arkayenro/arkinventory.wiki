@@ -17,13 +17,13 @@ i (table) = object properties
 * i.loc_id (number)
 * i.bag_id (number)
 * i.slot_id (number)
-* i.ab (boolean, accountbound)
-* i.sb (boolean, soulbound)
+* i.ab (boolean, is accountbound)
+* i.sb (boolean, is soulbound)
 * i.count (number)
 * i.r (boolean, can be read)
 * i.age (number, seconds since 1900 or something)
 
-* i.fav (boolean, flagged as favourite pets/mount)
+* i.fav (boolean, is flagged as favourite pets/mount)
 * i.bp (boolean, is battlepet)
 * i.wp (boolean, is wild pet)
 
