@@ -25,11 +25,11 @@ at the moment there is only one variable available in the rule environment;
 * `i.bp` (boolean, is battlepet)
 * `i.wp` (boolean, is wild pet)
 
-* `i.osd` (table, the object string broken down into its individual components)
-* `i.info` (table, in game information about the object)
+* `i.osd` (table, see below)
+* `i.info` (table, see below)
 
 
-## i.osd
+## i.osd (the object string broken down into its individual components)
 * `i.osd[1..n]` (table, each component of the itemstring, can be numeric or string depending on what it is)
 * `i.osd.h` (string, clean itemstring)
 * `i.osd.id` (number)
@@ -67,7 +67,7 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * `i.osd.guid` (string)
 
 
-## i.info
+## i.info (in game information about the object)
 * `i.info.class` (string)
 * `i.info.id` (number)
 * `i.info.name` (string)
@@ -85,6 +85,6 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 example
 
 ```
-i.info.class == "item" and i.info.equiploc ~= "" and i.info.bonusid[665]
+i.info.class == "item" and i.info.equiploc ~= "" and i.info.bonusid[512]
 ```
 any item, that is equipable, and has a bonus id of 512 (timewarped)
