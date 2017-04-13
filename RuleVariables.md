@@ -20,13 +20,13 @@ at the moment there is only one variable available in the rule environment;
 * `i.count` (number)
 * `i.r` (boolean, can be read)
 * `i.age` (number, seconds since 1900 or something)
-* `i.osd` (table, the object string broken down into its individual components)
-* `i.info` (table, in game information about the object)
 
-(battletpet)
 * `i.fav` (boolean, is flagged as favourite pets/mount)
 * `i.bp` (boolean, is battlepet)
 * `i.wp` (boolean, is wild pet)
+
+* `i.osd` (table, the object string broken down into its individual components)
+* `i.info` (table, in game information about the object)
 
 
 ## i.osd
