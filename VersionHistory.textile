@@ -1,3 +1,8 @@
+*3.07.27 ALPHA (xx-xxx-2017)*
+ * changed - cooldown event handling should use less cpu
+ * changed - code that stores the item name (the search frame had too many items with no name)
+ * fixed - item counts for some auction house items was not working (due to invalid item links in the tooltip)
+
 *3.07.26 (18-APR-2017)*
  * fixed - mythic keystones should now have an icon (had to temporarily hardcode it in)
  * changed - mythic keystone level value replaces the ilvl value
