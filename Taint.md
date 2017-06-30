@@ -1,10 +1,12 @@
 # Taint and Protected Functions
 
-ArkInventory is an Ace3 based mod and uses several of its shared libraries, as such ArkInventory is tagged as the owner of those libraries because it loaded them first (mods are loaded in alphabetical order and its usually first)
+ArkInventory is an Ace3 based mod and uses several of the shared libraries from it.
 
-Because of this when another mod taints one of the globals that taint can spread through the shared libraries into every mod and eventually it will generate an error and blame ArkInventory
+As ArkInventory is typically the first mod to load those libraries (mods are loaded in alphabetical order) it gets tagged as the "owner" of them and when something goes wrong it gets blamed.
 
-What you can do to diagnose which mod was the actual cause is listed below
+When a mod taints one of the globals that taint can spread through the shared libraries into every other mod and eventually it will generate an error blaming ArkInventory.
+
+What you can do to diagnose which mod was the actual cause of the taint is listed below;
 
 ## Details
 
