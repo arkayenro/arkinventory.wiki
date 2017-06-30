@@ -4,7 +4,7 @@ ArkInventory is an Ace3 based mod and uses several of the shared libraries from 
 
 As ArkInventory is typically the first mod to load those libraries (mods are loaded in alphabetical order) it gets tagged as the "owner" of them and when something goes wrong it gets blamed.
 
-When a mod taints one of the globals that taint can spread through the shared libraries into every other mod and eventually it will generate an error blaming ArkInventory.
+When a mod taints one of the globals that taint can spread through the shared libraries into every other mod that is using them and will eventually generate an error blaming ArkInventory.
 
 What you can do to diagnose which mod was the actual cause of the taint is listed below;
 
