@@ -1,4 +1,4 @@
-*3.07.36 (xx-xxx-2017)*
+*3.07.36 (30-OCT-2017)*
  * changed - (druid) if "use travel form" is selected as a mount then cat form will now be used when indoors
  * changed - mount action will now dismount you if you are in combat, mounted, and not flying (you used to have to attack/heal something to dismount)
  * updated - companion item/critter data to 7.3.0
