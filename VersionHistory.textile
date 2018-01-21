@@ -1,3 +1,12 @@
+*3.07.39 (21-JAN-2018)*
+ * changed - removed checks for zone flight spells for azeroth, northrend and pandaria due to blizzard removing those requirements
+
+*3.07.38 (17-JAN-2018)*
+ * changed - pet journal will get scanned when locked by another user on the same account (should help with missing pet icons)
+
+*3.07.37 (29-NOV-2017)*
+ * fixed - issue with ilvl sorting (was only catering for 3 digits)
+ 
 *3.07.36 (30-OCT-2017)*
  * changed - (druid) if "use travel form" is selected as a mount then cat form will now be used when indoors
  * changed - mount action will now dismount you if you are in combat, mounted, and not flying (you used to have to attack/heal something to dismount)
