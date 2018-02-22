@@ -30,11 +30,11 @@ Actually the first thing you need to know is how to open the config screen, beca
 
 Now thats all a bit long and tedious but there is a shorter way.
 
-Click on the ArkInventory location icon (top left), the click on Config
+Click on the ArkInventory location icon (top left), then click on Config
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/menu-config.jpg)
 
-(note: mention the keybinding at some point)
+You can also setup [KeyBindings](https://github.com/arkayenro/arkinventory/wiki/MacrosAndKeyBindings#keybindings) so you just press a key to open the config
 
 Back to sorting.
 
