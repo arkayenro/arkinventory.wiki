@@ -60,7 +60,7 @@ Try moving the window, if that doesn't help then it's most likely caused by the 
 see [User Guide > Explanations > Category Assignments](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Explanation_CategoryAssignment)
 
 ----
-## The first menu choice has gone off the screen so i can't click on the menu choice I want?=
+## The first menu choice has gone off the screen so i can't click on the menu choice I want?
 
 it's an issue with the menu library i use, if your mouse has a scroll-wheel you can scroll that to get the menu to scroll up until it's fully on screen.
 
