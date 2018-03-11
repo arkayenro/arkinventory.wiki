@@ -29,10 +29,8 @@ See [KeyBindings](https://github.com/arkayenro/arkinventory/wiki/MacrosAndKeyBin
   * check for viable water surface mounts, if you have any then use those
   * check for viable flying mounts, if you have any then use those
 
-fallbacks
-
-* check for viable water surface mounts, if you have any then use those
-
-* check for viable flying mounts, if you have any then use those
-
-* check for viable underwater mounts, if you have any then use those
+* if you still dont have a viable mount
+  * check for viable water surface mounts, if you have any then use those
+  * check for viable flying mounts, if you have any then use those
+  * check for viable underwater mounts, if you have any then use those
+  * output a warning message that you have no viable mounts
