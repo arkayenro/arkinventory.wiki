@@ -5,7 +5,7 @@
 
 See [KeyBindings](https://github.com/arkayenro/arkinventory/wiki/MacrosAndKeyBindings#keybindings)
 
-## How are they summoned?
+## How is a mount selected?
 
 * You are swimming/underwater
   * you arent holding down the shift key
