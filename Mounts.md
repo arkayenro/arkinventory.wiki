@@ -12,7 +12,8 @@ See [KeyBindings](https://github.com/arkayenro/arkinventory/wiki/MacrosAndKeyBin
     * check for viable underwater mounts, if you have any then use those
     * check for viable water surface mounts, if you have any then use those
   * you are holding down the shift key
-    * clear the shift key
+    * you can fly here
+      * clear the shift key
 
 * you can fly here
   * you arent holding down the shift key
