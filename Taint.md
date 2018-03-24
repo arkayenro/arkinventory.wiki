@@ -21,12 +21,12 @@ What you can do to diagnose which mod was the actual cause of the taint is liste
   * quit wow
 
 
-  * check the ...\logs\taint.log file and find the error
+  * check the ...\World of Warcraft\Logs\taint.log file and find the error
   * work backwards to find where the taint started
 
 
   * if you can find it then report it to the author of that mod
-  * if you cant find it then submit the file in a ticket (dont expect a quick response because they arent fun reading)
+  * if you cant find it then submit the file in a ticket (don't expect a quick response because they aren't fun reading)
 
 
   * start wow
