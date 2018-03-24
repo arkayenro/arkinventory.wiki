@@ -44,4 +44,4 @@ You can read the log yourself or you can create an issue and attach the log to i
 
 What you are looking for is the error at the end of the file, the variable that was tainted that caused the error, then go to the start of the file and see which mod actually tainted it first.  Sometimes it can be a chain of taint and it can take a bit of work to track it down but it can be done.
 
-The usual cause is UIDROPDOWN variables but occasionally an author will forget to make a variable local and instead they stomp on a global that blizzard has used and taint it.
+The usual cause is UIDROPDOWN variables, or nameplates in dungeons/raids, but occasionally an author will forget to make a variable local and instead they stomp on a global that blizzard has used and taint it.
