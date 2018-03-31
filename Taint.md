@@ -1,14 +1,16 @@
 # Taint and Protected Functions
 
-ArkInventory is an Ace3 based mod and uses several of the shared libraries from it.
+Taint is normal and expected, every variable an author adds to the global namespace is tainted, its only when you overwrite a blizzard global, and thus taint it, that you end up with issues.
 
-As ArkInventory is typically the first mod to load those libraries (mods are loaded in alphabetical order) it gets tagged as the "owner" of them and when something goes wrong it gets blamed.
+ArkInventory is an Ace3 based mod and uses several of its shared libraries.
 
-When a mod taints one of the globals that taint can spread through the shared libraries into every other mod that is using them and will eventually generate an error blaming ArkInventory.
+As ArkInventory is typically the first mod to load those libraries (mods are loaded in alphabetical order) it gets tagged as the "owner" of them.
+
+When a mod overwrites and taints one of the blizzard globals that taint spreads through the shared libraries into every other mod that is using them and when one eventually tries to access something that is secured the taint causes an error which will blame ArkInventory (as the owner of the shared libraries).
 
 What you can do to diagnose which mod was the actual cause of the taint is listed below;
 
-## Details
+## Procedure
 
   * start wow
   * enter the following on the chat line (copy and paste it)
@@ -44,4 +46,4 @@ You can read the log yourself or you can create an issue and attach the log to i
 
 What you are looking for is the error at the end of the file, the variable that was tainted that caused the error, then go to the start of the file and see which mod actually tainted it first.  Sometimes it can be a chain of taint and it can take a bit of work to track it down but it can be done.
 
-The usual cause is UIDROPDOWN variables, or nameplates in dungeons/raids, but occasionally an author will forget to make a variable local and instead they stomp on a global that blizzard has used and taint it.
+The usual cause is UIDROPDOWN variables, or nameplates in dungeons/raids, but occasionally an author will forget to make a variable local and instead they stomp on a blizzard global and taint it.
