@@ -17,26 +17,31 @@ What you can do to diagnose which mod was the actual cause of the taint is liste
   * `/console taintLog 1`
   * exit wow
 
+***
 
   * start wow
   * play until you get the error
   * quit wow
 
+***
 
-  * check the ...\World of Warcraft\Logs\taint.log file and find the error
-  * work backwards to find where the taint started
+  * move the ...\World of Warcraft\Logs\taint.log file to a safe location
 
-
-  * if you can find it then report it to the author of that mod
-  * if you cant find it then submit the file in a ticket (don't expect a quick response because they aren't fun reading)
-
+***
 
   * start wow
   * enter the following on the chat line (copy and paste it)
   * `/console taintLog 0`
   * exit wow
-  * start wow
-  * ignore errors until the issue is fixed
+
+***
+
+  * check the taint.log file (the one in the safe location) and find the error
+  * work backwards to find where the taint started
+  * if you can find it then report it to the author of that mod
+  * if you cant find it then submit the file in a ticket (don't expect a quick response because they aren't fun reading) - make sure you also include the error or i wont know what to look for
+
+***
 
 note: there is a more detailed level of taint logging (2), you may be asked to provide another (much more detailed taint log) after enabling that, if i cant figure out where its coming from in the basic taint log.
 
