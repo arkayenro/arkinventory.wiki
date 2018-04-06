@@ -25,7 +25,9 @@ What you can do to diagnose which mod was the actual cause of the taint is liste
 
 ***
 
-  * move the ...\World of Warcraft\Logs\taint.log file to a safe location
+  * move (or copy) the ...\World of Warcraft\Logs\taint.log file to a safe location
+
+_note: the log files are overwritten at each game load so if you dont do this step then the file you upload wont contain the error_
 
 ***
 
