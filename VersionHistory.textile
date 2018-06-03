@@ -1,3 +1,77 @@
+*3.08.00 r720-alpha (06-JUN-2018)*
+ * fixed - issue with coin icon missing for assigned categories set to auto-sell
+ * fixed - issue with item level being incorrect for languages with a ' in the item level tooltip text and the item has bonus ids
+ * fixed - toybox tooltips
+ * changed - item counts on tooltips are now processed in the background to minimise lag (there will always be some but it shouldnt be as bad as it was)
+ * added - list view (not finished)
+ * added - repuation window
+ * added - repitation object (not finished)
+ * changed - collection scanning code rebuilt
+ * changed - tooltip item count code rebuilt
+ * changed - item count code rebuilt
+ * removed - restriction for running on live servers
+ 
+*3.08.00 r719-alpha (22-MAY-2018)*
+ * fixed - issue with currency tooltips
+ * fixed - issue with item counts not always updating on tooltips
+ * changed - calculate item counts as the items are scanned to reduce mouseover lag (hopefully)
+ * changed - general code cleanup
+
+*3.08.00 r718-alpha (18-MAY-2018)*
+ * fixed - issue with item count clear code
+ * changed - inital lag spike on entering world transferred to first window open
+ * fixed - issue with export code
+ * workaround - issue with border texture getting mangled when the window is opened after the initial load (appears to be a blizzard issue)
+ * changed - general code cleanup
+ * note - there may be random debug output still active
+ 
+*3.08.00 r717-alpha (25-APR-2018)*
+ * changed - toc updated to 80000
+ * fixed - minor issues for BFA
+ * fixed - should error and disable if run on the live servers
+ * changed - pet and mount LDB objects now have a static icon
+
+*3.07.43 (05-APR-2018)*
+ * fixed - mount summon logic
+ * changed - window search frame - will now search against tooltip, equip location, item type, item subtype, and rarity
+ * changed - window search frame - single and double quotes are ignored (in both filter and search text)
+ * changed - window search frame - plain text searching enabled - regex patterns will no longer work
+ * added - support for tooltips from other mods that are linked via metatables to the gametooltip
+ * changed - search window - should be quicker now due to caching (at the expense of memory usage)
+ * changed - search window - plain text searching enabled - regex patterns will no longer work
+ * changed - search window - can be replaced with custom search mods
+ * changed - bag location name changed to backpack
+ * fixed - merchant currencies should show item counts (again)
+ * fixed - issue with clearing item glow on bag close
+ 
+*3.07.42 (07-MAR-2018)*
+ * fixed - issue with itemlinks getting added twice
+ * fixed - issue where clicking on an item in the bag/bank did nothing until after the window was refreshed for the first time
+ 
+*3.07.41 (06-MAR-2018)*
+ * added - config > general > new item glow > clear - option to clear the new item glow from all items when the window is closed
+ * fixed - issue with initial font height
+ * fixed - issue with config option for search font height
+ * fixed - issue with frames being called by other addons before they were created
+ * added - more config options for stack limit.  note: the identification option is extremely CPU intensive on the first load
+ * fixed - issue with pet scanning
+ * fixed - toybox scanning code updated to include new expansion filter
+ * fixed - issue with selected mounts not being deselected after you change their type
+ * fixed - opposite faction mounts should no longer show in the selection menu
+ * fixed - issue where unaligned pandaren were seeing the alliance only mounts when they shouldnt
+ * fixed - mounts you couldnt actually use were being included in the list of usable mounts (both mount.usable and spell.usable are now being checked)
+ * fixed - the use all for flying/surface mounts should now work properly and add your flying/surface mounts to your land mounts
+ * changed - mount selection code no longer uses the map
+ * changed - selecting use all (the old random) for mounts/pets will no longer clear your selections, its just overrides them when its enabled
+ * changed - use all has been set as enabled, you'll need to disable it to revert to your specific selections
+ * workaround - for flying issues with characters that never purchased the continent flying spells that were removed in 7.3.5 (affects kalimdor, eastern kingdoms, and northrend)
+ * changed - pet/mount use all can be random or sequential.  its always sequential when there are three or less usable pets/mounts
+ * added - config > companions > mounts > random - to allow for random/sequential selection
+ * added - config > companions > pets > random - to allow for random/sequential selection
+
+*3.07.40 (28-JAN-2018)*
+ * changed - collection scanning code
+
 *3.07.39 (21-JAN-2018)*
  * changed - removed checks for zone flight spells for azeroth, northrend and pandaria due to blizzard removing those requirements
 
