@@ -1,8 +1,8 @@
 # Screenshots
 
-## Accessing the Options Menu
+## Accessing the Config
 
-either through the blizzard addon menu system or you can assign a keybinding to open ArkInventory's options menu directly.
+either through the blizzard addon menu system or you can assign a keybinding to open ArkInventory's config directly.
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/blizzard-config.jpg)
 
