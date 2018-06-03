@@ -71,9 +71,9 @@
 
 *3.07.40 (28-JAN-2018)*
  * changed - collection scanning code
-
+ 
 *3.07.39 (21-JAN-2018)*
- * changed - removed checks for zone flight spells for azeroth, northrend and pandaria due to blizzard removing those requirements
+ * changed - removed checks for continent flight spells for azeroth, northrend and pandaria due to blizzard removing those requirements
 
 *3.07.38 (17-JAN-2018)*
  * changed - pet journal will get scanned when locked by another user on the same account (should help with missing pet icons)
@@ -87,7 +87,7 @@
  * updated - companion item/critter data to 7.3.0
  * added - bar menu option to set a minimum width (this might be a bit flaky, and will ignore window width if you set it for all the bars in that row)
  * added - bar menu option to set a maximum width
- * fixed - issue where GetItemFamily( ) appears to be returning nil
+ * fixed - restack code to handle potentially invalid returns from the blizzard api - GetItemFamily( )
  * fixed - issue with removing a bag from a slot
  * fixed - issue with emptying a bags contents (it no longer yields so may hit the script timer)
  * changed - window drawing should be better.  the initial window draw should be a lot better
@@ -160,7 +160,7 @@
  * added - keystone object class to stop error message (still needs work to integrate fully)
  
 *3.07.24 (24-MAR-2017)*
- * fixed - issue with sell junk limit option being inverted (it still has issues selling large number of items)
+ * fixed - issue with sell junk limit option being inverted (it still has issues selling large numbers of items)
  * added - option to disable showing the upgrade arrow under config > settings > styles / layouts > (id) > items > style > items (disabling shouldnt impact other mods, like pawn, that use it)
  * fixed - mount issue when reaching level 20 and not purchasing a riding skill locks out all mounts including the chauffered ones that youve been using up to level 20
  * fixed - illidari felstalker changed from flying to land mount
@@ -371,7 +371,7 @@
 *3.06.12 (21-JUL-2016)*
  * changed - edit mode should expand the window more sideways and less downwards
  * fixed - issue with data conversion, if you have a backup from 30512 please restore it and login again
-
+ 
 *3.06.11 (20-JUL-2016)*
  * fixed - issue with custom category item assignments not getting converted properly
  
@@ -532,7 +532,7 @@
  * changed - restack menu options
  * fixed - restack code (shouldnt move profession items, like the swiss army knife, into the bank any more, just crafting reagents that can go into that profession bag)
  * fixed - embeds for no-lib download
-
+ 
 *3.05.02 (25-JUN-2015)*
  * toc updated to 60200
  
@@ -579,7 +579,7 @@
  * fixed - issue with pet breed text when Battle Pet BreedID addon is not installed
  * fixed - issue with new item glow showing in offline locations
  * fixed - issue with offline items still fading when the option was disabled
-
+ 
 *3.04.20 (14-JAN-2015)*
  * added - new items category
  * added - config > settings > location > items > new items
@@ -588,7 +588,7 @@
  * updated - pet tooltips and code
  * changed - cosmetic issue with pet and mount totals in the status bar, they will now always show the total count (the option to swap between used/empty is ignored)
  * changed - translations (mostly around pet text)
- * fixed - issue with !LibDataBroker not having a TOC file so cant be loaded as standalone.  moved it back to being an included library
+ * fixed - issue with LibDataBroker not having a TOC file so cant be loaded as standalone.  moved it back to being an included library
 
 *3.04.19 (04-JAN-2015)*
  * changed - minor adjustment to the cleanup/restack code
@@ -603,20 +603,20 @@
  * fixed - LDB actions menu
 
 *3.04.17 (25-NOV-2014)*
- * added - libperiodictable libraries: !ClassSpell, !CurrencyItems, Gear, !GearSet, !InstanceLoot, !InstanceLootHeroic, !InstanceLootLFR, !TradeskillLevels, !TransmogSet
+ * added - libperiodictable libraries: ClassSpell, CurrencyItems, Gear, GearSet, InstanceLoot, InstanceLootHeroic, InstanceLootLFR, TradeskillLevels, TransmogSet
  * updated - external libraries
  * added - right click menu to cleanup icon to deposit all reagents
  * changed - ldb item tracking counts now include items from the bank
-
+ 
 *3.04.16 (11-NOV-2014)*
  * fixed - frame level issue causing items from the window underneath to be clickable/mouseoverable
  * removed - old frame level workaround code (new code should stop it from happening anyway)
  * removed - workaround code for savedvariables having weird decimal places
- * changed - moved keybindings from Other to !AddOns category in !KeyBindings interface
+ * changed - moved keybindings from Other to AddOns category in KeyBindings interface
  * updated - locale zhCN
 
 *3.04.15 (30-OCT-2014)*
- * changed - library layout changed (!LibDialog, !LibDataBroker, !LibStub and !CallbackHandler are now externals so if you use the nolib version please ensure you have those already installed)
+ * changed - library layout changed (LibDialog, LibDataBroker, LibStub and CallbackHandler are now externals so if you use the nolib version please ensure you have those already installed)
  * changed - pet scanning code
  * deleted - selected/ignored pets choices wiped (will revert to random) due to issue with list index value changing. using the global identifier value instead
  * fixed - issue with ldb and status frame showing an ERR or not updating the slot count
@@ -626,7 +626,7 @@
  * fixed - issue with sometimes not removing data from previous scans causing the window to not be able to be drawn
  * removed - soul shard tracking code (item will still be listed in the tracking until removed)
  * fixed - issue with icons in menus
-
+ 
 *3.04.13 (25-OCT-2014)*
  * fixed - dropping an item on the reagent bank "bag" will now move it to the reagent bank
  * added - to bag menu; assign to bag options (from blizzard bag options)
@@ -637,12 +637,12 @@
 *3.04.12 (23-OCT-2014)*
  * fixed - issue where it wasnt resetting the items back to the top when exiting edit mode after scrolling
  * fixed - guild bank tab icons
- * added - to cleanup menu; reverse cleanup and loot to leftmost (from blizzard interface options)
-
+ * added - to bag menu; cleanup options; reverse cleanup and loot to leftmost (from blizzard interface options)
+ 
 *3.04.11 (22-OCT-2014)*
  * changed - maximum container frame height increased to 2000
- * changed - default height set to 2000
-
+ * changed - default container height set to 2000
+ 
 *3.04.10 (22-OCT-2014)*
  * changed - all locations now have a maximum height for the container frame, it will scroll the items if there are too many to fit and shrink to fit if less
  * added - config > settings > window > height (default 400) sets the maximum height of the container frame before it scrolls
@@ -755,10 +755,10 @@
  * changed - item count tooltip text is being cached. this means more memory usage but significantly less impact on framerate
  * changed - item count tooltip data based off the current locations realm (tooltips from links are based off the current players realm)
  
-*3.03.33 (19-MAR-2013)*
+*3.03.33 (19-MAR-2014)*
  * fixed - mount availability code when zoning
  * added - locales for itIT and ptBR
-
+ 
 *3.03.32 (19-NOV-2013)*
  * fixed - some techniques were showing as unuseable because their tooltips were formatted differently to patterns and recipes
  * changed - tooltip item counts should use less cpu (less impact on framerate)
@@ -769,7 +769,7 @@
 
 *3.03.31 (11-AUG-2013)*
  * changed - toc set to 50400
- * fixed - at load time hide the new item texture blizzard added to items in this patch (will sort out if this can be used properly later)
+ * fixed - at load time hide the new item texture (blue glow) blizzard added to items in this patch (will sort out if this can be used properly later)
  
 *3.03.30 (26-AUG-2013)*
  * changed - in combat threading
@@ -788,7 +788,7 @@
  * changed - rule function pettype( ) now also accepts the (client localised) type name
  * fixed - issue with debug info for non wild battle pets
  * updated - companion item/critter data
- * changed - !LibDialog from curse download is now souced from pkgmeta file
+ * changed - LibDialog from curse download is now souced from pkgmeta file
  * fixed - issue with outfit rules and change to EquipmentManager_UnpackLocation api function
 
 *3.03.27 (07-MAR-2013)*
@@ -811,7 +811,7 @@
 *3.03.25 (21-DEC-2012)*
  * added - config > controls > location > special (default = true) - treat the location window as special or not.  special windows are closed when the ESCAPE key is pressed
  * fixed - nil issue with stock count
-
+ 
 *3.03.24 (16-DEC-2012)*
  * fixed - issue with disabling arkinventory and mouseover tooltips
  * fixed - issue with scanning pets (for max pet level)
@@ -834,10 +834,10 @@
  * fixed - issue with battlepet opponent detail output not linking all your pets
  * fixed - issue with normaltexture going green
  * added - new sort key - internal id (class:itemid:soulbound)
-
+ 
 *3.03.20 (16-NOV-2012)*
- * fixed - code error
-
+ * fixed - tooltip code error
+ 
 *3.03.19 (15-NOV-2012)*
  * changed - the equipment category name is now sourced from blizzard text
  * added - category: system > equippable items (account bound)
@@ -852,16 +852,16 @@
  * added - rule function: petiswild
  * added - rule function: petcanbattle
  * potentially fixed - locked journal issue when multiple accounts on a battle.net account are logged in at the same time
-
+ 
 *3.03.18 (08-NOV-2012)*
  * changed - guild money amounts will only update when at the guild now (should stop them from zero'ing)
  * fixed - issue with void storage scanning
-
+ 
 *3.03.17 (06-NOV-2012)*
  * fixed - bug in item count code
  * fixed - the virtual account will no longer appear in the ldb money object
  * fixed - translation issue of german global constant being a different format to all other languages
-
+ 
 *3.03.16 (05-NOV-2012)*
  * changed - pets are now stored under a virtual account user (so only one copy of pet data per realm is saved)
  * changed - mounts are now stored under a virtual account user (so only one copy of mount data per realm is saved)
@@ -885,29 +885,25 @@
  * fixed - issue with cursor not updating properly when an item is updated underneath it
  * removed - shapeshift mount forms, i cant cast them from unsecure code anyway
  * changed - vault actions moved from the tab icons to a new menu button in the changer window
-
+ 
 *3.03.15 (28-SEP-2012)*
  * added - config > settings > [location] > items > scale
  * fixed - optional dependency link for libpetjournal
  * fixed - x-embed dependency link for libpetjournal
 
-*3.03.14 (27-SEP-2012)*
- * fixed - optional dependency link to libpetjournal for everyone
- * fixed - x-embed dependency link to libpetjournal for curse no lib users
+ *3.03.14 (27-SEP-2012)*
  * fixed - idiot programmers really stupid mistake
- * note - all data has been erased, again, sorry.  last time though.  please login to each character to update its data
+ * note - all item data has been erased.  please login to each character to update its data
  
 *3.03.13 (27-SEP-2012)*
  * fixed - issue with guild data not erasing gold value when erased
  * fixed - possible issue with erase data function (might not be fixed as i couldnt duplicate the issue)
  * changed - a guild bank now only has an option to erase all data
- * note - all token data has been erased, again, the erase confirmation should appear in your chat window, please login to each character to update its data
 
 *3.03.12 (26-SEP-2012)*
  * fixed - issue with cursor not showing sell icon
  * changed - tooltip item counts, by default they now show only your own faction
- * note - all token data has been erased, again, the erase confirmation should appear in your chat window, please login to each character to update its data
-
+  
 *3.03.11 (26-SEP-2012)*
  * fixed - issue with clicking on gold amount in bag window
  * fixed - issue with rule caching
@@ -922,8 +918,8 @@
  * added - summoned/active pet has a pulsing glow
  * added - custom tooltip for battle pets, should override blizzard tooltip
  * added - option to not display source and description text from battlepet tooltip
- * note - all pet, mount and token saved data has been erased, please login to each character to update its data
-
+ * note - pet, mount and currency tracking data for ldb has been erased, please login to each character to setup ldb
+ 
 *3.03.10 (17-SEP-2012)*
  * fixed - outfitter support code should now work properly
  * changed - outfit rule will now check against each supported addon and then lastly check the equipment manager
@@ -948,7 +944,6 @@
  * added - forge master and transmogrify npcs are now treated as merchants in regards to your auto open/close options
  * fixed - issue with item quality not updating in bags
  * fixed - issue where jewelcrafting didnt appear under the skill menu
- * note - all bag data has been erased, please login to each character to update its data
 
 *3.03.04 (13-SEP-2012)*
  * fixed - error with profession scanning code
@@ -965,7 +960,7 @@
 *3.03.02 (01-SEP-2012)*
  * fixed - issue with herbalism skill translation
  * fixed - issue with fishing skill translation
-
+ 
 *3.03.01 (29-AUG-2012)*
  * changed - toc set to 50001
  * added - battle pet category
@@ -1048,6 +1043,9 @@
  * added - bound to battle.net account now treated as soulbound
  * removed - keyring
 
+*3.02.79 (29-JUN-2011)*
+ * incorrect upload
+ 
 *3.02.78 (28-APR-2011)*
  * workaround - Open All Bags keybinding calls ToggleAllBags, ToggleAllBags is now hooked and calls OpenAllBags instead
  * changed - TOC updated to 4.1
@@ -1066,7 +1064,7 @@
 *3.02.74 (09-FEB-2011)*
  * fixed - mount code changed to cater for removal of a wintergrasp timer api function
  * fixed - code updated for auction house category changes (used for translations)
-
+ 
 *3.02.73 (26-JAN-2011)*
  * workaround - fixed issue with bug where item hyperlinks are sometimes returned malformed so looks like the item has changed, when it hasnt
  * fixed - issue with updated ace locale library
@@ -1108,7 +1106,7 @@
  
 *3.02.65 (08-NOV-2010) BETA*
  * fixed - mount and pet menus off the main menu for those windows (equivalent to the LDB menus)
-* added - auction house (may or may not work with more than 50 active auctions), thanks to Gromurg of Sinstralis (FR) for some code and ideas
+ * added - auction house (may or may not work with more than 50 active auctions), thanks to Gromurg of Sinstralis (FR) for some code and ideas
  
 *3.02.64 (04-NOV-2010)*
  * fixed - cooldowns should now display properly when "on global cooldown" is enabled
@@ -1121,7 +1119,7 @@
  * added - options to disable the translation status messages you get during load
  * added - slash command to reposition all frames back into the game window, /ai reposition
  * added - config option to disable reposition on first view (for those that want their bags left partially off screen)
-
+ 
 *3.02.62 (27-OCT-2010)*
  * fixed - cleaned up references to libraries (ace2, dewdrop) that were no longer being used
  * fixed - embeds.xml will be commented out of the toc file for curse no-lib downloads so it doesnt try to load embedded libraries (which arent there for no-lib)
@@ -1139,12 +1137,12 @@
  * fixed - mount data correction code issue with unknown mounts
  * fixed - Icebound Frostbrood Vanquisher mount had wrong spell id
  * fixed - tooltip comparison issue
-
+ 
 *3.02.58 (22-OCT-2010)*
  * fixed - soul shards should reappear as an item tracking choice if you remove it and log on with a warlock
  * fixed - inscription skill no longer uses the auction house category and uses the spell instead (to fix a german translation issue)
- * changed - the new guild bank bag/slot sortmethod is now a separate system sort method and will need to be applied manually to the vault if required, the old bag/slot style has been reverted to its orginial style when used on the vault
-
+ * changed - the new guild bank bag/slot sortmethod is now a separate system sort method and will need to be applied manually to the vault if required, the old bag/slot style has been reverted to its original style when used on the vault
+ 
 *3.02.57 (19-OCT-2010)*
  * changed - mount code to work around a blizzard bug with IsFlyableArea( )
  * changed - default window width set to 14
@@ -1156,7 +1154,7 @@
  * added - mount window main menu now includes the ldb mount menu so you can select which mounts you want summoned when you dont have an ldb display mod installed
  * removed - ldb ammo object and related code
  * removed - soulshard, projectile, bullet, arrow categories, bagtypes and empty slots
- * note - all data has been erased, please login to each character to update its data
+ * note - all item data has been erased, please login to each character to update its data
 
 *3.02.56 (14-OCT-2010)*
  * fixed - vault purchase frame is now hidden once you have 6 tabs. tabs 7 & 8 are unlocked via guild achievements and not actually purchased (at least as far as i know)
@@ -1166,7 +1164,7 @@
 *3.02.55 (13-OCT-2010)*
  * fixed - outiftter outfit items should now recategorise properly when changed
  * updated - toc to 40000
-
+ 
 *3.02.54 (12-OCT-2010) BETA 17-00-Cataclysm*
  * fixed - item counts on tooltips for tokens
  * fixed - backpack token display (cataclysm)
@@ -1177,7 +1175,7 @@
 *3.02.53 (01-OCT-2010) BETA 22-30-Cataclysm*
  * fixed - issue with vault logs not scrolling via mousewheel
  * fixed - issue with selecting token in ldb currency tracking object
- * added - empty bag option to bag right click menu.  only available on replacable bags
+ * added - empty bag option to bag right click menu.  only available on replaceable bags
  * removed - library libbabble-inventory
 
 *3.02.52 (27-SEP-2010) BETA 23-30-Cataclysm*
@@ -1194,14 +1192,14 @@
  * added - config > controls > reposition button to pull window back onto the screen (will end up in one of the screen corners depending on anchor)
  * restored - the rest of the ldb ammo object functionality for wrath users
  * note - the latest cataclysm beta has recategorised projectiles (ammo), quivers and soul bags - its going to cause some warnings and visual issues with category names
- 
+
 *3.02.51 (21-SEP-2010) BETA 21-30-Cataclysm*
  * fixed - issue with colorblind setting not being picked up properly
  * fixed - issue with money text displaying zero silver when you only have copper
  * fixed - issue with money text displaying "no sell value" when you have no money at all
  * fixed - leftover debug code where profiles were constantly being upgraded to 4.xxxx
  * added - config option to set the frameStrata level for all ArkInventory windows, default is set to MEDIUM
- 
+
 *3.02.50 (18-SEP-2010) BETA 19-30-Cataclysm*
  * changed - number of vault tabs expanded to 8
  * changed - frameStrata set to HIGH to get above the default actionbars
@@ -1247,7 +1245,7 @@
  * added - slash command /ai track [ itemlink | item name | item id ], an invalid input will return a warning.  if using the item name you must have the item in your bags.
  * added - keybindings for refresh and reload actions
  * added - user config for tracking LDB object icon height workaround for wrath (not required and ignored for cataclysm)
- 
+
 *3.02.47 (08-JUL-2010) BETA 23-15*
  * changed - ldb currency object will now allow you to monitor an unlimited number of currencies (not linked to the 3 blizzard choices)
  * changed - internal mount data to handle water mounts and better handle combination mounts
@@ -1257,7 +1255,7 @@
  * fixed - flying mounts being selected via LDB in wintergrasp when a battle has started (non english clients)
  * fixed - border style offset values will now save properly
  * fixed - several locale updates
- 
+
 *3.02.46 (22-MAY-2010)*
  * added - config option for bar name anchor points - automatic (default) | top | bottom
  * fixed - mount: frosty flying carpet (was set as a land mount)
@@ -1359,7 +1357,7 @@
  * fixed - honor points should now use the proper faction icon
  * fixed - arena points should now use the proper icon
  * removed - conversion of old data structures prior to v3 is no longer possible.  if you have a version that old then you will need to delete your arkinventory saved variables file
-  
+
 *3.02.29 (09-JAN-2010)*
  * fixed - added more logic checks around the gold information on money tooltips to remove potential errors
  * added - config option to change internal 'bucket' timers - how often the window updates when there are changes, default is 0.5 seconds
@@ -1374,7 +1372,7 @@
  * fixed - corrected the ruRU translation for mining bags
  * fixed - taint issue when using class colours
  * changed - data now stored at realm level so you can see what you have on the other faction - all data has been erased, please login to each character to update its data
- * changed - function ArkInventory.ObjectCountGet( search_id, just_me, ignore_vaults, ignore_other_faction ) - added 4rd parameter to ignore the opposite faction when requesting item counts
+ * changed - function ArkInventory.ObjectCountGet( search_id, just_me, ignore_vaults, ignore_other_faction ) - added 4th parameter to ignore the opposite faction when requesting item counts
  * changed - tooltip options rearranged
 
 *3.02.26 (04-NOV-2009)*
@@ -1415,14 +1413,14 @@
  * fixed - options for auto-opening the bag at the mailbox and merchant have been re-enabled and work correctly now
  * fixed - koKR translation for soulshard bags
  * added - option to scale tooltips - scale will be game wide
- 
+
 *3.02.20 (09-AUG-2009)*
  * fixed - included withdrawal allowance on current vault tab tooltip
  * fixed - several issues caused by splitting up the pet and mount windows
- 
+
 *3.02.19 (08-AUG-2009)*
  * fixed - EraseSavedData( ) function was leaving some data intact causing issues when attempting to view another characters data
- * note - all data has been erased, you will need to login to each character at least once to update it
+ * note - all item data has been erased, you will need to login to each character at least once to update it
 
 *3.02.18 (08-AUG-2009)*
  * changed - pets and mounts now have seperate windows and keybindings
@@ -1430,7 +1428,7 @@
  * added - libdatabroker objects for pets and mounts
  * added - options to alter the display of empty slot status (under settings > empty slots)
  * fixed - comparison tooltip conflict
- 
+
 *3.02.17 (05-AUG-2009)*
  * changed - auto open options for mail and vendor disabled due to blizzard auto opening them anyway
  * changed - libdatabroker object for bag was renamed
@@ -1485,7 +1483,7 @@
  * fixed - issue with search window not displaying item name when the wow item cache is reset (eg after a game patch)
  * fixed - empty inscription slot type added to menu
  * fixed - empty unknown slot type code
- 
+
 *3.02.08 (xx-NOV-2008)*
  * fixed - issue when enabled if the blizzard windows were already open, they will now be closed when AI is enabled
  * fixed - issue with debug info causing an error for key slots
@@ -1517,7 +1515,7 @@
  * changed - reverted frame strata setting
  * changed - all external libs moved from the libs\ to the externals\ directory
  * added - libdatabroker object
-  
+
 *3.02.03 (06-NOV-2008) BETA*
  * fixed - issue with clearing search text when hiding the search frame
  * fixed - issue with the config option for hiding the title frame
@@ -1534,7 +1532,7 @@
  * fixed - added validation to all range values in config menu
  * fixed - item counts on other tooltips
  * added - search frame
- 
+
 *3.02.01 (03-NOV-2008) BETA*
  * fixed - issue with tooltip update not passing self reference
  * fixed - itemrack outfit issue (needs testing)
@@ -1570,13 +1568,13 @@
  * fixed - issue with option menu
  * fixed - issue with rules and search window scrolling
  * added - category: consumable > food & drink (for combined health/mana foods & drinks)
- 
+
 *3.01.06 (28-SEP-2008) BETA*
  * fixed - issue with status window not updating consistently
  * fixed - issue wth stacks( ) rule function
  * changed - repuation items are now checked for after most other categories
  * changed - deafult category assignment has been removed from the saved variables and uses an internal cache instead
- 
+
 *3.01.05 (26-SEP-2008) BETA*
  * fixed - issue with mailbox item counts
 
@@ -1591,7 +1589,7 @@
  * changed - quality( ) rule funtion to allow for level 7 / heirloom (bound to account) items
  * added - rule function stacks( )
  * added - rule function count( )
- 
+
 *3.01.03 (26-AUG-2008) BETA*
  * fixed - removed duplicate entries in some locale files
  * fixed - usable rule function
@@ -1599,34 +1597,34 @@
  * fixed - inscription empty slot colour
  * fixed - tooltip issue for empty slots when adding an empty line was enabled
  * added - categories for battle and guardian elixirs
- 
+
 *3.01.02 (24-AUG-2008) BETA*
  * changed - cleaned up categories and locales
  * changed - search, rules, location and switch character icons on menu
  * fixed - localisation issue on bar and item menus
  * fixed - guild bank when in edit mode now only displays items from the current tab
- 
+
 *3.01.01 (21-AUG-2008) BETA*
  * fixed - issue with guild bank when you dont have any tabs purchased
  * fixed - instant sorting now works again
  * fixed - issue with vendor amount not displaying properly for some values
  * added - tooltip option to display item count just for the current character
- 
+
 *3.01.00 (20-AUG-2008) BETA*
  * fixed - issue with gold amount not displaying properly if you had gold coins but the silver coins were zero
  * fixed - issue with guild bank display not updating correctly when changing between modes
  * changed - TOC lowered to 20400 and code changed to work with the live servers
- 
+
 *3.00.06 (19-AUG-2008) BETA WotLK*
  * fixed - outfit( ) function for itemrack compatibility
  * fixed - upgrade code error
  * fixed - issue with bar labels not being deleted when you delete a bar
  * changed - /restack is now /ai restack (until i can figure out how to put it back)
  * changed - menu system (nearly complete)
- 
+
 *3.00.05 (18-AUG-2008) BETA WotLK*
  * changed - menu system
- 
+
 *3.00.04 (17-AUG-2008) BETA WotLK*
  * added - skill > inscription category
  * fixed - bar functions > remove, clear
@@ -1684,7 +1682,7 @@
  * fixed - issue when moving hidden categories to another bar
  * fixed - issue with saved window positions when scaled
  * fixed - issue with empty slots not being re-categorised when changing "clumping" mode
- 
+
 *2.27.05 (06-MAY-2008)*
  * fixed - locale files
 
@@ -1720,7 +1718,7 @@
  * changed - rule window will now search as each character is entered
  * changed - title window layout
  * changed - window width, minimum from 8 to 6, maximum from 32 to 40
- 
+
 *2.27.01 (27-MAR-2008)*
  * fixed - error in line 2701: attempt to compare nil with number
  * fixed - font style for new item indicators
@@ -1732,7 +1730,7 @@
  * added - rule function vpo( copper ) - vendor price over ( copper ) a specific copper amount (per current stack size)
  * added - rule function vpu( copper ) - vendor price under ( copper ) a specific copper amount (per current stack size)
  * added - unknown category (for when you dont have item data cached), moving an item to another slot or clicking on menu > actions > reload should update the data from the server
- 
+
 *2.26d (04-FEB-2008)*
  * fixed - cleaned up fonts in xml
  * fixed - nil bag errors
@@ -1749,7 +1747,7 @@
  * added - font option for all text
  * added - font, scale and border options to rules window
  * added - font, scale and border options to search window
- 
+
 *2.26b (09-JAN-2008)*
  * fixed - TOC issue
 
@@ -1759,7 +1757,7 @@
  * added - option to select ascending or descending sort order
  * added - window borders, options to hide/show, change texture and scale
  * added - bar borders, options to hide/show, change texture and scale
-  
+
 *2.25b (08-JAN-2008)*
  * fixed - nil realm issue
  * fixed - nil bag issue
@@ -1770,7 +1768,7 @@
 
 *2.24g (04-JAN-2008)*
  * added - item (stat) level to sorting options
- 
+
 *2.24f (01-JAN-2008)*
  * fixed - vendor price tooltip issue
  * fixed - rule changes were not being applied until an item was moved and the window refreshed, they're now instant
@@ -1786,18 +1784,18 @@
  * added - keybinding for rules window
  * added - keybinding for search window
  * added - support for GetSellValue( ) function - should use any other mod that stores vendor pricing (eg sellfish, informant)
- 
+
 *2.24d (21-DEC-2007)*
  * fixed - issue with wow global variable ITEM_MIN_SKILL having a different parameter layout for german client
- 
+
 *2.24c (21-DEC-2007)*
  * incorrect version uploaded
- 
+
 *2.24b (20-DEC-2007)*
  * fixed - error in DE translation file
  * fixed - included waterfall library
  * added - search function (requires tooltip count to be enabled) (not fully complete)
- 
+
 *2.24a (20-DEC-2007)*
  * fixed - error: attempt to index local 'b' (a nil value)
  * fixed - issue with skills when you opened the skill window and collapsed a heading, AI would not be able to see any of your skills under that heading which could then place items in the wrong category
@@ -1884,7 +1882,7 @@
 *2.10e (11-OCT-2007)*
  * fixed - display issue when bags are opened for the first time (and the window is scaled)
  * added - debug output to trace an issue where bags are not updating
- 
+
 *2.10d (08-OCT-2007)*
  * changed - minimum window width set to 400 (reduced from 500) - purchase button will overlap the last two slots
  * fixed - possible error during conversion of data from pre 1.3 versions
@@ -1900,14 +1898,14 @@
 
 *2.10a (not released)*
  * never actually existed, made a typo on one of the upload sites
- 
+
 *2.10 (26-SEP-2007)*
  * changed - various code and xml changes for 2.2
 
 *2.09a (23-AUG-2007)*
  * fixed - cosmetic issue with the cursor when a merchant window is open and the AI window is in edit mode
  * fixed - issue with outfitter being called before it's initialised
- 
+
 *2.09 (22-AUG-2007)*
  * added - bag changer now can be used offline to see what bags your alts have
  * fixed - potential issue when changing profiles, previous characters items could be left displayed
@@ -1951,7 +1949,7 @@
 *2.06 (12-JUL-2007)*
   * info - all cached item data has been cleared - you will need to login to each character for AI to rebuild their data
   * fixed - an issue with item id's not being built properly during bag scans
-  * fixed - an issue with the conversion code
+  * fixed - an issue with the upgrade code
   * fixed - new item text, centred text, should be able to swap same id items without them being tagged as new
 
 *2.05 (11-JUL-2007)*
@@ -1964,7 +1962,7 @@
   * fixed - error in sort code
 
 *2.04 (08-JUL-2007)*
-  * fixed - RULE_PATTERN_ITEMNUMBER issue with conversion code
+  * fixed - RULE_PATTERN_ITEMNUMBER issue with upgrade code
   * added - chinese translation (thanks candykiss)
 
 *2.03 (05-JUL-2007)*
@@ -1981,7 +1979,7 @@
 
 *2.01 (02-JUL-2007)*
   * fixed - conversion of negative items
-	
+
 *2.00 (02-JUL-2007)*
   * fixed - itemrack outfit code (note you need to use the v2.0 beta of item rack)
   * added - shift clicking on a rule toggles enabled/disabled
@@ -2018,12 +2016,12 @@
   * changed - slightly increased the thickness of the item borders
 
 *2.00 (21-JUN-2007) (beta-2007-JUN-21-20-30)*
-  * fixed - error in conversion code for item id's
+  * fixed - error in upgrade code for item id's
   * fixed - closetgnome outfit code
   * fixed - error in all non english locales
 
 *2.00 (20-JUN-2007) (beta-2007-JUN-20-22-45)*
-  * fixed - error in conversion code (only impacted new or cleaned installs)
+  * fixed - error in upgrade code (only impacted new or cleaned installs)
   * fixed - rule function name( )
   * added - rules are now validated before being saved
   * changed - item( ) is now id( ) - existing rules will just get damaged and stop working until you edit and change them to use the new function name
@@ -2037,7 +2035,7 @@
   * fixed - default categories - class (translators may need to update WOW_TOOLTIP_CLASS)
   * fixed - default categories - skill (translators may need to update WOW_TOOLTIP_REQUIRES)
   * changed - switched to blizzards strtrim function
- 
+
 *2.00 (18-JUN-2007) (beta-2007-JUN-18-18-45)*
   * fixed - issue where disabled rules would become enabled after a reload
   * fixed - default categories were wrong because of the new tooltip code
