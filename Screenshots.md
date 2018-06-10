@@ -63,9 +63,14 @@ currently view only
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-mount.jpg)
 
-## Tokens
+## Currency
 
-![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-token.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-currency.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-currency-list.jpg)
+
+## Reputation
+
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-reputation-list.jpg)
 
 ## Searching
 
