@@ -8,4 +8,5 @@ it has the following settings locked or limited
 * Maximum bar width is locked to 1
 * Item Anchor is limited to Left or Right of the value
 * Compact bars is disabled
+* Bar names are disabled
 * All bar menu options are locked
