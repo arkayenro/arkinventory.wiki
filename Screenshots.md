@@ -66,11 +66,11 @@ currently view only
 ## Currency
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-currency.jpg)
-![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-currency-list.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-currency-list.jpg) ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-currency-list-search.jpg)
 
 ## Reputation
 
-![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-reputation-list.jpg)
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-reputation-list.jpg) ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-reputation-list-search.jpg)
 
 ## Searching
 
