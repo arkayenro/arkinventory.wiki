@@ -92,19 +92,3 @@ any item that you can equip, and has a bonus id of 512 (timewarped)
 ```
 i.info.class == "item" and i.info.equiploc ~= "" and i.osd.bonusid[512]
 ```
-or
-```
-equip( ) and i.osd.bonusid[512]
-```
-
-***
-any soulbound item that you can equip that is not from legion
-```
-sb( ) and i.info.class == "item" and i.info.equiploc ~= "" and i.info.expansion ~= 6
-```
-or
-```
-sb( ) and equip( ) and i.info.expansion ~= 6
-```
-
-
