@@ -48,6 +48,7 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Periodic Table](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PeriodicTable)
   * [Tooltip](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Tooltip)
   * [Quality](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Quality)
+  * [Expansion](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Expansion)
   * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat), [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse)
   * [Outfit](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Outfit)
   * [Trash](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Trash)
