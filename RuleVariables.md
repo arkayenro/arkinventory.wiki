@@ -81,10 +81,30 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * `i.info.equiploc` (string)
 * `i.info.texture` (string)
 * `i.info.vendorprice` (number, -1 = unsellable)
+* `i.info.expansion` (number, 0 = classic, 1 = bc, 2 = wrath, 3 = cata, 4 = pandaria, 5 = draenor, 6 = legion, 7 = bfa)
 
-example
 
+***
+
+## examples
+
+any item that you can equip, and has a bonus id of 512 (timewarped)
 ```
 i.info.class == "item" and i.info.equiploc ~= "" and i.osd.bonusid[512]
 ```
-any item, that is equipable, and has a bonus id of 512 (timewarped)
+or
+```
+equip( ) and i.osd.bonusid[512]
+```
+
+***
+any soulbound item that you can equip that is not from legion
+```
+sb( ) and i.info.class == "item" and i.info.equiploc ~= "" and i.info.expansion ~= 6
+```
+or
+```
+sb( ) and equip( ) and i.info.expansion ~= 6
+```
+
+
