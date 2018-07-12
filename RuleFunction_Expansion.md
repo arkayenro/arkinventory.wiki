@@ -43,7 +43,7 @@ Blizzard haven't tagged a lot of the items so they may come back as 0 when they 
 
 soulbound items you can equip that are not from the current expansion
 ```
-sb( ) and equip( ) and !expansion( )
+sb( ) and equip( ) and not expansion( )
 ```
 
 ***
