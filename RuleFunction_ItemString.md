@@ -12,13 +12,15 @@ Checks if any of the supplied arguments match (or partially match) the Blizzard 
 
 ## Remarks
 
-  * ensure you really want to use this function instead of a custom category (which is way less cpu)
+  * ensure you really want to use this function instead of a custom category (which is way less cpu intensive)
 
   * the itemstring can be found on the debug info menu
 
   * partial matches are done so do not add a trailing : as the code will do that for you
 
   * if arg is numeric it will be converted to an item itemstring
+
+  * no argument will generate an error
 
 ## Examples
 
