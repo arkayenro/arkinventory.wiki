@@ -18,6 +18,8 @@ Checks if an item can be equipped by a character arg1 levels below, or arg2 leve
 
   * If only the first argument is specified then it will be used for both arguments.  eg, `clr( 5 )` is equivalent to `clr( 5, 5 )`
 
+  * no argument will generate an error
+
 ## Examples
 
 ```
