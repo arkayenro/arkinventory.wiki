@@ -1,8 +1,8 @@
 # LDB (LibDataBroker) Objects
 
-ArkInventory comes with several LDB objects that you can chose to enable via your LDB display mod that you use.
+ArkInventory comes with several LDB objects that you can chose to enable via the LDB display mod that you installed.
 
-ArkInventory doesnt have any config options to enable or disable these LDB objects because that is supposed to be in your display mods options.
+ArkInventory doesnt have any config options to enable or disable these LDB objects because that is supposed to be done via the display mod options.
 
 
 
@@ -17,6 +17,8 @@ object:
 tooltip: 
 
 ## Currency Tracking
+
+tooltip only shows the first two sections (typically expansions)
 
 no tracking: 
 
@@ -37,4 +39,8 @@ there are key bindings for both actions
 
 ## Reputation
 
-currently only shows the watched reuptation
+work in progress
+
+tooltip only shows the first two sections (typically expansions)
+
+currently only shows the watched reputation
