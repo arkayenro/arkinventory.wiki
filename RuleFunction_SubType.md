@@ -16,6 +16,8 @@ Checks if any of the supplied arguments matches an items in-game subtype
 
   * an items subtype can be found on the debug info menu for that item
 
+  * no argument will generate an error
+
 ## Examples
 
 ```
