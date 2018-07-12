@@ -22,6 +22,8 @@ Checks if the level to use an item is equal to or between the min and max argume
 
   * when only the min argument is passed then the function checks for an exact level match
 
+  * no argument will generate an error
+
 ## Examples
 
 ```
