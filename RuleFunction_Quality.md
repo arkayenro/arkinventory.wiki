@@ -20,6 +20,8 @@ Checks if any of the supplied arguments match an items quality
 
   * text values must be in the clients language
 
+  * no argument will generate an error
+
 ## Notes
 
   * 0 or "Poor" = grey
