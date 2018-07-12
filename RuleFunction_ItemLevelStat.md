@@ -22,7 +22,9 @@ Checks if the iLevel of an item is equal to or between the min and max arguments
 
   * the iLevel can be found on the debug info menu for that item
 
-  * when only the min argument is specified then the function checks for an exact level match 
+  * when only the min argument is specified then the function checks for an exact level match
+
+  * no argument will generate an error
 
 ## Examples
 
