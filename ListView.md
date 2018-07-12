@@ -10,3 +10,7 @@ it has the following settings locked or limited
 * Compact bars is ignored
 * Bar names are ignored
 * All bar menu options are locked
+
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-reputation-list.jpg)
+
+![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-currency-list.jpg)
