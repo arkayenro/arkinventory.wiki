@@ -1,5 +1,7 @@
 # Transmog Status Icons
 
+are a per style option and can be toggled on and off under the items tab in the style config
+
 * GREEN - This character can learn the appearance this item has
 
 * YELLOW - Another character can learn the appearance this item has
@@ -9,5 +11,5 @@
 
 * PINK - Another character has already learnt the appearance this item has but from a different item
 
-they are a per style option and can be toggled on and off under the items tab in the style config
+
 
