@@ -5,7 +5,7 @@ are a per style option and can be toggled on and off under the items tab in the 
 * GREEN - This character can learn the appearance this item has
 
 * YELLOW - Another character can learn the appearance this item has
-  * _note: the code doesn't actually know which other classes you have so while it will display this icon you may not have a character that can actually learn that appearance_
+  * _note: the code doesn't actually know which other classes you have so while it will display this icon you may not actually have a character that can learn this appearance_
 
 * BLUE - This character has already learnt the appearance this item has but from a different item
 
