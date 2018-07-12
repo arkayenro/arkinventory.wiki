@@ -13,7 +13,8 @@ Checks if any of the supplied arguments are contained within the item's name
 ## Remarks
 
   * [StringMatching string patterns] can be used
-  * No arguments will generate an error
+
+  * no argument will generate an error
 
 ## Examples
 
