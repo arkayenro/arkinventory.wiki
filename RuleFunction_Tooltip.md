@@ -26,18 +26,18 @@ Checks if any of the supplied arguments are contained within an items tooltip te
 
 ## Examples
 
+simple text matching
 ```
 tt( "spell damage" )
+
+tt( "right click to open" )
+
+type( "consumable" ) and tt( "battle elixir" )
 ```
 
+***
+slightly more complex
 ```
 tt( "gain %d+ stamina" )
 ```
-
-```
-tt( "right click to open" )
-```
-
-```
-type( "consumable" ) and tt( "battle elixir" )
-```
+the `%d+` just means look for digits (the `%d` bit) where there are at least one or more (the `+` bit) of them in a row
