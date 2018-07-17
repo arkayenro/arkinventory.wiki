@@ -14,41 +14,52 @@ Allows for customising a rule so it only works for a specific location.
 
 ## Arguments
 
-  * arg1...N (string) = location
+  * arg1...N (string or number) = location
 
 ## Remarks
 
   * use localised text for non english clients
 
+  * string values that do not match any of the list below will not match anything.  use the numeric value for locations that do not have a string value
+
 ## Notes
 
-  * Bag = `"bag"`, or localised string
+  * Bag = 1 or `"bag"`, or localised string
 
-  * Keyring = `"keyring"`, `"key"`, or localised string
+  * Bank = 3 or `"bank"`, or localised string
 
-  * Bank = `"bank"`, or localised string
+  * Guild Bank = 4 or `"guild bank"`, `"vault"`, or localised string
 
-  * Guild Bank = `"guild bank"`, `"vault"`, or localised string
+  * Mail = 5 or `"mail"`, or localised string
 
-  * Mail = `"mail"`, or localised string
+  * Wearing = 6 or `"wearing"`, `"gear"`, or localised string
 
-  * Wearing = `"wearing"`, `"gear"`, or localised string
+  * Pet = 7 or `"pet"` or localised string
 
-  * Pet = `"pet"` or localised string
+  * Mount = 8 or `"mount"`, or localised string
 
-  * Mount = `"mount"`, or localised string
+  * Token = 9 or `"token"`, or `"currency"` or localised string
 
-  * Token = `"token"`, or `"currency"` or localised string
+  * Auction = 10
+
+  * Void Storage = 11
+
+  * ToyBox = 13
+
+  * Heirloom = 15
+
+  * Reputation = 16 or `"reputation"`, or `"rep"` or localised string
 
 ## Examples
 
 ```
-loc( "bag" )
+loc( "bag", "bank" )
 ```
 
 ```
 loc( "gear" )
 ```
+
 
 french client:
 ```
