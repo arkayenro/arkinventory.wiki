@@ -30,11 +30,11 @@ Allows for customising a rule so it only works for a specific location.
 
   * Bank = 3, or `"bank"`, or localised string
 
-  * Guild Bank = 4, or `"guild bank"`, `"vault"`, or localised string
+  * Guild Bank = 4, or `"guild bank"`, or `"vault"`, or localised string
 
   * Mail = 5, or `"mail"`, or localised string
 
-  * Wearing = 6, or `"wearing"`, `"gear"`, or localised string
+  * Wearing = 6, or `"wearing"`, or `"gear"`, or localised string
 
   * Pet = 7, or `"pet"`, or localised string
 
