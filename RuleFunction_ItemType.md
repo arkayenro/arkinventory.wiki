@@ -1,10 +1,14 @@
-# Rule Functions > Type
+# Rule Functions > ItemType
 
 ```
-type( arg1, ..., argN )
+itemtype( arg1, ..., argN )
 ```
 
 Checks if any of the supplied arguments matches an items type
+
+## Alias
+
+  * `type`
 
 ## Arguments
 
