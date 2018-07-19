@@ -1,10 +1,17 @@
-#Rule Functions > SubType
+#Rule Functions > ItemSubType
 
 ```
-subtype( arg1, ..., argN )
+itemsubtype( arg1, ..., argN )
 ```
 
 Checks if any of the supplied arguments matches an items in-game subtype
+
+## Alias
+
+```
+subtype( arg1, ..., argN )
+stype( arg1, ..., argN )
+```
 
 ## Arguments
 
