@@ -1,4 +1,4 @@
-#Rule Functions > Item SubType
+# Rule Functions > Item SubType
 
 ```
 itemsubtype( arg1, ..., argN )
