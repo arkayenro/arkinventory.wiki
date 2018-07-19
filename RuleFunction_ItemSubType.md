@@ -8,10 +8,8 @@ Checks if any of the supplied arguments matches an items in-game subtype
 
 ## Alias
 
-```
-subtype( arg1, ..., argN )
-stype( arg1, ..., argN )
-```
+  * `subtype`
+  * `stype`
 
 ## Arguments
 
