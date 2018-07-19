@@ -1,4 +1,4 @@
-# Rule Functions > ItemType
+# Rule Functions > Item Type
 
 ```
 itemtype( arg1, ..., argN )
