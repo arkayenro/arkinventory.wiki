@@ -4,8 +4,6 @@
 ilvl( min, max )
 ```
 
-Checks if the iLevel of an item is equal to or between the min and max arguments
-
 ## Alias
 
   * `itemlevel`
@@ -17,6 +15,10 @@ Checks if the iLevel of an item is equal to or between the min and max arguments
   * min (numeric) = minimum iLevel
 
   * max (numeric) = maximum iLevel
+
+## Return
+
+ * boolean - True if the iLevel of an item is equal to or between the min and max arguments, otherwise False
 
 ## Remarks
 
