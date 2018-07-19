@@ -43,7 +43,7 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Name](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Name)
   * [Id](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Id) (_removed_)
   * [ItemString](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemString)
-  * [Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Type), [Sub Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_SubType)
+  * [Item Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemType), [Item SubType](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemSubType)
   * [Equip Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_EquipLocation)
   * [Periodic Table](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PeriodicTable)
   * [Tooltip](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Tooltip)
