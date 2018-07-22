@@ -1,5 +1,10 @@
 # Frequently Asked Questions
 ----
+## Why are there coloured smiley faces on my items?
+
+see [Transmog Status Icons](https://github.com/arkayenro/arkinventory/wiki/Transmog_Status_Icons)
+
+They are defaulted to on but you can turn them off in the config under Design > Items > Status Icons > Transmog
 
 ## Profiles don't work properly
 
