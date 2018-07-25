@@ -4,7 +4,7 @@
 transmog( )
 ```
 
-Checks if an item has an appearance you have not learnt yet
+Checks if an item has an appearance you have not learnt on any class (including ones you may not have)
 
 ## Alias
 
@@ -18,4 +18,10 @@ Checks if an item has an appearance you have not learnt yet
 
 ```
 transmog( )
+```
+
+***
+if you only have characters that can wear cloth or leather then only check for transmog items in those subtypes
+```
+type( "armor" ) and subtype( "cloth","leather" ) and transmog( )
 ```
