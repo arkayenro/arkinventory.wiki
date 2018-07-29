@@ -12,7 +12,9 @@ Checks if the item in a TSM Group whose name matches any of the supplied argumen
 
 ## Remarks
 
-requires TradeSkillMaster 3 or higher
+requires ArkInventory 30806 or higher
+
+requires TradeSkillMaster 4 or higher
 
 in TSM, items from sub groups are displayed as members of the parent group.  the rule function is coded so that you can search for an item both ways, either exact matching the group name, or by adding the wildcard character (asterisk `*`) to the end of the argument to check all sub groups as well (you would use the wildcard to match what you see displayed in TSM).
 
