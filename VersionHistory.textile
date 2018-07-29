@@ -1,3 +1,87 @@
+*3.08.06 (29-JUL-2018)*
+ * changed - transmog options moved to global and added some extra options
+ * fixed - issue with the defaults not getting cleared properly
+ * fixed - issue with blueprint options displaying blank when set to a deleted categoryset/design (will show default now)
+ * fixed - issue with bar layout when title frame was hidden
+ * fixed - issue with leftover code for pre-loading item frames at load time
+ * fixed - issue with constant for item frame size
+ * changed - updated the tsm( ) and tsmgroup( ) rule functions to support TSM4
+ * changed - during a refresh/rebuild the bars and items should completely hide, then re-appear as a whole.  no strobing, no jumping around
+
+*3.08.05 (25-JUL-2018)*
+ * note - all reputation data has been erased.  please login to each character to update its data
+ * fixed - issue with itemlevel anchor point
+ * fixed - issue with tooltip scanning not ignoring the embedded items in recipes
+ * fixed - the bars and items should no longer "strobe" as much during a refresh/rebuild (into and out of edit mode is still messy)
+ * fixed - issue with list view
+ * fixed - issue with reputation scanning
+ * fixed - mythic keystones should show up in searches again
+ * fixed - issue when changing tooltip options causing the item counts to no longer display
+ * fixed - issue with location( ) rule function
+ * changed - misc and consumable (other) pet items should get categorised a bit better
+ * updated - reputation ldb object, you can now select which reputation to watch, which ones to see in the tooltip, and how to format the text
+ * added - config options for the ldb reputation object
+ * added - config options for the tooltip reputation text
+ * added - reputation tooltips now show rep levels for other characters
+ * added - cross ref links between legion rep items and their faction (so the item count tooltip for a rep token will show the rep levels attained for that faction)
+ * added - rule function transmog( )
+
+*3.08.03 (20-JUL-2018)*
+ * fixed - issue with tsm rule function
+
+*3.08.02 (20-JUL-2018)*
+ * changed - junk auto sell should no longer try to sell to vendors that dont have a buyback slot and dont sell any items
+ * fixed - item category code to better handle tooltips that arent ready
+ * fixed - issue with reputation LDB object and header rep entries
+ * fixed - corrected for new mythic keystone itemstring format (level should now be correct, instance and affix ids are unknown at this point)
+ 
+*3.08.01 (18-JUL-2018)*
+ * changed - status icons (junk, upgrade, transmog) moved to their own sub menu
+ * changed - location rule to use internal numeric value
+ * fixed - attempting to summon a mount while pacified should now generate a warning
+ * fixed - border offset default values
+
+*3.08.00 r727-alpha (12-JUL-2018)*
+ * fixed - transmog status icons should work properly now
+ * added - expansion id as a sort option
+
+*3.08.00 r726-alpha (08-JUL-2018)*
+ * fixed - issue with some of the system defaults not getting updated when i change them
+ * fixed - issue with toybox scanning
+ * changed - config > general menu is now more in line with the rest of the config
+ * changed - config > settings > design menu is now more in line with the rest of the config
+ * added - junk icon for items that are tagged as "junk" for autosell purposes
+ * added - transmog icon for items you have not learnt the appearance of yet
+ * added - config options for transmog icon
+ * added - rule function expansion( )
+
+*3.08.00 r725-alpha (07-JUL-2018)*
+ * changed - default text for all LDB objects changed to "Loading..."
+ * changed - config options for the item count and item level text
+ * fixed - issue with LDB mount object
+ * added - config options for the upgrade and junk icons
+ * fixed - issue with quest event
+
+*3.08.00 r723-alpha (05-JUL-2018)*
+ * fixed - item counts should now get added to non updating tooltips
+ * fixed - item counts should no longer show location counts when the item is only in one location
+ * fixed - item counts should no longer remove and re-add when the count changes, it should just update
+
+*3.08.00 r722-alpha (28-JUN-2018)*
+ * fixed - issue with bar labels not aligning properly
+ * fixed - pet scanning
+ * changed - lowered thread timer minimum values to 25ms
+ * updated - LibDialog to 1.8
+
+*3.08.00 r721-alpha (11-JUN-2018)*
+ * fixed - paragon levels were displaying one level higher than they really were
+ * fixed - issue with added tooltip text when not class coloured
+ * fixed - issue with search window
+ * changed - searching in a window will now hide the items instead of fading them.  should make it easier to see the results
+ * changed - searching in a list view will now compact the list
+ * changed - window, bar, and item, padding limits changed to 0 and 50
+ * fixed - issue with window layout calculation from padding values
+
 *3.08.00 r720-alpha (06-JUN-2018)*
  * fixed - issue with coin icon missing for assigned categories set to auto-sell
  * fixed - issue with item level being incorrect for languages with a ' in the item level tooltip text and the item has bonus ids
@@ -31,19 +115,6 @@
  * fixed - should error and disable if run on the live servers
  * changed - pet and mount LDB objects now have a static icon
 
-*3.07.43 (05-APR-2018)*
- * fixed - mount summon logic
- * changed - window search frame - will now search against tooltip, equip location, item type, item subtype, and rarity
- * changed - window search frame - single and double quotes are ignored (in both filter and search text)
- * changed - window search frame - plain text searching enabled - regex patterns will no longer work
- * added - support for tooltips from other mods that are linked via metatables to the gametooltip
- * changed - search window - should be quicker now due to caching (at the expense of memory usage)
- * changed - search window - plain text searching enabled - regex patterns will no longer work
- * changed - search window - can be replaced with custom search mods
- * changed - bag location name changed to backpack
- * fixed - merchant currencies should show item counts (again)
- * fixed - issue with clearing item glow on bag close
- 
 *3.07.42 (07-MAR-2018)*
  * fixed - issue with itemlinks getting added twice
  * fixed - issue where clicking on an item in the bag/bank did nothing until after the window was refreshed for the first time
