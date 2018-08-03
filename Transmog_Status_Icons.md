@@ -1,6 +1,8 @@
 # Transmog Status Icons
 
-These are a per Style option and can be toggled on and off under the items tab in the style config
+These are a global option and can be toggled on and off under Config > General > Transmog
+
+The below are the defaults.  You can change the icons and colours to suit your own requirements.
 
 * GREEN - This character can learn the appearance of this item by equipping it
 
