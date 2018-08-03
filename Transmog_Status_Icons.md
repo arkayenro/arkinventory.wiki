@@ -1,6 +1,6 @@
 # Transmog Status Icons
 
-These are a global option and can be toggled on and off under Config > General > Transmog
+This is a global option and can be toggled on and off under Config > General > Transmog
 
 The below are the defaults.  You can change the icons and colours to suit your own requirements.
 
