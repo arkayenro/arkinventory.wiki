@@ -14,6 +14,8 @@ Checks if any of the supplied arguments are contained within the item's base sta
 
   * requires ArkInventory 3.08.11
 
+  * does not check enchantments or gems
+
   * [string patterns](https://github.com/arkayenro/arkinventory/wiki/StringMatching) can be used
 
   * no argument will generate an error
