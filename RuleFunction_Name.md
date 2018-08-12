@@ -12,7 +12,7 @@ Checks if any of the supplied arguments are contained within the item's name
 
 ## Remarks
 
-  * [string patterns](https://github.com/arkayenro/arkinventory/wiki/StringMatching)
+  * [string patterns](https://github.com/arkayenro/arkinventory/wiki/StringMatching) can be used
 
   * no argument will generate an error
 
