@@ -12,9 +12,8 @@ Checks if the item in a TSM Group whose name matches any of the supplied argumen
 
 ## Remarks
 
-requires ArkInventory 30806 or higher
-
-requires TradeSkillMaster 4 or higher
+requires ArkInventory 30806 or higher for TradeSkillMaster 4 or higher
+requires ArkInventory 30720 or higher for TradeSkillMaster 3 or higher
 
 Regex string patterns can be used so any "magic" regex character `( ) . % + - * ? [ ^ $` within the group name must be escaped with the `%` character.  Also the TSM group separator `->` must be escaped and replaced with `%->` or it will not match properly.
 
