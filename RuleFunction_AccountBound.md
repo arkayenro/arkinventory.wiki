@@ -14,6 +14,11 @@ Checks if an item is accountbound
 
   * None
 
+## Also See
+
+  * [Soul Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound)
+  * [Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Bound)
+
 ## Examples
 
 ```
