@@ -20,11 +20,11 @@ Checks if any of the supplied arguments match an items bound status
 
   * 0 = never binds
 
-  * 1 = binds on use
+  * 1 = binds on use (becomes soulbound when used)
 
-  * 2 = bind on equip
+  * 2 = binds on equip (becomes soulbound when equipped)
 
-  * 3 = bind on pickup / soulbound
+  * 3 = binds on pickup (becomes soulbound when received)
 
   * 4 = binds to acount
 
