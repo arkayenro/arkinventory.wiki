@@ -24,7 +24,7 @@ Checks if any of the supplied arguments match an items bound status
 
   * 2 = binds on equip (becomes soulbound when equipped)
 
-  * 3 = binds on pickup (becomes soulbound when received)
+  * 3 = binds on pickup / soulbound
 
   * 4 = binds to acount
 
