@@ -1,21 +1,34 @@
 # Rule Functions > Bound
 
 ```
-bound( )
+bound( arg1, ..., argN )
 ```
 
-Checks the item binding status
+Checks if any of the supplied arguments match an items bound status
 
 ## Arguments
 
-  * numeric
+ * arg1..N (numeric) = bound state
+
+## Remarks
+
+  * no argument will generate an error
+
+## Notes
+
+  * 0 = never binds
+
+  * 1 = binds on use
+
+  * 2 = bind on equip
+
+  * 3 = bind on pickup / soulbound
+
+  * 4 = binds to acount
 
 ## Examples
 
+all bind on equip items
 ```
-bound( 3 ) and not outfit( )
-```
-
-```
-equip( ) and not bound( 0 )
+equip( ) and bound( 2 )
 ```
