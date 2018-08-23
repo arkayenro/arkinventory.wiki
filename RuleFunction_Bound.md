@@ -8,7 +8,7 @@ Checks if any of the supplied arguments match an items bound status
 
 ## Arguments
 
- * arg1..N (numeric) = bound state
+ * arg1..N (numeric) = bound state (see notes)
 
 ## Remarks
 
@@ -25,6 +25,11 @@ Checks if any of the supplied arguments match an items bound status
   * 3 = bind on pickup / soulbound
 
   * 4 = binds to acount
+
+## Also See
+
+soulbound
+accountbound
 
 ## Examples
 
