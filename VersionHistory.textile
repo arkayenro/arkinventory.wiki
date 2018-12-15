@@ -1,3 +1,81 @@
+*3.08.16 (14-DEC-2018)*
+ * changed - toc updated to 80100
+ 
+*3.08.15 (04-OCT-2018)*
+ * fixed - issue with custom tooltips that dont have comparison tooltips configured
+ * fixed - issue with collections not always updating their respective LDB objects
+
+*3.08.14 (23-SEP-2018)*
+ * fixed - issue with comparison tooltips disappearing
+ * fixed - issue with collections not getting rescanned when leaving combat
+ 
+*3.08.13 (15-SEP-2018)*
+ * fixed - issue with create new custom category menu option in edit mode
+ * fixed - issue with floating battlepet tooltip hooking
+ * fixed - issue with copying a categoryset
+ * fixed - issue with pet level in sort methods
+ * fixed - issue with blizzard equipment manager set changes not being recognised
+
+*3.08.12 (28-AUG-2018)*
+ * fixed - issue with window randomly refreshing
+ * fixed - restored the battlepet opponent details code that was accidentally removed
+ * fixed - issue with guild bank modes
+ * changed - updated the tsm( ) and tsmgroup( ) rule functions to support both TSM3 and TSM4
+ * changed - config menus rearranged
+ * changed - ability to enable/disable custom categories and rules added back into config
+ * changed - auto sell junk is now threaded, should allow for less issues with all items not getting sold
+ * changed - updating an outfit in the blizzard equipment amanager should no longer rebuild the window, it will just flag it for a rebuild
+ * updated - mount/companion data to 8.0.1
+ * added - main window anchor point now has top, right, bottom, and left, options available
+ * added - config options to auto open/close the backpack at the scrapper
+ * added - config option to set the junk auto sell thread timer value (default is 100ms)
+ * added - system category for crafting reagents
+ * added - rule function bound( )
+
+*3.08.11 (13-AUG-2018)*
+ * fixed - issue with battlepets and the rule tooltip
+ * fixed - issue with window layout when all the visible bars in a row have a minimum width set
+ * fixed - issue with the upgrade code when there are no profiles at all
+ * fixed - issue where tooltip functions were passed a nil and i passed that through instead of blocking it
+ * fixed - issue with slot not updating when a different variant of the same item is swapped into it
+ * fixed - junk auto sell should now work when TSM is installed
+ * fixed - issue with empty counts in the bag changer not updating immediately
+ * fixed - issue with guild bank not always updating on open
+ * fixed - issue with the non active guild bank tabs being tinted instead of faded (tabs you have no access to remain tinted)
+ * fixed - issue with reputation list tooltips not showing
+ * fixed - disabled the ability to make changes to the [9999] system default categoryset
+ * updated - localisation text
+ * changed - restricted SetHyperlink based refreshes to just objects that item counts go on.  should minimise the impact to other mods that use GameTooltip:SetHyperlink for other things
+ * changed - config first page is now tabbed to give more space to the options
+ * removed - some config options from the custom category and rules tabs to minimize confusion (you can still get at them via the bar menu in edit mode, where they make more sense)
+ * added - rule function itemstat( )
+ 
+*3.08.10 (07-AUG-2018)*
+ * fixed - added a [1000] default profile so that people dont use the [9999] system default profile (which gets cleared every reload)
+ * fixed - removed the ability to select the [9999] profile for active use, anyone using [9999] will be changed to [1000].  you will need to re-apply the location control options to that profile
+
+*3.08.09 (07-AUG-2018)*
+ * changed - restack will now take items from the bank (including profession bags) to topup the reagent bank as well as moving stacks into any empty reagent bank slots (not configurable yet)
+ * fixed - issue with the restack code
+ * fixed - multiple issues with the tooltip code
+ * fixed - issue with guild bank not updating when changing tabs
+
+*3.08.08 (05-AUG-2018)*
+ * changed - LDB reputation menu layout
+ * changed - hooks and onupdate for item counts in tooltips
+ * changed - window open loading (initial open after upgrade may shift location)
+ * changed - item and bar anchoring to reduce tearing during rebuild
+ * changed - mailbox and merchant hooks to remove potential conflicts with other mods
+ * fixed - subframe anchoring and alignment
+ * fixed - border offset default values (due to the subframe anchoring issue)
+ * fixed - layout issues with list view
+ * fixed - issue with scanning tooltips
+ * fixed - issue with embedded tooltip tooltips (eg the worldmap quest ones). they cant be scaled as the border doesnt notice the scaling
+ * fixed - issue with default data cleanup
+ 
+*3.08.07 (30-JUL-2018)*
+ * fixed - issue with default profile getting cleared
+
 *3.08.06 (29-JUL-2018)*
  * changed - transmog options moved to global and added some extra options
  * fixed - issue with the defaults not getting cleared properly
