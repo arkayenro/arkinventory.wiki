@@ -55,4 +55,4 @@ One thing you do need to know about if you want to go any further and that is ho
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-controls.jpg)
 
-read the section on Profiles and Blueprint
+read the section on [Profiles](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Profiles) and [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints)
