@@ -14,7 +14,7 @@ Rules are global, that is every Category Set can see every rule you create, but 
 
 ## Basics
 
-**Rule**: the number assigned to this rule. you cannot modify this value. rule numbers are assigned sequentially.
+**Rule**: the number assigned to this rule, 1000 thru 8999. you cannot modify this value.
 
 
 **Order**: rules are processed in ascending numerical order based on this value. default value is 0. if you find that another rule keeps picking up an item you want elsewhere then you would create another rule with a lower order to place it in the proper location. rules with the same order number are processed in a potentially random sequence (or at least one that cannot be known beforehand) so only reuse the same order number if the rules would not have any overlapping items.
@@ -27,4 +27,3 @@ Rules are global, that is every Category Set can see every rule you create, but 
 
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-rules-edit.jpg)
-
