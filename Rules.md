@@ -17,9 +17,6 @@ Rules are global, that is every Category Set can see every rule you create, but 
 **Rule**: the number assigned to this rule. you cannot modify this value. rule numbers are assigned sequentially.
 
 
-**Enabled**: tick this if you want the rule to be used. disabled rules are ignored. default value is ticked.
-
-
 **Order**: rules are processed in ascending numerical order based on this value. default value is 0. if you find that another rule keeps picking up an item you want elsewhere then you would create another rule with a lower order to place it in the proper location. rules with the same order number are processed in a potentially random sequence (or at least one that cannot be known beforehand) so only reuse the same order number if the rules would not have any overlapping items.
 
 
