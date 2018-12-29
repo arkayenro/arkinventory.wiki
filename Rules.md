@@ -6,7 +6,7 @@ What are rules? Rules let you to categorise your items exactly the way you want 
 Once you have your rule created you simply assign it to the bar of your choice so that the items that match the rule will are displayed on that bar.  Allowable rule functions can be found [here](https://github.com/arkayenro/arkinventory/wiki/RuleFunction) and some example rules can be found [here](https://github.com/arkayenro/arkinventory/wiki/Rule_Examples)
 
 
-Rules are global, that is every profile can see every rule you create, they can be enabled or disabled per profile and are set to disabled by default when you create a new profile.
+Rules are global, that is every Category Set can see every rule you create, but they can be enabled or disabled per Category Set and are set to disabled by default when you create a new Category Set.
 
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-rules-view.jpg)
