@@ -51,8 +51,6 @@ There were other options you would have seen during this setup, your best bet is
 
 ----
 
-One thing you do need to know about if you want to go any further and that is how the control options (Style, Layout, and Category Set) in the profiles work as they can be confusing.
+One thing you do need to know about if you want to go any further and that is how the control options (Style, Layout, and Category Set) in the Profiles work as they can be confusing so make sure you read the sections on [Profiles](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Profiles) and [Blueprints](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints)
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/config-controls.jpg)
-
-read the section on [Profiles](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Profiles) and [Blueprints](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints)
