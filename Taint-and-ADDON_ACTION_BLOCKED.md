@@ -47,7 +47,7 @@ _note: the log files are overwritten at each game load so if you dont do this st
 
 note: there is a more detailed level of taint logging (2), you may be asked to provide another (much more detailed taint log) after enabling that, if i cant figure out where its coming from in the basic taint log.
 
-please dont set it to 2 unless asked, i dont want to look through level 2 logs unless i absolutely have to.
+please dont set it to 2 unless asked, i dont want to look through level 2 logs unless i absolutely have to.  if you want to look through them youself, then go for it.
 
 You can read the log yourself or you can create an issue and attach the log to it.
 
