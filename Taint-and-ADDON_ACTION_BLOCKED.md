@@ -1,4 +1,4 @@
-# Taint and Protected Functions
+# Taint and ADDON_ACTION_BLOCKED
 
 Taint is normal and expected, every variable an author adds to the global namespace is tainted, its only when you overwrite a blizzard global, and thus taint it, that you end up with issues.
 
