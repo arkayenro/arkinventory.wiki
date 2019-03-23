@@ -1,3 +1,52 @@
+*3.08.23 (21-MAR-2019)*
+ * fixed - issue where item scale might not get applied on first display of a slot
+ * fixed - issue where bar frames sometimes dont hide when empty
+ * fixed - issue with the jani trash piles when youve turned them into scrapping machines
+ * fixed - issue with add to/remove from tracking list text
+ * fixed - issue with restack when the reagent bank has not been unlocked
+ * fixed - issue with item lock desaturation not always returning to normal when swapping bags/items, or when you open something and it ends up in the same slot
+ * fixed - potential issue with the transmog status icon indicator code
+ * fixed - issue with bank window shifting between offline to online and not being able to click on the items
+ * fixed - issue with config option for window anchor point
+ * added - restack (right click) option to prioritise filling up either the reagent bank (default) or profession bags
+ * added - support for External Vendor addon (will not use AI Junk Sell when loaded)
+ * fixed - issue with selljunk function not always running when it should
+ * updated - to cater for the api changes in 8.1.5 (WorldMapTooltip, ItemButton)
+
+*3.08.22 (21-MAR-2019)*
+ * skipped - left threads disabled
+ 
+*3.08.21 (26-JAN-2019)*
+ * changed - borders for locked slots are now desaturated the same as the icons
+ * changed - any system or non purchased bag changer slot (includes vault "tabs") will now have an artifact coloured border (if you have item borders enabled)
+ * fixed - the borders for the bag changer slots will now disappear when the item border style is set to None
+ * changed - the fade value for the vault changer tabs has been lowered to make it more obvious which tab is current
+ * changed - config > controls options moved to profiles to make it more obvious that they are the profile settings
+ * fixed - issue with changes made in config > custom categories not updating config > settings > category sets > custom categories
+ * fixed - issue with changes made in config > rules not updating config > settings > category sets > rules
+ * removed - cleaned/removed old ace profile entries from saved variables file
+ * fixed - issue with changing profiles not resetting everything it should have
+ * restored - a set amount of non tainted usable item slots for the backpack are pre-built to cater for entering the world when in combat
+ * fixed - potential taint issue in the junksell code
+ * changed - lowered the yield timer for junksell to speed it up
+ * fixed - added extra logic to some of the item frame functions to ensure they dont run unless they are passed an arkinventory frame
+ * added - extra api functions for other mods
+ * other - CanIMogIt users will need to move or copy Addons\ArkInventory\Plugins\CanIMogIt\arkinventory.lua to Addons\CanIMogIt\Plugins\arkinventory.lua - at least until the CanIMogIt addon has been updated to match the new code
+
+*3.08.20 (27-DEC-2018)*
+ * added - caching for ObjectIDCount/ObjectStringDecode functions for better speed performance
+ * fixed - issue with inconsistent returns from pet tooltip api
+ * fixed - item counts on currency
+ 
+*3.08.19 (22-DEC-2018)*
+*3.08.18 (22-DEC-2018)*
+ * fixed - issue with Junk Sell where GetContainerItemInfo returns no data
+
+*3.08.17 (18-DEC-2018)*
+ * added - option to hide/show quest bang (!) icon
+ * added - option to hide/show quest border
+ * fixed - issue with splitting stacks in the guild bank
+ 
 *3.08.16 (14-DEC-2018)*
  * changed - toc updated to 80100
  
@@ -25,7 +74,7 @@
  * changed - ability to enable/disable custom categories and rules added back into config
  * changed - auto sell junk is now threaded, should allow for less issues with all items not getting sold
  * changed - updating an outfit in the blizzard equipment amanager should no longer rebuild the window, it will just flag it for a rebuild
- * updated - mount/companion data to 8.0.1
+ * updated - mount and battlepet data
  * added - main window anchor point now has top, right, bottom, and left, options available
  * added - config options to auto open/close the backpack at the scrapper
  * added - config option to set the junk auto sell thread timer value (default is 100ms)
@@ -75,7 +124,7 @@
  
 *3.08.07 (30-JUL-2018)*
  * fixed - issue with default profile getting cleared
-
+ 
 *3.08.06 (29-JUL-2018)*
  * changed - transmog options moved to global and added some extra options
  * fixed - issue with the defaults not getting cleared properly
@@ -193,6 +242,19 @@
  * fixed - should error and disable if run on the live servers
  * changed - pet and mount LDB objects now have a static icon
 
+*3.07.43 (05-APR-2018)*
+ * fixed - mount summon logic
+ * changed - window search frame - will now search against tooltip, equip location, item type, item subtype, and rarity
+ * changed - window search frame - single and double quotes are ignored (in both filter and search text)
+ * changed - window search frame - plain text searching enabled - regex patterns will no longer work
+ * added - support for tooltips from other mods that are linked via metatables to the gametooltip
+ * changed - search window - should be quicker now due to caching (at the expense of memory usage)
+ * changed - search window - plain text searching enabled - regex patterns will no longer work
+ * changed - search window - can be replaced with custom search mods
+ * changed - bag location name changed to backpack
+ * fixed - merchant currencies should show item counts (again)
+ * fixed - issue with clearing item glow on bag close
+ 
 *3.07.42 (07-MAR-2018)*
  * fixed - issue with itemlinks getting added twice
  * fixed - issue where clicking on an item in the bag/bank did nothing until after the window was refreshed for the first time
@@ -365,8 +427,8 @@
  * fixed - issue with sell junk notification not always displaying
  * fixed - issue with sort category equip location
  * fixed - issue with artifact power items not getting categorised properly when colorblind mode is enabled
- * removed - rule function: id()
- * added - rule function: itemstring()
+ * removed - rule function: id( )
+ * added - rule function: itemstring( )
  * added - sorting: slot type
  * fixed - restack function should no longer be able to stall, should also not lock up the game while it does it
 
@@ -1318,7 +1380,7 @@
  * fixed - item counts on tooltips for tokens
  * fixed - backpack token display (cataclysm)
  * fixed - editing rules
- * updated - mounts and pets
+ * updated - mount and battlepet data
  * added - vendor price sorting as a system sort method
 
 *3.02.53 (01-OCT-2010) BETA 22-30-Cataclysm*
@@ -1415,7 +1477,7 @@
 
 *3.02.44 (17-APR-2010)*
  * fixed - slash commands would fail unless the config window had been previously opened
- * updated - mounts and pets
+ * updated - mount and battlepet data
  * added - vault info mode.  when switching tabs any unsaved info text changes are discarded
  * added - right clicking on the search icon will toggle the inline search frame
 
