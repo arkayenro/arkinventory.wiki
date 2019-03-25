@@ -32,7 +32,7 @@ As the default categories are not perfect, or will be viable for the way some pe
 
 AI will toggle via any of the various inbuilt "open bag" KeyBindings but does come with its own assignable KeyBinding should you use to use a different key.
 
-There are also KeyBinding choices to access various other parts and functions of AI.
+There are also KeyBinding choices to access the various other parts and functions of AI.
 
 To access your KeyBindings;
   * Press `ESCAPE` to bring up the blizzard menu.
