@@ -4,7 +4,7 @@ Please [read them first](https://github.com/arkayenro/arkinventory/wiki/LegionCh
 
 # Beta Versions
 
-ensure you make a backup copy of your saved variables file before installing a beta version - you cannot revert back to an older version without that backup.
+ensure you make a backup copy of your saved variables file *before* installing a beta version - you may be unable to revert back to your previous version without that backup.
 
 your saved variable file is normally located in `...\World of Warcraft\WTF\Account\yourwowaccount\SavedVariables\ArkInventory.lua`
 
@@ -24,17 +24,19 @@ AI's display windows are built from "virtual bars", you assign categories (eithe
 AI uses several methods to assign a default category to an item such as what professions you have, tooltip scanning, basic type/subtype and PeriodicTable. You then assign those categories to a virtual bar.
 
 
-As the default categories are not perfect, nor will they be correct for the way some people play, you can over-ride them by creating a rule that matches either a single or multiple items.
+As the default categories are not perfect, or will be viable for the way some people play, you can over-ride them by creating a rule that matches either a single or multiple items.
 
 
 
 # Keybindings
 
-AI will toggle via B (the default backpack open) or any other key you have assigned to open the backpack (so long as the Blizzard Bag/Bank frames are being hidden).  There are also keybinding choices to various other parts and functions from AI.
+AI will toggle via any of the various inbuilt "open bag" KeyBindings but does come with its own assignable KeyBinding should you use to use a different key.
+
+There are also KeyBinding choices to access various other parts and functions of AI.
 
 To access your KeyBindings;
-  * Press ESCAPE to bring up the blizzard menu.
-  * click on Key Bindings.
+  * Press `ESCAPE` to bring up the blizzard menu.
+  * click on `Key Bindings`.
   * scroll down to ArkInventory.
   * bind the keys you want to use (or unbind if required).
 
@@ -42,16 +44,15 @@ To access your KeyBindings;
 
 # Reporting Bugs
 
-Before reporting a bug please check the [FAQ](https://github.com/arkayenro/arkinventory/wiki/FAQ) and the [issues list](https://github.com/arkayenro/arkinventory/issues) to see if the bug you are about to report has already been reported (or dealt with).
+Before reporting a bug (or asking a question) please check the [FAQ](https://github.com/arkayenro/arkinventory/wiki/FAQ) and the [issues list](https://github.com/arkayenro/arkinventory/issues) to see if the bug you are about to report has already been reported (or dealt with).
 
 After checking that your bug hasn't been reported you can [create a new issue](https://github.com/arkayenro/arkinventory/issues/new).
 
 
 When entering an issue please make sure that you include the following;
 
-  * the AI version number (not the svn revision number). AI won't have mid version releases, except betas, and those will have beta version numbers.
-  * the version of WoW.
-  * what language (if not english).
+  * the AI version number (not the svn revision number).
+  * the language (if not english).
   * a screenshot for visual bugs (if you can't explain it clearly).
   * the error message(s) (if you have an error mod installed then the entire stack trace would be even better).
 
