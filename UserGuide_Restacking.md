@@ -7,6 +7,8 @@ Both variants will abide by the Ignore Cleanup option for each bag
 
 The Restack variant ignores the Fill Leftmost Bags option
 
+Their options can be changed by right clicking on the Restack icon
+
 The Cleanup process is as follows;
 * Bag
   * SortBags
