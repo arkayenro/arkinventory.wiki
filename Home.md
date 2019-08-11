@@ -1,6 +1,6 @@
 # Changes for Classic
 
-Please [read](https://github.com/arkayenro/arkinventory/wiki/ClassicChanges) they should provide some help
+Please [read](https://github.com/arkayenro/arkinventory-classic/wiki) they should provide some help
 
 # Changes for Legion
 
