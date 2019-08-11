@@ -1,6 +1,10 @@
-# Changes in Legion
+# Changes for Classic
 
-Please [read them first](https://github.com/arkayenro/arkinventory/wiki/LegionChanges) they should provide some help
+Please [read](https://github.com/arkayenro/arkinventory/wiki/ClassicChanges) they should provide some help
+
+# Changes for Legion
+
+Please [read](https://github.com/arkayenro/arkinventory/wiki/LegionChanges) they should provide some help
 
 # Beta Versions
 
