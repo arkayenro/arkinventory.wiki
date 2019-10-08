@@ -1,6 +1,6 @@
 # Taint and ADDON_ACTION_BLOCKED
 
-Taint is normal and expected, every variable an author adds to the global namespace is tainted, its only when you overwrite a blizzard global, or a blizzard function uses one of your (tainted) variables, that you end up with taint issues.
+Taint is normal and expected, every variable an author adds to the global namespace is tainted, its only when you overwrite a blizzard global, or a blizzard function uses one of your (tainted) variables, that you end up with taint that causes issues.
 
 ArkInventory is an Ace3 based mod and uses several of its shared libraries.
 
