@@ -1,12 +1,12 @@
 # Taint and ADDON_ACTION_BLOCKED
 
-Taint is normal and expected, every variable an author adds to the global namespace is tainted, its only when you overwrite a blizzard global, and thus taint it, that you end up with issues.
+Taint is normal and expected, every variable an author adds to the global namespace is tainted, its only when you overwrite a blizzard global, or a blizzard function uses one of your (tainted) variables, that you end up with taint issues.
 
 ArkInventory is an Ace3 based mod and uses several of its shared libraries.
 
 As ArkInventory is typically the first mod to load those libraries (mods are loaded in alphabetical order) it gets tagged as the "owner" of them.
 
-When a mod overwrites and taints one of the blizzard globals that taint spreads through the shared libraries into every other mod that is using them and when one eventually tries to access something that is secured the taint causes an error which will blame ArkInventory (as the owner of the shared libraries).
+When a mod overwrites and taints one of the blizzard globals that taint then spreads through the shared libraries into every other mod that is using them and when one eventually tries to access something that is secured the taint causes an error which will blame ArkInventory (as the owner of the shared libraries).
 
 What you can do to diagnose which mod was the actual cause of the taint is listed below;
 
