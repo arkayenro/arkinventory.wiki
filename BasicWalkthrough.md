@@ -6,6 +6,9 @@ This is your basic walk-though, it's enough to get you going but not enough to s
 *_Work In Progress / Under Construction_*
 ----
 
+[Video version](https://youtu.be/RXfLKl_IwqA)
+
+
 Out of the box your bags will look like this, one really big bag.
 
 ![](https://github.com/arkayenro/help/blob/master/arkinventory/images/window-bag-initial1.jpg)
