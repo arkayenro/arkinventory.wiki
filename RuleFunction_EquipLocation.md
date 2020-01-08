@@ -16,7 +16,7 @@ Checks if any of the supplied arguments matches an items equip location
 
   * if no arguments are passed then it will return "true" if an item can be equipped (does not take into account class, skill or level restrictions)
 
-  * will accept the inventory type code value `INVTYPE_xxxxx`, or the localised text for the location (3.09.11)
+  * accepts either the localised name of the location or the inventory type code, eg `INVTYPE_xxxxx`  (3.09.11)
 
 
 ## Examples
