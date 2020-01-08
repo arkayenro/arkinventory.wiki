@@ -8,7 +8,7 @@ Checks if any of the supplied arguments matches an items equip location
 
 ## Arguments
 
-  * arg1...N (string) = equip location names
+  * arg1...N (string) = equip location names (localised) or types
 
 ## Remarks
 
