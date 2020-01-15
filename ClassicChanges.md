@@ -6,7 +6,7 @@ go to the `...\World of Warcraft\_classic_\WTF\Account\...account name...\SavedV
 
 rename `ArkInventoryClassic.lua` to `ArkInventory.lua` -  note if you've already started ArkInventory then you may have to delete the old `ArkInventory.lua` file first
 
-Edit ArkInventory.lua and right at top change;
+Edit `ArkInventory.lua` and right at top change;
 
 `ARKINVDBCLASSIC = {`
 
