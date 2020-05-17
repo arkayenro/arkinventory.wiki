@@ -42,6 +42,7 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Account Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Accountbound), [Soul Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound), [Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Bound)
   * [Name](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Name)
   * [Id](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Id) (_removed_)
+  * [Bonus](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Bonus)
   * [ItemString](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemString)
   * [Item Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemType), [Item SubType](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemSubType)
   * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat), [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse)
