@@ -4,7 +4,7 @@
 itemstat( arg1, ..., argN )
 ```
 
-Checks if any of the supplied arguments are contained within the item's base stats
+Checks if any of the supplied arguments are contained within the item's stats
 
 ## Arguments
 
@@ -12,11 +12,13 @@ Checks if any of the supplied arguments are contained within the item's base sta
 
 ## Remarks
 
-  * requires ArkInventory 3.08.11
+  * requires ArkInventory 3.09.31
 
   * only checks equipable items
 
-  * does not check enchantments or gems
+  * does not care if the stat is inactive
+
+  * does not check enchantments or gems (i think)
 
   * [string patterns](https://github.com/arkayenro/arkinventory/wiki/StringMatching) can be used
 
@@ -26,8 +28,4 @@ Checks if any of the supplied arguments are contained within the item's base sta
 
 ```
 itemstat( "strength", "agility" )
-```
-
-```
-itemstat( "agility" ) and itemstat( "critical" )
 ```
