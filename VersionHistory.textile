@@ -1,3 +1,234 @@
+*3.09.31 (11-AUG-2020)*
+ * fixed - issue with itemstats rule function
+ * fixed - display issues with the rules window
+ * added - config option to set the width of the rules window
+ * added - config option to set the number of rows in the rules window
+ * fixed - issue with cursor icon being cleared when comparing items
+ * added - support for shadowlands
+ * fixed - (shadowlands) issue due to changes in C_LossOfControl
+ * fixed - (shadowlands) error with currency list tooltips
+ * fixed - (shadowlands) issue with backpack watched currency showing nil instead of the icon and amount
+ * workaround - ignoring flying capability in Shadowlands until flying is actually available there
+ 
+*3.09.30 (05-AUG-2020)*
+ * fixed - issue with itemstring rule function
+ * added - option to display bar names when in edit mode
+
+*3.09.29 (28-JUN-2020)*
+ * changed - the bar category will no longer override other categories/rules
+ 
+*3.09.28 (03-JUN-2020)*
+ * fixed - issue with bonus( ) rule function
+ * fixed - issue with dragging bars
+ * fixed - issue with soulbound status for guild bank items
+ * fixed - issue with non threaded keyring scanning
+ * added - ability to disable the item counts in tooltips for specific items.  accessed via the item menu when in edit mode
+ * workaround - possible issue with sortkeys being nil
+ 
+*3.09.27 (16-MAY-2020)*
+ * fixed - issue with tradeframe
+ * added - option to hide/show connected realm data loaded message
+ * added - option to hide/show rules enabled/disabled message
+ 
+*3.09.26 (14-MAY-2020)*
+ * changed - auto open/close options
+ * fixed - issue with auto close options not mirroring what the default blizzard interface does (eg the bag should not have been closed if it was already opened when you opened the mailbox, then you close the mailbox).  an "always" option has been added if you want to bag to always close.
+ * fixed - issues with null battlepet tooltips
+ * fixed - issues with pet cages causing constant rescans
+ * fixed - if a bag rescan is required then the item cache will be cleared. this should allow the rule and category assignments to update once the new data is available
+ * fixed - issue with itemstring rule function
+ * fixed - issue with rule tooltips
+ 
+*3.09.25 (02-MAY-2020)*
+ * fixed - removed debug output that was accidentally left in
+
+*3.09.24 (01-MAY-2020)*
+ * fixed - issue with null tooltips leading to inability to determine an items soulbound status
+
+*3.09.23 (29-APR-2020)*
+ * fixed - (classic) hide the deposit all reagents menu option
+ * fixed - rule function: tooltip for items in guild bank and mailbox
+ * added - in edit mode when you drag an item onto another item while holding down ALT it will assign the destination items category to the item being dragged
+ * changed - rule function: transmog will now accept one parameter, if that argument is true then secondaries will also be checked even if you have disabled their display
+
+*3.09.22 (28-FEB-2020)*
+ * fixed - issue with search option for corruption only working when suffix was also enabled
+ * fixed - issue with bonus id caching
+ * added - config option to change the tooltip thread timeout value
+
+*3.09.21 (15-FEB-2020)*
+ * fixed - issue with corrupted status icon in classic
+ 
+*3.09.20 (15-FEB-2020)*
+ * fixed - issue with corrupted status icon remaining visible
+
+*3.09.19 (14-FEB-2020)*
+ * fixed - flagged event WORLD_QUEST_COMPLETED_BY_SPELL as retail only
+
+*3.09.18 (14-FEB-2020)*
+ * changed - rule caching increased to the slot level (this will suck up more memory)
+ * changed - outfit( ) rule function for outfitter changed to use slot number where possible to cater for azerite traits, falling back to hyperlink
+ * fixed - issue with rules code that was stopping some results from being cached
+ * added - azerite item overlay - can be disabled via config > settings > item > status icons / overlays > azerite
+ * added - n'zoth corruption item overlay as a status icon - can be disabled/positioned via config > settings > item > status icons / overlays > n'zoth
+ * changed - the anchor point options for age, ilvl, count, junk, transmog, corruption, and upgrade, can now also select top, bottom, left, right, and center
+ * fixed - issue with quest bang/border display
+
+*3.09.17 (09-FEB-2020)*
+ * fixed - issue with item level for timewalking and some other scaling items
+ 
+*3.09.16 (04-FEB-2020)*
+ * fixed - issue with upgrade code
+ 
+*3.09.15 (04-FEB-2020)*
+ * fixed - issue with sort code
+ * changed - config structure rearranged
+ 
+*3.09.14 (02-FEB-2020)*
+ * changed - sort order - the ascending/descending option that applied to the sort method as a whole has been removed and each of the sort options now has its own  ascending/descending option
+ * changed - sort order - there was always a hidden item count + bag id + slot id sorting tacked onto the end of each sort method. this has been made visible and user configurable (in case you dont want it).  all your existing sort methods have been updated to include them but newly created sort methods will not include these options by default
+ * changed - using CHAT_MSG_COMBAT_FACTION_CHANGE instead of UPDATE_FACTION to listen for reputation changes
+ * added - black empire corruption text now included in search data
+ * fixed - (retail) item counts are now back on auction item tooltips
+
+*3.09.13 (20-JAN-2020)*
+ * changed - toc updated to 80300
+ * fixed - issue with menu library with dual/large resolution monitors
+ * changed - config > settings > design and config > settings > profiles updated to make them a bit easier to use
+ * added - truncated bar names will display the full bar name when you mouseover them
+
+*3.09.12 (16-JAN-2020)*
+ * fixed - issue with auto bag open from ItemInteractionFrame (corruption removal process from MOTHER)
+ * fixed - issue with menu library
+
+*3.09.11 Alpha 1 (15-JAN-2020)*
+ * fixed - issues with item suffix handing code
+ * changed - equip( ) rule function will now accept the inventory type codes as well, eg INVTYPE_xxx
+ * fixed - bags are no longer seen as equipable items for rules
+ * changed - soulbound mounts that you already know are now classified as trash
+ * changed - soulbound recipes that you already know are now classified as trash
+ * fixed - tsm based rule functions will now also see battlepets and keystones, not just items
+ * fixed - item counts on quest required items panel
+
+*3.09.10 (06-JAN-2020)*
+ * added - in edit mode you can drag an item onto another item to move its category to the bar that item is in
+ * added - in edit mode you can drag a bar id onto an item to move it to that items bar (it will insert it there, not merge it)
+ * fixed - removed the ability to drag a bag (in the bag changer window) while in edit mode
+ * fixed - issue with config not updating the windows after copying a profile, design, category set, or sort method
+ * added - config option for itemlevel text to be coloured the same as the item quality
+ * changed - soulbound category is now bound as it contains both soulbound and account bound items (that arent in any other category)
+ * changed - equipable items category is now equipment
+ * changed - (classic) enabled the pet and mount categories
+
+*3.09.09 (25-DEC-2019)*
+ * added - conflict check for GW2 UI when it replaces the bank frame
+ * added - config > miscellanous > item suffixes.  allows you to use item suffix variants in the search and counts, eg Item of the Monkey and Item of the Feverflare can now be seen as discrete items for search and count purposes
+ * fixed - issue with bag changer icons not always getting vertically centered
+ * fixed - issue with upgrade code
+ * added - in edit mode you can drag an item onto a bar id to move its category to that bar
+
+*3.09.08 (15-DEC-2019)*
+ * fixed - issue with keyring scanning
+
+*3.09.07 (14-DEC-2019)*
+ * fixed - issue with TSM4 API (tsm rule function)
+
+*3.09.06 (13-DEC-2019)*
+ * added - (Classic) Keyring
+ * fixed - issue with elemental items being assigned to jewelcrafting
+ * fixed - issue with TSM4 API (tsmgroup rule function)
+
+*3.09.05 (18-NOV-2019)*
+ * fixed - removed debug output for auction scan
+
+*3.09.04 (15-NOV-2019)*
+ * changed - junk icon now defaults to being shown
+ * changed - if you use Scrap, SellJunk, or ReagentRestocker, junk items are now identified via those, and not via ArkInventory
+ * changed - money and item count tooltip options have been separated
+ * fixed - (classic) item counts on reagent tooltips from the tradeskill window
+ * fixed - (classic) ranged item slot now included in wearing
+ * fixed - issue with item counts being displayed even if you disabled them
+ * fixed - issue with clicking the OK button on a design import
+ * added - mount equipment
+ * added - support for 80300 auction house api (you must open the auctions tab for it to scan at the moment)
+
+*3.09.03 (04-OCT-2019)*
+ * changed - toc updated to 80205
+ * fixed - item categorisation - runecloth (as cloth, not reputation)
+ * fixed - item categorisation - tradegoods > cooking
+ * fixed - issue with C_Reputation.GetFactionParagonInfo returning nil values
+ * changed - switch character menus for account only locations will no longer show the realm name
+ * changed - data structure to cater for future multiple account data
+ * added - config > accounts. for future use (you can also erase data from here)
+
+*3.09.02 (21-SEP-2019)*
+ * added - config > general > professions > priority.  option to ignore your professions for categorisation
+ * fixed - error due to null skills table
+
+*3.09.01 (19-SEP-2019)*
+ * changed - item categorisation (using internal periodictable sets to move some items to their correct category and make it easier to update longer term)
+ * added - config > general > professions > priority.  option to select which primary profession to prioritise the item categorisation for if you have two that overlap (eg if you have mining (first) and blacksmithing (second) and you want the ores/bars under mining you would prioritise mining, if you want them under blacksmithing then you would prioritse blacksmithing).  default is your first profession.
+ * fixed - (classic) your professions should now scan properly and categorise items accordingly
+ * changed - armor tokens should now categorise as account bound equipable items
+ * fixed - (classic) class reagents should now be categorised properly, eg warlock soulshards
+ * fixed - issue with bag rescan
+ * fixed - issue with wearing data being erased on logout (you will need to login into each character to get it back)
+
+*3.09.00 (09-SEP-2019)*
+ * changed - classic and retail code streams merged so it works on both clients.  classic config will need to be setup again (or just copy the savedvaraibles file from the retail client)
+ * changed - restack, change character, wearing location, icons to work in classic
+ * changed - selecting or deselecting travel form as a mount option no longer requires a reload to become active
+ * fixed - errors due to characters from other clients (if you copied the saved variable file)
+ * fixed - restack bag ignore options
+ * fixed - (classic) transmog issue
+ * fixed - (classic) item debug menu
+ * fixed - (classic) restack not filling up quivers/ammo bags from full stacks in normal bags (needs more testing)
+ * fixed - (classic) issue with guns being INVTYPE_RANGEDRIGHT (which doesnt seem to exist) instead of INVTYPE_RANGED
+ * fixed - (classic) cleanup options removed and it will revert to restack
+ * fixed = (classic) restack code
+ * fixed - (classic) soul bags should now be recognised
+ * fixed - categories should all be localised
+ * fixed - (classic) item default category assignments should be a bit better
+ * fixed - (classic) empty category for quiver and soul bag slots
+ * fixed - issue with itemrack
+ * note - you will need to log into each character before you can see their offline data again (just login, you dont have to access the bank or other locations)
+
+*3.08.29 (10-AUG-2019)*
+ * fixed - issue with right clicking on an empty item slot in the bag location when at the bank and the reagent bank is active
+ 
+*3.08.28 (15-JUL-2019)*
+ * fixed - removed the warning when the heart forge [AzeriteEssenceUI] is opened
+
+*3.08.27 (04-JUL-2019)*
+ * changed - flying capability for Battle for Azeroth set to Pathfinder Part 2 achievement
+ * removed - all water surface mount options
+ * fixed - ldb pet/mount config menu option
+ 
+*3.08.26 (28-JUN-2019)*
+ * workaround - ignoring flying capability in Nazjatar until flying is actually available there
+ * fixed - issue with menu library and 8.2 setpoint
+ 
+*3.08.25 (26-JUN-2019)*
+ * changed - toc updated to 80200
+ 
+*3.08.24 (17-APR-2019)*
+ * fixed - issue with mailbox scanning not always running when it should
+ * fixed - issue with vault info/logs not updating the changer tabs/icons
+ * added - right clicking on a crafting item in your bag while at the bank should now put it into the reagent bank (requires at least one free reagent bank slot, it will not work while in combat to avoid taint)
+ * added - config options to scale the title, search, changer and status windows (relative to the main window scale)
+ * added - config options to hide the currency tokens and the gold amount from the status window
+ * updated - mount and battlepet data
+ * fixed - issue with some of the previous battlepet data
+ * fixed - issues with bar labels
+ * added - config option for bar label alignment
+ * workaround - added delays to blizzard cleanup code to allow for item locks to be cleared
+ * changed - config options: current profile selection moved to general tab
+ * changed - config options: merged profiles and settings tabs
+ * fixed - initial positioning and visibility of icons in the bag changer window
+ * fixed - issue with void storage not updating when items deposited
+ * fixed - issue with OpenAllBags/ToggleAllBags hook function not opening the bag when it should if one of the bank or bag override was disabled
+ * workaround - issue with bag slot ids 12 and 13 causing errors (they only exist as xml containerframes, not actual bag slots)
+ 
 *3.08.23 (21-MAR-2019)*
  * fixed - issue where item scale might not get applied on first display of a slot
  * fixed - issue where bar frames sometimes dont hide when empty
