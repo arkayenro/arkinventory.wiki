@@ -6,32 +6,23 @@ ArkInventory doesnt have any config options to enable or disable these LDB objec
 
 
 
-## Bags
-
-object: 
-
-## Money
-
-object: 
-
-tooltip: 
-
+### Bags
+### Money
 ### [Currency](https://github.com/arkayenro/arkinventory/wiki/LDB_Currency)
+### Item Tracking
+* add/remove items by typing `/ai track <link>`
 
-## Item Tracking
+### Pets
+* shift click on the pet icon to dismiss the current pet
+* right click for its option menu
+* there is a key binding available for this
 
-add/remove items by typing `/ai track <link>`
+### Mounts
+* clicking on the mount icon will cycle between mount/dismount
+* right click for its option menu
+* there is a key binding available for this
 
-
-## Pets & Mounts
-
-shift click on the pet icon to dismiss the current pet
-
-clicking on the mount icon will cycle between mount/dismount
-
-there are key bindings for both actions
-
-## Reputation- requires version 3.09.36 onwards
+### Reputation
 
 uses an hierarchical menu structure to display all factions you know
 
