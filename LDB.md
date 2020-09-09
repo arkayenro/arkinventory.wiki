@@ -2,7 +2,7 @@
 
 ArkInventory comes with several LDB objects that you can chose to enable via the LDB display mod that you installed.
 
-ArkInventory doesnt have any config options to enable or disable these LDB objects because that is supposed to be done via the display mod options.
+ArkInventory does not have any config options to enable or disable these LDB objects because that is supposed to be done via the display mod options.
 
 
 
