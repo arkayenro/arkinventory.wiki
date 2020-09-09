@@ -1,4 +1,4 @@
-# LDB module for tracking Currency
+# LDB module for Currency
 
 _requires version 3.09.36 onward_
 
