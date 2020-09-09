@@ -16,9 +16,19 @@ object:
 
 tooltip: 
 
-## Currency Tracking
+## Currency Tracking - requires version 3.09.36 onwards
 
-tooltip only shows the first two sections (typically expansions)
+uses an hierarchical menu structure to display all currencies you know
+uses an hierarchical menu structure to display all factions you know
+
+clicking on a header will expand it so that its child entries are displayed in-line
+clicking on an expanded header will contract it so that its child entries are displayed in a down level menu
+the headers can be three levels deep
+
+clicking on a faction will toggle its inclusion in the object tooltip
+
+alt clicking on a faction when it is already set as the object text will clear it from the object text
+alt clicking on a faction when it is not set as the object text will set it from the object text
 
 no tracking: 
 
@@ -37,10 +47,15 @@ clicking on the mount icon will cycle between mount/dismount
 
 there are key bindings for both actions
 
-## Reputation
+## Reputation- requires version 3.09.36 onwards
 
-work in progress
+uses an hierarchical menu structure to display all factions you know
 
-tooltip only shows the first two sections (typically expansions)
+clicking on a header will expand it so that its child entries are displayed in-line
+clicking on an expanded header will contract it so that its child entries are displayed in a down level menu
+the headers can be three levels deep
 
-currently only shows the watched reputation
+clicking on a faction will toggle its inclusion in the object tooltip
+
+alt clicking on a faction when it is already set as the object text will clear it from the object text
+alt clicking on a faction when it is not set as the object text will set it from the object text
