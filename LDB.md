@@ -8,7 +8,16 @@ ArkInventory doesnt have any config options to enable or disable these LDB objec
 
 ### Bags
 ### Money
-### [Currency](https://github.com/arkayenro/arkinventory/wiki/LDB_Currency)
+### Currency
+_requires version 3.09.36 Alpha 3 onward_
+* uses an hierarchical menu structure to display all currencies you know
+* clicking on a header will expand it so that its child entries are displayed in-line
+* clicking on an expanded header will collapse it so that its child entries are displayed in a down level menu
+* you can expand enough headers such that the list is too large to fit on the screen but the top will always remain on screen and you will need to contract some of the headers if you want to access the ones that are off screen
+
+* clicking on a currency will toggle its inclusion in the object text
+* alt clicking on a currency will toggle its inclusion in the object tooltip
+
 ### Item Tracking
 * add/remove items by typing `/ai track <link>`
 
@@ -23,14 +32,12 @@ ArkInventory doesnt have any config options to enable or disable these LDB objec
 * there is a key binding available for this
 
 ### Reputation
+_requires version 3.09.36 Alpha 3 onward_
+* uses an hierarchical menu structure to display all currencies you know
+* clicking on a header will expand it so that its child entries are displayed in-line
+* clicking on an expanded header will collapse it so that its child entries are displayed in a down level menu
+* you can expand enough headers such that the list is too large to fit on the screen but the top will always remain on screen and you will need to contract some of the headers if you want to access the ones that are off screen
 
-uses an hierarchical menu structure to display all factions you know
-
-clicking on a header will expand it so that its child entries are displayed in-line
-clicking on an expanded header will contract it so that its child entries are displayed in a down level menu
-the headers can be three levels deep
-
-clicking on a faction will toggle its inclusion in the object tooltip
-
-alt clicking on a faction when it is already set as the object text will clear it from the object text
-alt clicking on a faction when it is not set as the object text will set it from the object text
+* clicking on a faction will toggle its inclusion in the object tooltip
+* alt clicking on a faction when it is already set as the object text will clear the object text
+* alt clicking on a faction when it is not set as the object text will set it as the object text
