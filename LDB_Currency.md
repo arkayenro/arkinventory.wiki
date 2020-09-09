@@ -1,6 +1,6 @@
 # LDB module for Currency
 
-_requires version 3.09.36 onward_
+_requires version 3.09.36 Alpha 3 onward_
 
 ### work in progress
 
@@ -8,13 +8,8 @@ _requires version 3.09.36 onward_
 
 * clicking on a header will expand it so that its child entries are displayed in-line
 * clicking on an expanded header will contract it so that its child entries are displayed in a down level menu
-the headers can be three levels deep
+* you can expand the menu so that it is too large to fit on the screen but the top will always remain on screen and you will need to contract some of the headers if you want to access the ones that are off screen
 
-* clicking on a faction will toggle its inclusion in the object tooltip
+* clicking on a currency will toggle its inclusion in the object text
 
-* alt clicking on a currency when it is already set as the object text will clear it from the object text
-* alt clicking on a currency when it is not set as the object text will set it as the object text
-
-no tracking:
- 
-right click menu: 
+* alt clicking on a currency will toggle its inclusion in the object tooltip
