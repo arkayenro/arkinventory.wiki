@@ -13,7 +13,7 @@ the headers can be three levels deep
 * clicking on a faction will toggle its inclusion in the object tooltip
 
 * alt clicking on a currency when it is already set as the object text will clear it from the object text
-* alt clicking on a currency when it is not set as the object text will set it from the object text
+* alt clicking on a currency when it is not set as the object text will set it as the object text
 
 no tracking:
  
