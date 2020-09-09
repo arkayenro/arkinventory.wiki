@@ -1,5 +1,7 @@
 # LDB (LibDataBroker) Objects
 
+if you have one of the display mods that can use LibDataBroker objects then you can add any of the objects provided by ArkInventory to it.
+
 ArkInventory comes with several LDB objects that you can chose to enable via the LDB display mod that you installed.
 
 ArkInventory does not have any config options to enable or disable these LDB objects because that is supposed to be done via the display mod options.
