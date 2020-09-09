@@ -16,7 +16,7 @@ object:
 
 tooltip: 
 
-### [Currency Tracking](https://github.com/arkayenro/arkinventory/wiki/LDB_Currency_Tracking)
+### [Currency](https://github.com/arkayenro/arkinventory/wiki/LDB_Currency)
 
 ## Item Tracking
 
