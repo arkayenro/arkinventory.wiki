@@ -9,3 +9,6 @@
 * enable/disable categories
 * set the junk (auto-sell) status of a category
 * enable/disable the item count for a specific item (do you really want to see them on hearthstones)
+-----
+* you can drag the bar numbers, or an item, to move them around.  the tooltip will explain what will happen if you drop it on something.
+* the cursor will go grey if nothing happens when you drop it. eg dropping a bar on itself, or dropping a category onto the bar its already on.
