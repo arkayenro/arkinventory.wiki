@@ -5,6 +5,7 @@
 * assign a category to a bar
 * hide a category
 * move a bar to another position
+* clear all categories from a bar
 * move all the categories assigned to a bar to another bar
 * enable/disable categories
 * set the junk (auto-sell) status of a category
