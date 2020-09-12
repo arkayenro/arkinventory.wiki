@@ -3,9 +3,9 @@
 * assign a category to an item
 * check the items properties (hard coded to a category, assigned to a rule, debug)
 * assign a category to a bar
+* clear all categories from a bar
 * hide a category
 * move a bar to another position
-* clear all categories from a bar
 * move all the categories assigned to a bar to another bar
 * enable/disable categories
 * set the junk (auto-sell) status of a category
