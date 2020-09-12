@@ -7,6 +7,7 @@
 * hide a category
 * move a bar to another position
 * move all the categories assigned to a bar to another bar
+* delete a bar (move any categories on that bar back to the default bar)
 * enable/disable categories
 * set the junk (auto-sell) status of a category
 * enable/disable the item count for a specific item (do you really want to see them on hearthstones)
