@@ -1,3 +1,4 @@
+```
 *3.09.36 (xx-xxx-2020)*
 * alpha 1
  * fixed - issue with mailbox location keybinding
@@ -2786,3 +2787,4 @@
   * there are no user configurable options as yet
   * items are sorted by empty slots first then by item name in order of stack size
   * unlimited number of bars (there are practical limits though before your screen becomes full)
+```
