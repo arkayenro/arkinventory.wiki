@@ -54,7 +54,7 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Quality](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Quality)
   * [Expansion](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Expansion)
   * [Outfit](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Outfit)
-  * [Trash](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Trash)
+  * [Junk](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Junk)
   * [Count](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Count)
   * [Stacks](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Stacks)
   * [Bag](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Bag)
