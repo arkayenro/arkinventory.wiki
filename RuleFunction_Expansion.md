@@ -37,6 +37,8 @@ Checks if any of the supplied arguments match the expansion the item is from
 
   * 7 or "Battle for Azeroth"
 
+  * 8 or "Shadowlands"
+
 Blizzard haven't tagged a lot of the items so they may come back as 0 when they are actually from a later expansion
 
 ## Examples
