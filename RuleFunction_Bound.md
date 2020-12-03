@@ -12,7 +12,7 @@ Checks if any of the supplied arguments match an items bound status
 
 ## Remarks
 
-  * requires version 3.08.12
+  * requires version 3.08.12 or higher
 
   * no argument will generate an error
 
