@@ -4,7 +4,7 @@
 outfit( set1, ..., setN )
 ```
 
-Matches items in sets from outfit mods, eg [Outfitter](http://wow.curse.com/downloads/wow-addons/details/outfitter.aspx), [ClosetGnome](http://wow.curse.com/downloads/wow-addons/details/closet-gnome.aspx), [ItemRack](https://www.curseforge.com/wow/addons/itemrack), [GearQuipper](https://www.curseforge.com/wow/addons/gearquipper), or the standard Blizzard EquipmentManager
+Matches items in sets from outfit mods, eg [Outfitter](http://wow.curse.com/downloads/wow-addons/details/outfitter.aspx), [ClosetGnome](http://wow.curse.com/downloads/wow-addons/details/closet-gnome.aspx), [ItemRack](https://www.curseforge.com/wow/addons/itemrack), [GearQuipper](https://www.curseforge.com/wow/addons/gearquipper), or the standard Blizzard Equipment Manager
 
 ## Arguments
 
