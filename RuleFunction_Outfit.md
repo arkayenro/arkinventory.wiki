@@ -16,6 +16,8 @@ Matches items in sets from outfit mods, eg [Outfitter](http://wow.curse.com/down
 
   * dynamically chooses depending on which outfit mod is active
 
+ * GearQuipper requires v30951.4 or higher
+
 ## Issues
 
   * after changing the set an item belongs to in the outfit mod you may need to use the reload menu option in ArkInventory to have it update to the new category
