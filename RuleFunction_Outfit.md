@@ -16,7 +16,7 @@ Matches items in sets from outfit mods, eg [Outfitter](http://wow.curse.com/down
 
   * dynamically chooses depending on which outfit mod is active
 
- * GearQuipper requires v30951.4 or higher
+ * GearQuipper requires v30950.4 or higher
 
 ## Issues
 
