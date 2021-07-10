@@ -16,4 +16,6 @@ as of 30952 entire profiles can be exported.
 
 you can then copy that string and re-import it restoring your existing profile, use it on another account or machine, publish it on your web page for others people to use, or just keep it safe for backup purposes.
 
-the objects in the profile have unique ids so that when you re-import the same profile it will overwrite any objects that belong to it, and not create new ones.  any changes you have made to the profile will be lost if you re-import it.
+the objects in the profile have unique ids so that when you re-import the same profile it will overwrite any objects that belong to it, and not create new ones.
+
+any changes you have made to the profile or any of its objects/settings will be reset if you re-import the profile.
