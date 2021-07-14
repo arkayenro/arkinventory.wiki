@@ -18,7 +18,7 @@ Matches items in sets from outfit mods, eg Outfitter, [ClosetGnome](https://www.
 
   * GearQuipper support requires v30950.4 or higher
 
-  * [Outfitter](https://www.curseforge.com/wow/addons/) appears to be broken and abandoned.  There is an [alternative version](https://www.curseforge.com/wow/addons//outfitter-continued-for-shadowlands-fan-fixes) version that can be used instead.
+  * [Outfitter](https://www.curseforge.com/wow/addons/) appears to be broken and abandoned in Shadowlands.  There is an [alternative version](https://www.curseforge.com/wow/addons//outfitter-continued-for-shadowlands-fan-fixes) version that can be used instead.
 
 ## Issues
 
