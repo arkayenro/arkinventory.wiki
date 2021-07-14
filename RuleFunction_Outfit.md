@@ -18,7 +18,7 @@ Matches items in sets from outfit mods, eg [Outfitter](https://www.curseforge.co
 
   * GearQuipper support requires v30951 or higher
 
-  * The original [Outfitter](https://www.curseforge.com/wow/addons/) appears to be broken and abandoned in Shadowlands.
+  * The original [Outfitter](https://www.curseforge.com/wow/addons/) appears to be broken and abandoned in Shadowlands.  It has been replaced with the new version linked above.
 
 ## Issues
 
