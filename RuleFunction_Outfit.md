@@ -4,7 +4,7 @@
 outfit( set1, ..., setN )
 ```
 
-Matches items in sets from outfit mods, eg Outfitter, [ClosetGnome](http://wow.curse.com/downloads/wow-addons/details/closet-gnome), [ItemRack](https://www.curseforge.com/wow/addons/itemrack), [GearQuipper](https://www.curseforge.com/wow/addons/gearquipper), or the standard Blizzard Equipment Manager
+Matches items in sets from outfit mods, eg Outfitter, [ClosetGnome](https://www.curseforge.com/wow/addons/closet-gnome), [ItemRack](https://www.curseforge.com/wow/addons/itemrack), [GearQuipper](https://www.curseforge.com/wow/addons/gearquipper), or the standard Blizzard Equipment Manager
 
 ## Arguments
 
@@ -18,7 +18,7 @@ Matches items in sets from outfit mods, eg Outfitter, [ClosetGnome](http://wow.c
 
   * GearQuipper support requires v30950.4 or higher
 
-  * [Outfitter](http://wow.curse.com/downloads/wow-addons/details/outfitter) appears to be broken and abandoned.  There is an [Alternative](http://wow.curse.com/downloads/wow-addons/details/outfitter-continued-for-shadowlands-fan-fixes) version that can be used instead.
+  * [Outfitter](https://www.curseforge.com/wow/addons/) appears to be broken and abandoned.  There is an [alternative version](https://www.curseforge.com/wow/addons//outfitter-continued-for-shadowlands-fan-fixes) version that can be used instead.
 
 ## Issues
 
