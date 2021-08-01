@@ -1,6 +1,6 @@
 # User Guide > Profiles
 
-Profiles in ArkInventory are now just a container for the Control options for each location (specifically the three [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects), and a few other settings, they don't really do anything else.
+Profiles in ArkInventory are just a container for the Control options for each location (specifically the three [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects), and a few other settings, they no longer (automatically) do what a typical profile would do (give you a completely different setup)
 
 In most mods you could just change to a different profile and you would end up with a completely different setup but with ArkInventory that may not be the case as the actual config data for each location is stored in those three [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects, not the profile itself.  The profile is just a pointer.
 
