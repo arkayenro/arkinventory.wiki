@@ -4,11 +4,11 @@ Profiles in ArkInventory are just a container for the Control options for each l
 
 In most mods you could just change to a different profile and you would end up with a completely different setup but with ArkInventory that may not be the case as the actual config data for each location is stored in those three [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects, not the profile itself.  The profile is just a container.
 
-It is possible to create two (or more) profiles that use the same [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects and when you switch between them nothing will happen and, any changes you make in one will happen to the other, because they use the same Blueprint objects (which is where the config is actually stored).
+It is possible to create two (or more) profiles that use the same combination of [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects and when you switch between them nothing will happen.  any changes you make in one will also happen to the other, because they use the same Blueprint objects (which is where the config is actually stored).
 
-If you want profiles to be completely different you must use a different Style, Layout and Category Set in each one.
+If you want your profiles to be completely different then you must use a different Style, Layout and Category Set object in each one.
 
-The point of having those [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects separate from the profile is so they can be shared (re-used) across multiple profiles without having to re-enter all the data again at the profile level.  You may like the same layout but want different sorting or categories for another character.  It saves you a lot of time and saves me a lot of data storage/memory usage.
+The reason for those [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects being separate from the profile is so that they can be shared/re-used across multiple profiles without having to re-enter all the data again.  You may want the same layout, but with different sorting, or categories, for another character, and this allows you to do that.  It saves you a lot of time, and saves me a lot of data storage/memory usage.
 
 ## Export / Import
 ( requires version 30952)
