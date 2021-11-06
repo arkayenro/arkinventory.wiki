@@ -6,19 +6,21 @@ belowaverage( levelsbelow, minimum )
 
 ## Arguments
 
-  * levelsbelow (numeric) = the number of item levels below your current overall average level
+  * levelsbelow (numeric) = the number of item levels below your current equipped average level
 
   * minimum (numeric) = the minimum item level to apply to (defaults to 1 if not supplied)
 
 ## Return
 
- * boolean - True if the iLevel of an equipable item is equal to or higher than _minimum_ and equal to or lower than the average item level minus _levelsbelow_, otherwise False
+ * boolean - True if the iLevel of an equipable item is equal to or higher than _minimum_ and equal to or lower than the average equipped item level minus _levelsbelow_, otherwise False
 
 ## Remarks
 
   * requires version 30958.4 or higher
 
   * the iLevel can be found on the debug info menu for that item
+
+  * the average equipped item level can be found in the blizzard character pane (as Item Level)
 
   * this is a pure item level (stat) check, it does not take into account class or other restrictions
 
@@ -34,12 +36,12 @@ belowaverage( levelsbelow, minimum )
 
 ## Examples
 
-any equipable item that is between item level 1 and 10 levels below your overall average item level
+any equipable item that is between item level 1 and 10 levels below your equipped average item level
 ```
 belowaverage( 10 )
 ```
 
-any equipable item that is between item level 98 and 10 levels below your overall average item level
+any equipable item that is between item level 98 and 10 levels below your equipped average item level
 ```
 belowaverage( 10, 98 )
 ```
