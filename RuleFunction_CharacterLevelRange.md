@@ -14,7 +14,7 @@ Checks if an item can be equipped by a character arg1 levels below, or arg2 leve
 
 ## Notes
 
-  * This is a pure item level check, it does not take into account class or other restrictions.
+  * This is a pure item level (stat) check, it does not take into account class or other restrictions.
 
   * If only the first argument is specified then it will be used for both arguments.  eg, `clr( 5 )` is equivalent to `clr( 5, 5 )`
 
