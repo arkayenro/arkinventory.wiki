@@ -6,7 +6,7 @@ belowaverage( levelsbelow, minimum )
 
 ## Arguments
 
-  * levelsbelow (numeric) = the number of item levels below your current average level
+  * levelsbelow (numeric) = the number of item levels below your current overall average level
 
   * minimum (numeric) = the minimum item level to apply to (defaults to 1 if not supplied)
 
