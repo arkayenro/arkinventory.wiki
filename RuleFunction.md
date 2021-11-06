@@ -45,7 +45,7 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Bonus Id](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Bonus)
   * [ItemString](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemString)
   * [Item Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemType), [Item SubType](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemSubType)
-  * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat), [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse)
+  * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat), [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse), [Item Level Below Average](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelBelowAverage)
   * [Item Stat](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemStat)
   * [Transmog](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Transmog)
   * [Equip Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_EquipLocation)
