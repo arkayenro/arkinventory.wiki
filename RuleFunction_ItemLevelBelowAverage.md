@@ -12,7 +12,7 @@ belowaverage( levelsbelow, minimum )
 
 ## Return
 
- * boolean - True if the iLevel of an item is equal to or higher than _minimum_ and equal to or lower than the average item level minus _levelsbelow_, otherwise False
+ * boolean - True if the iLevel of an equipable item is equal to or higher than _minimum_ and equal to or lower than the average item level minus _levelsbelow_, otherwise False
 
 ## Remarks
 
