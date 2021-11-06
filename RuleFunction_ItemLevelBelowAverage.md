@@ -36,10 +36,12 @@ belowaverage( levelsbelow, minimum )
 
 ## Examples
 
+any equipable item that is between item level 1 and 10 levels below your overall average item level
 ```
 belowaverage( 10 )
 ```
 
+any equipable item that is between item level 98 and 10 levels below your overall average item level
 ```
 belowaverage( 10, 98 )
 ```
