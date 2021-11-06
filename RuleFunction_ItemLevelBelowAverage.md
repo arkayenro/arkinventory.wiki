@@ -8,7 +8,7 @@ belowaverage( levelsbelow, minimum )
 
   * levelsbelow (numeric) = the number of item levels below your current equipped average level
 
-  * minimum (numeric) = the minimum item level to apply to (defaults to 1 if not supplied)
+  * minimum (numeric) = the minimum item level to apply to (defaults to 2 if not supplied)
 
 ## Return
 
@@ -30,18 +30,18 @@ belowaverage( levelsbelow, minimum )
 
   * if _levelsbelow_ is less than zero it will generate an error
 
-  * if _minimum_ is less than zero it will be reset to 1 without generating an error
+  * if _minimum_ is less than zero it will be reset to 2 without generating an error
 
   * if the calculated item level difference goes below 1 it will be reset to 1
 
 ## Examples
 
-any equipable item that is between item level 1 and 10 levels below your equipped average item level
+any equipable item that is between item level 2 and 10 levels below your equipped average item level
 ```
 belowaverage( 10 )
 ```
 
-any equipable item that is between item level 98 and 10 levels below your equipped average item level
+any equipable item that is between item level 1 and 10 levels below your equipped average item level
 ```
-belowaverage( 10, 98 )
+belowaverage( 10, 1 )
 ```
