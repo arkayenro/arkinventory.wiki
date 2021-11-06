@@ -16,13 +16,21 @@ belowaverage( levelsbelow, minimum )
 
 ## Remarks
 
+  * requires version 30958.4 or higher
+
   * the iLevel can be found on the debug info menu for that item
+
+  * This is a pure item level (stat) check, it does not take into account class or other restrictions
+
+  * This only applies to equipable items
 
   * when only the _levelsbelow_ argument is specified then the _minimum_ will default to 1
 
-  * no argument will generate an error
+  * no arguments will generate an error
 
-  * any number less than zero will generate an error
+  * if the _levelsbelow_ is less than zero it will generate an error
+
+  * if _minimum_ is less than zero it will be reset to 1
 
   * if the calculated item level difference goes below 1 it will be reset to 1
 
