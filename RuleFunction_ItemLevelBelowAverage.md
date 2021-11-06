@@ -24,8 +24,6 @@ belowaverage( levelsbelow, minimum )
 
   * this only applies to equipable items
 
-  * when only the _levelsbelow_ argument is specified then the _minimum_ will default to 1
-
   * no arguments will generate an error
 
   * if _levelsbelow_ is less than zero it will generate an error
