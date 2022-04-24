@@ -16,7 +16,7 @@ The reason for those [Blueprint](https://github.com/arkayenro/arkinventory/wiki/
 ### Export
 a profile can be exported via config > general > profiles > select the profile you wish to export > export
 
-you can then copy that string and re-import it restoring your existing profile, use it on another account or machine, publish it on your web page for others people to use, or just keep it safe for backup purposes.
+you can then copy that string and re-import it restoring your existing profile, use it on another account or machine, publish it on your web page for other people to use, or just keep it safe for backup purposes.
 
 ### Import
 a profile can be imported via config > general > profiles > import
