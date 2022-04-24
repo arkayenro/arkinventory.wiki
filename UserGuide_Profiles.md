@@ -11,7 +11,7 @@ If you want your profiles to be completely different then you must use a differe
 The reason for those [Blueprint](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints) objects being separate from the profile is so that they can be shared/re-used across multiple profiles without having to re-enter all the data again.  You may want the same layout, but with different sorting, or categories, for another character, and this allows you to do that.  It saves you a lot of time, and saves me a lot of data storage/memory usage.
 
 ## Export / Import
-( requires version 30952)
+(requires version 30952 or higher)
 
 ### Export
 a profile can be exported via config > general > profiles > select the profile you wish to export > export
