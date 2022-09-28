@@ -1,10 +1,10 @@
 # Rule Functions > Transmog
 
 ```
-transmog( )
+transmog( arg1 )
 ```
 
-Checks if an item has an appearance you have not learnt on any class (including ones you may not have)
+Checks if an item has an appearance you have not learnt (account wide)
 
 ## Alias
 
@@ -12,16 +12,27 @@ Checks if an item has an appearance you have not learnt on any class (including 
 
 ## Arguments
 
-  * None
+  * arg1 (boolean) = include secondary appearance items
+
+## Remarks
+
+  * applies only to soulbound items
+
+  * secondary appearance items will be included by default if you have the global secondary transmog option enabled
 
 ## Examples
 
+all primary appearance items where you, or an alt, can learn its appearance.
 ```
 transmog( )
 ```
 
-***
-if you only have characters that can wear cloth or leather then only check for transmog items in those subtypes
+all primary and secondary appearance items where you, or an alt, can learn its appearance.
+```
+transmog( true )
+```
+
+if you only have characters that can wear cloth or leather then restrict it to only those subtypes
 ```
 type( "armor" ) and subtype( "cloth","leather" ) and transmog( )
 ```
