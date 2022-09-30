@@ -14,7 +14,9 @@ Matches items in sets from outfit mods, eg [Outfitter](https://www.curseforge.co
 
   * if passed no arguments will return true if the item is in any set
 
-  * dynamically chooses depending on which outfit mod is active
+  * Before v31000: only the first active outfit mod is checked.
+
+  * v31000 onwards: all active outfit mods are checked
 
   * GearQuipper support requires v30951 or higher
 
