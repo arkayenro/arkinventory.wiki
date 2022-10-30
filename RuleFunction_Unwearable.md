@@ -25,3 +25,9 @@ Item stats are not checked.
 ```
 unwearable( )
 ```
+
+junk: unwearable soulbound items
+```
+sb( ) and unwearable( )
+```
+
