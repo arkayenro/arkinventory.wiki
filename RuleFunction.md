@@ -62,6 +62,8 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [Character Level Range](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_CharacterLevelRange)
   * [Vendor Price Under](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceUnder), [Vendor Price Over](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_VendorPriceOver)
   * [Usable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Usable)
+  * [Wearable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Wearable)
+  * [Unwearable](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Unwearable)
   * Item Family
   * [TSM](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSM), [TSM Group](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSMGroup)
   * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType), [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle), [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
