@@ -14,7 +14,7 @@ Item stats are not checked.  Primary armour type is ignored.
 
 ## Remarks
 
-  * None
+  * see [`wearable( )`](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Wearable) and [`unwearable( )`](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Unwearable) if you need to limit your rule to items you can actually wear.
 
 ## Examples
 
