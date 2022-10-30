@@ -18,7 +18,7 @@ Item stats are not checked.
 
   * caters for hunters under 40 needing leather, and above needing mail
 
-  * do not use `not wearable( )` as you will end up with every item that cannot be equipped.  use `unwearable( )` instead
+  * do not use `not wearable( )` as you will end up with every item that cannot be equipped.  use [`unwearable( )`](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Unwearable) instead
 
 ## Examples
 
