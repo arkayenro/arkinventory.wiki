@@ -4,7 +4,7 @@
 wearable( )
 ```
 
-Matches items that your class can wear, and limits them to your primary armour type.
+Matches equipable items that your class can wear, and limits them to your primary armour type.
 
 Item stats are not checked.
 
@@ -22,6 +22,7 @@ Item stats are not checked.
 
 ## Examples
 
+all wearable items
 ```
 wearable( )
 ```
