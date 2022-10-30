@@ -4,7 +4,7 @@
 unwearable( )
 ```
 
-Matches items that your class cannot wear.
+Matches equipable items that your class cannot wear.
 
 Item stats are not checked.
 
@@ -22,6 +22,7 @@ Item stats are not checked.
 
 ## Examples
 
+all unwearable items
 ```
 unwearable( )
 ```
