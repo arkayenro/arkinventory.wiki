@@ -10,7 +10,7 @@ Item stats are not checked.
 
 ## Arguments
 
-  * None
+  * ignore_level_requirement - if this contains any value the item level requirement will be ignored
 
 ## Remarks
 
