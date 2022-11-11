@@ -1,7 +1,7 @@
 # Rule Functions > Unwearable
 
 ```
-unwearable( )
+unwearable( ignore_level_requirement )
 ```
 
 Matches equipable items that your class cannot wear.
