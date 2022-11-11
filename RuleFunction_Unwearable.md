@@ -16,11 +16,11 @@ Item stats are not checked.
 
   * requires v31003.01 or higher
 
+  * requires v31004.14 or higher for the `ignore_level_requirement` option
+
   * caters for hunters under 40 using leather, and above using mail
 
   * do not use `not unwearable( )` as you will end up with every item that cannot be equipped.  use [`wearable( )`](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Wearable) instead
-
-  * requires v31004.14 or higher for the `ignore_level_requirement` option
 
 ## Examples
 
