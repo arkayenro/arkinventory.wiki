@@ -1,7 +1,7 @@
 # Rule Functions > Wearable
 
 ```
-wearable( )
+wearable( ignore_level_requirement )
 ```
 
 Matches equipable items that your class can wear, and limits them to your primary armour type.
@@ -10,7 +10,7 @@ Item stats are not checked.
 
 ## Arguments
 
-  * None
+  * ignore_level_requirement - if this contains any value the item level requirement will be ignored
 
 ## Remarks
 
