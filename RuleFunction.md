@@ -46,7 +46,7 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [ItemString](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemString)
   * [Item Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemType), [Item SubType](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemSubType)
   * [Item Level (stat)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelStat), [Item Level (use)](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelUse), [Item Level Below Average](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemLevelBelowAverage)
-  * [Item Stat](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemStat)
+  * [Item Stat](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemStat), [Item Stat active](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemStatActive)
   * [Transmog](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Transmog)
   * [Equip Location](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_EquipLocation)
   * [Periodic Table](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PeriodicTable)
