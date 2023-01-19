@@ -16,7 +16,7 @@ Checks if any of the supplied arguments are contained within the item's stats
 
   * only checks equipable items
 
-  * only checks for active stats, see [active]() if you only want any stat
+  * only checks for active stats, see [itemstat](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemStat) if you only want any stat
 
   * does not check enchantments or gems (i think)
 
