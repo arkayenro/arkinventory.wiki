@@ -16,7 +16,7 @@ Checks if any of the supplied arguments are contained within the item's stats
 
   * only checks equipable items
 
-  * does not care if the stat is inactive
+  * does not care if the stat is inactive, see [itemstatactive](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_ItemStatActive) if you only want active stats
 
   * does not check enchantments or gems (i think)
 
