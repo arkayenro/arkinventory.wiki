@@ -66,6 +66,7 @@ this would be quicker (although that particular function is pretty fast anyway),
   * [TSM](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSM), [TSM Group](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_TSMGroup)
   * [Pet Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetType), [Pet Can Battle](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetCanBattle), [Pet Is Wild](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_PetIsWild)
   * [Mount Type](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_MountType)
+  * [Category](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Category)
 
 ## Environment Variables
 
