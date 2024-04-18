@@ -20,9 +20,8 @@ Checks if any of the supplied arguments match the default category an item is as
 
 ## Examples
 
-```
 items that have the default food and drink category
-
+```
 cat( 437 )
 ```
 
