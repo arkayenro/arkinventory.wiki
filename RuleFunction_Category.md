@@ -20,11 +20,7 @@ Checks if any of the supplied arguments match the default category an item is as
 
 ## Examples
 
-items that have the default food and drink category
+items that have a default category of consumables > food and drink
 ```
 cat( 437 )
-```
-
-```
-cat( 1, 5 )
 ```
