@@ -4,7 +4,7 @@
 category( arg1, ..., argN )
 ```
 
-Checks if any of the supplied arguments match the default category an item is assigned.
+Checks if any of the supplied arguments match the default category of an item.
 
 ## Alias
 
@@ -12,7 +12,7 @@ Checks if any of the supplied arguments match the default category an item is as
 
 ## Arguments
 
-  * arg1...N (number matching a default category - check the debug properties)
+  * arg1...N (number matching a default category - check the item debug properties or bar/item category assignment)
 
 ## Remarks
 
