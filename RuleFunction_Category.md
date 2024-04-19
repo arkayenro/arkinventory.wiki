@@ -14,9 +14,9 @@ Checks if any of the supplied arguments match the default category an item is as
 
   * arg1...N (number matching a default category - check the debug properties)
 
-## Notes
+## Remarks
 
-  * requires an argument
+  * no argument will generate an error
 
   * requires version 3.10.27 Alpha 7 onwards
 
@@ -24,5 +24,5 @@ Checks if any of the supplied arguments match the default category an item is as
 
 items that have a default category of consumables > food and drink
 ```
-cat( 437 )
+category( 437 )
 ```
