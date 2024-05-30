@@ -1,7 +1,7 @@
 # Actions
 ----
 
-## how do i turn them on/off change their options?
+## how do i turn them on/off or change their options?
 config > general > actions
 
 ## What actions are available?
