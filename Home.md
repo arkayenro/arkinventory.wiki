@@ -81,4 +81,5 @@ Currently empty, or at least nothing major. `ReadMe.txt` may have some entries.
 # [Profiles](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Profiles) / [Blueprints](https://github.com/arkayenro/arkinventory/wiki/UserGuide_Blueprints)
 # [Custom Categories](https://github.com/arkayenro/arkinventory/wiki/CustomCategories)
 # [Rules](https://github.com/arkayenro/arkinventory/wiki/Rules)
+# [Actions](https://github.com/arkayenro/arkinventory/wiki/Actions)
 # [Data Broker Objects](https://github.com/arkayenro/arkinventory/wiki/LDB)
