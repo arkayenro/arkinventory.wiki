@@ -1,10 +1,6 @@
 # Actions
 ----
 
-## KeyBinding
-
-See [KeyBindings](https://github.com/arkayenro/arkinventory/wiki/MacrosAndKeyBindings#keybindings)
-
 ## how do i turn them on/off change their options?
 config > general > actions
 
@@ -48,3 +44,7 @@ where the action needs to be assigned to a category you do the following
 * mouse over a sub category
 * select the required type from the list of actions
 * select the required timing from the list of options
+
+## KeyBinding
+
+See [KeyBindings](https://github.com/arkayenro/arkinventory/wiki/MacrosAndKeyBindings#keybindings)
