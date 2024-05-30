@@ -13,7 +13,7 @@ config > general > actions
 ### Mail
 sends mail with all applicable items to other characters
 * will not send to the current character
-* holding the shift key down while opening a mailbox will bypass the action
+* holding the shift key down while opening a mailbox will bypass the action (if you have automatic enabled)
 
 ### Vendor
 vendors all applicable items
@@ -21,21 +21,23 @@ vendors all applicable items
 * does not require a category assignment
 * the system > junk category is assigned this action
 * if the item has no sell price the Delete action applies
+* holding the shift key down while opening a vendor will bypass the action (if you have automatic enabled)
 
 ### Delete
 deletes all applicable items (must have no sell price)
 * refundable items are excluded
-* the system > junk category is assigned this action as part of the vendor action
+* the system > junk category is assigned this action as part of the Vendor action
 * manual only
-* only one item at a time can be deleted via the keybinding
+* only one item at a time can be deleted via the KeyBinding
 * right clicking on an applicable item will also delete it
 
 ### Use
-timerunning only - opens bronze caches
+(timerunning only) - uses applicable items
+* applicable item currently limited to bronze caches as most item usage is protected
 
 ### Scrap
 adds up to 9 items to the scrap window - you have to click on the scrap button each time (its protected) but it will continue to fill the window after each scrap until you have no more scrapable items
-* holding the shift key down while opening the scrapping machine will bypass the action
+* holding the shift key down while opening the scrapping machine will bypass the action (if you have automatic enabled)
 
 ## How is an action applied?
 
