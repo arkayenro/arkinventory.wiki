@@ -46,5 +46,5 @@ where the action needs to be assigned to a category you do the following
 * click on a bar number
 * mouse over a category
 * mouse over a sub category
-* set the type to the required action
-* set the when to the required timing
+* select the required type from the list of actions
+* select the required timing from the list of options
