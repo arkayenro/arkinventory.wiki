@@ -18,7 +18,6 @@ sends mail with all applicable items to other characters
 ### Vendor
 vendors all applicable items
 * refundable items are excluded
-* does not require a category assignment
 * the system > junk category is assigned this action
 * if the item has no sell price the Delete action applies
 * holding the shift key down while opening a vendor will bypass the action (if you have automatic enabled)
@@ -32,8 +31,9 @@ deletes all applicable items (must have no sell price)
 * right clicking on an applicable item will also delete it
 
 ### Use
-(timerunning only) - uses applicable items
-* applicable item currently limited to bronze caches as most item usage is protected
+uses all applicable items
+* does not require a category assignment
+* is currently hardcoded to timerunning bronze caches
 
 ### Scrap
 adds up to 9 items to the scrap window - you have to click on the scrap button each time (its protected) but it will continue to fill the window after each scrap until you have no more scrapable items
