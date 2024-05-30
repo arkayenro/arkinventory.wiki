@@ -13,4 +13,4 @@ to summon your selected Mount use `/run ArkInventory.LDB.Mounts:OnClick( )`, for
 
 # KeyBindings
 
-to be done
+escape > options > game > gameplay > keybindings > ArkInventory
