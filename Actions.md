@@ -39,7 +39,7 @@ uses all applicable items
 adds up to 9 items to the scrap window - you have to click on the scrap button each time (its protected) but it will continue to fill the window after each scrap until you have no more scrapable items
 * holding the shift key down while opening the scrapping machine will bypass the action (if you have automatic enabled)
 
-## How is an action applied?
+## How is an action applied to a category?
 
 where the action needs to be assigned to a category you do the following
 * edit mode
