@@ -51,7 +51,7 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * `i.osd.instance` (number, instance id of the dungeon)
 * `i.osd.level` (number, mythic+ level)
 * `i.osd.status` (number, 1 = active, 2 = depleted)
-* `i.osd.bonusids[id1=true,...,idN=true]` (table of boolean, is nil if no affix ids, affix id is the key, use `#i.osd.bonusids` to work out how many there are)
+* `i.osd.bonusids[id1=true,...,idN=true]` (table of boolean, is nil if no affix ids, affix id is the key)
 
 ### (for a battlepet)
 * `i.osd.species` (number)
@@ -77,7 +77,7 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * `i.info.equiploc` (string)
 * `i.info.texture` (string)
 * `i.info.vendorprice` (number, -1 = unsellable)
-* `i.info.expansion` (number, 0 = classic, 1 = bc, 2 = wrath, 3 = cata, 4 = pandaria, 5 = draenor, 6 = legion, 7 = bfa)
+* `i.info.expansion` (number, 0 = classic, 1 = bc, 2 = wrath, 3 = cata, 4 = pandaria, 5 = draenor, 6 = legion, 7 = bfa, 8 = sl, 9 = df, 10 = ww)
 * `i.info.craft` (boolean, is the item a crafting reagent or not)
 
 
