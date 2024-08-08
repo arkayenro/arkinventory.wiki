@@ -6,8 +6,7 @@ the rule variables are a collection of item properties added to the rule environ
 
 at the moment there is only one variable available in the rule environment;
 
-`i` (table) = object properties
-
+## `i` (table, the items properties)
 * `i.class` (string, object class)
 * `i.q` (number, quality)
 * `i.name` (string)
@@ -20,22 +19,19 @@ at the moment there is only one variable available in the rule environment;
 * `i.count` (number)
 * `i.r` (boolean, can be read)
 * `i.age` (number, seconds since 1900 or something)
-
 * `i.fav` (boolean, is flagged as favourite pets/mount)
 * `i.bp` (boolean, is battlepet)
 * `i.wp` (boolean, is wild pet)
-
 * `i.osd` (table, see below)
 * `i.info` (table, see below)
 
-
-## i.osd (the object string broken down into its individual components)
+## `i.osd` (the object string broken down into its individual components)
 * `i.osd[1..n]` (table, each component of the itemstring, can be numeric or string depending on what it is)
 * `i.osd.h` (string, clean itemstring)
 * `i.osd.id` (number)
 * `i.osd.slottype` (number)
 
-(item)
+### (for an item)
 * `i.osd.h2` (string, internal version of h)
 * `i.osd.enchantid` (number)
 * `i.osd.gemid[1..4]` (table of number)
@@ -46,18 +42,18 @@ at the moment there is only one variable available in the rule environment;
 * `i.osd.specid` (number, note `osd[11]` is reset to 0)
 * `i.osd.upgradeid`
 * `i.osd.sourceid` (number, note `osd[13]` is reset to 0)
-* `i.osd.bonusids[id1=true,...,idN=true]` (table of boolean, is nil if no bonus ids, bonus id is the key, use `#i.osd.bonusids` to work out how many there are)
+* `i.osd.bonusids[id1=true,...,idN=true]` (table of boolean, is nil if no bonus ids)
 * `i.osd.upgradelevel` (number)
 
-the remainder (typically the relic weapon gem ids) can only be accessed via their numeric entries.  use `i.osd.custom` (number) to know where those start
+the remainder (typically the relic weapon gem ids) can only be accessed via their numeric entries.  using these may be problematic as the number of properties an item has is not consistent across all of them
 
-(keystone)
+### (for a keystone)
 * `i.osd.instance` (number, instance id of the dungeon)
 * `i.osd.level` (number, mythic+ level)
 * `i.osd.status` (number, 1 = active, 2 = depleted)
 * `i.osd.bonusids[id1=true,...,idN=true]` (table of boolean, is nil if no affix ids, affix id is the key, use `#i.osd.bonusids` to work out how many there are)
 
-(battlepet)
+### (for a battlepet)
 * `i.osd.species` (number)
 * `i.osd.level` (number)
 * `i.osd.rarity` (number, pet rarity)
@@ -67,7 +63,7 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * `i.osd.guid` (string)
 
 
-## i.info (in game information about the object)
+## `i.info` (in game information about the object)
 * `i.info.class` (string)
 * `i.info.id` (number)
 * `i.info.name` (string)
