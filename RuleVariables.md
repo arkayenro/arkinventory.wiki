@@ -82,6 +82,7 @@ the remainder (typically the relic weapon gem ids) can only be accessed via thei
 * `i.info.texture` (string)
 * `i.info.vendorprice` (number, -1 = unsellable)
 * `i.info.expansion` (number, 0 = classic, 1 = bc, 2 = wrath, 3 = cata, 4 = pandaria, 5 = draenor, 6 = legion, 7 = bfa)
+* `i.info.craft` (boolean, is the item a crafting reagent or not)
 
 
 ***
