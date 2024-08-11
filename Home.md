@@ -1,14 +1,14 @@
 # Changes for War Within
 
-Please [read this page](https://github.com/arkayenro/arkinventory/wiki/WarWithinChanges) they should provide some help
+Please [read this page](https://github.com/arkayenro/arkinventory/wiki/WarWithinChanges)
 
 # Changes for Classic
 
-Please [read this page](https://github.com/arkayenro/arkinventory/wiki/ClassicChanges) they should provide some help
+Please [read this page](https://github.com/arkayenro/arkinventory/wiki/ClassicChanges)
 
 # Changes for Legion
 
-Please [read this page](https://github.com/arkayenro/arkinventory/wiki/LegionChanges) they should provide some help
+Please [read this page](https://github.com/arkayenro/arkinventory/wiki/LegionChanges)
 
 # Beta Versions
 
