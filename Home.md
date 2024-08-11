@@ -1,3 +1,7 @@
+# Changes for War Within
+
+Please [read this page](https://github.com/arkayenro/arkinventory/wiki/WarWithinChanges) they should provide some help
+
 # Changes for Classic
 
 Please [read this page](https://github.com/arkayenro/arkinventory/wiki/ClassicChanges) they should provide some help
