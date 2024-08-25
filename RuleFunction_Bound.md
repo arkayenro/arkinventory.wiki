@@ -18,17 +18,19 @@ Checks if any of the supplied arguments match an items bound status
 
 ## Notes
 
-  * 0 = never binds
+  * -1 = unknown binding state
 
-  * 1 = binds on use (becomes soulbound when used)
+  *  0 = never binds
 
-  * 2 = binds on equip (becomes soulbound when equipped)
+  *  1 = binds on use (becomes soulbound when used)
 
-  * 3 = binds on pickup / soulbound
+  *  2 = binds on equip (becomes soulbound when equipped)
 
-  * 4 = accountbound / warbound
+  *  3 = binds on pickup / soulbound
 
-  * 5 = warbound until equipped (becomes warbound when equipped)
+  *  4 = accountbound / warbound
+
+  *  5 = warbound until equipped (becomes warbound when equipped)
 
 ## Also See
 
