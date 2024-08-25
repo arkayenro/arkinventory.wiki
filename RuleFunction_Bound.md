@@ -32,8 +32,8 @@ Checks if any of the supplied arguments match an items bound status
 
 ## Also See
 
-  * [Account Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Accountbound)
-  * [Soul Bound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound)
+  * [Accountbound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Accountbound)
+  * [Soulbound](https://github.com/arkayenro/arkinventory/wiki/RuleFunction_Soulbound)
 
 ## Examples
 
