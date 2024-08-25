@@ -26,9 +26,9 @@ Checks if any of the supplied arguments match an items bound status
 
   * 3 = binds on pickup / soulbound
 
-  * 4 = warbound
+  * 4 = accountbound / warbound
 
-  * 5 = warbound until equipped
+  * 5 = warbound until equipped (becomes warbound when equipped)
 
 ## Also See
 
