@@ -12,7 +12,7 @@ Checks if an item is soulbound
 
 ## Arguments
 
-  * None
+  * None - any values passed in will be ignored
 
 ## Also See
 
