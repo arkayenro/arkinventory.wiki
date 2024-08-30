@@ -30,7 +30,7 @@ Checks if any of the supplied arguments match an items bound status
 
   *  4 = accountbound / warbound
 
-  *  5 = warbound until equipped (becomes warbound when equipped)
+  *  5 = warbound until equipped (becomes soulbound when equipped)
 
 ## Also See
 
