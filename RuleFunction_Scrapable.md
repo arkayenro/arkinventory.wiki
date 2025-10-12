@@ -13,7 +13,7 @@ Checks if the item can be scrapped.
 
 ## Remarks
 
-  * only works for items in the current characters bags
+  * only works for the current character - does not work when offline
 
   * requires ArkInventory 31204 Alpha 1 or higher
 
