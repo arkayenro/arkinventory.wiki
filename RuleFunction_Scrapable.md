@@ -15,6 +15,8 @@ Checks if the item can be scrapped.
 
   * only works for items in the current characters bags
 
+  * requires ArkInventory 31204 Alpha 1 or higher
+
 ## Examples
 
 ```
