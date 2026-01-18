@@ -14,7 +14,7 @@ Please [read this page](https://github.com/arkayenro/arkinventory/wiki/LegionCha
 
 ensure you make a backup copy of your saved variables file *before* installing a beta version - you may be unable to revert back to your previous version without that backup.
 
-your saved variable file is normally located in `...\World of Warcraft\WTF\Account\yourwowaccount\SavedVariables\ArkInventory.lua`
+your saved variable file is normally located in `...\World of Warcraft\_gameclient_\WTF\Account\yourwowaccount\SavedVariables\ArkInventory.lua`
 
 a simple way to back it up is to just do a copy and paste (while the game isn't running) then rename the new file (using the version number of AI is a good idea), eg `ArkInventory-30406.lua`
 
